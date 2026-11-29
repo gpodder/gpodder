@@ -175,33 +175,7 @@ class gPodderApplication(Gtk.Application):
 
         gpodder.dbus_session_bus = self.get_dbus_connection()
         if gpodder.dbus_session_bus is None:
-            logger.warning('Cannot get "on the bus".', exc_info=True)
-            if gpodder.ui.gtk:
-                dlg = Gtk.MessageDialog(
-                    None, Gtk.DialogFlags.MODAL, Gtk.MessageType.ERROR,
-                    Gtk.ButtonsType.CLOSE, _('Cannot start gPodder'))
-                dlg.format_secondary_markup(_('Connection to D-Bus session bus failed.'))
-                dlg.set_title('gPodder')
-                dlg.run()
-                dlg.destroy()
-                sys.exit(0)
-
-        logger.debug("Claiming D-Bus name %r" % gpodder.dbus_bus_name)
-        self.owner_id = Gio.bus_own_name(
-            # Specify connection to the session bus:
-            Gio.BusType.SESSION,
-            # Set the well-known name:
-            gpodder.dbus_bus_name,
-            # Provide any flags
-            # (for example, to allow replacement):
-            Gio.BusNameOwnerFlags.DO_NOT_QUEUE,
-            # Provide handler 1 (bus_acquired):
-            self.on_bus_acquired,
-            # Provide handler 2 (name_acquired):
-            None,
-            # Provide handler 3 (name_lost):
-            None,
-        )
+            logger.warning('Cannot connect to D-Bus, some features will be disabled')
 
         util.idle_add(self.check_root_folder_path_gui)
 
@@ -226,6 +200,7 @@ class gPodderApplication(Gtk.Application):
                 self.set_dark_mode(self.window.config.ui.gtk.color_scheme == 'dark')
 
             if gpodder.dbus_session_bus is not None:
+                self.window.on_bus_acquired(gpodder.dbus_session_bus)
                 gpodder.dbus_session_bus.signal_subscribe(
                     'org.freedesktop.portal.Desktop',
                     'org.freedesktop.portal.Settings',
@@ -344,9 +319,6 @@ class gPodderApplication(Gtk.Application):
         self.window.on_gPodder_delete_event()
 
     def on_window_removed(self, *args):
-        if self.owner_id:
-            Gio.bus_unown_name(self.owner_id)
-            self.owner_id = None
         self.quit()
 
     def on_help_activate(self, action, param):
@@ -384,10 +356,6 @@ class gPodderApplication(Gtk.Application):
 
     def on_extension_disabled(self, extension):
         self.window.on_extension_disabled(extension)
-
-    def on_bus_acquired(self, conn, name):
-        if self.window:
-            self.window.on_bus_acquired(conn)
 
     @staticmethod
     def check_root_folder_path_gui():
