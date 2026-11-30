@@ -50,6 +50,7 @@ except:
     gpod_available = False
 
 mplayer_command = util.find_command('mplayer')
+mpv_command = util.find_command('mpv')
 ffprobe_command = util.find_command('ffprobe')
 
 eyed3mp3_available = True
@@ -91,6 +92,21 @@ def get_track_length(filename):
             return int(float(ffprobe_output) * 1000)
         except:
             logger.error('ffprobe could not determine length: %s', filename, exc_info=True)
+            attempted = True
+
+    if mpv_command is not None:
+        try:
+            logger.debug('Using mpv to determine length of %s', filename)
+            process = util.Popen([mpv_command, '--vo=null', '--ao=null', '--audio-display=no', '--cache=no', '--no-config', '--frames=1',
+                '--term-playing-msg=duration: ${=duration/full}', filename],
+                close_fds=True, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+            stdout, _ = process.communicate()
+            mpv_output = stdout.decode()
+            line = next(e for e in mpv_output.splitlines() if e.startswith('duration:'))
+            duration = line.split(':', 1)[1].strip()
+            return int(1000 * float(duration))
+        except Exception:
+            logger.error('mpv could not determine length: %s', filename, exc_info=True)
             attempted = True
 
     if mplayer_command is not None:
