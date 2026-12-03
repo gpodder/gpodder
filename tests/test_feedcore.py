@@ -21,7 +21,8 @@ import io
 import pytest
 import requests.exceptions
 
-from gpodder.feedcore import Fetcher, NEW_LOCATION, Result, UPDATED_FEED
+from gpodder.feedcore import (NEW_LOCATION, UPDATED_FEED, FeedAutodiscovery,
+                              Fetcher, Result)
 
 
 class MyFetcher(Fetcher):
@@ -65,6 +66,44 @@ def test_easy(httpserver):
     assert args['data_stream'].getvalue().decode('utf-8') == SIMPLE_RSS
     assert args['url'] == httpserver.url_for('/feed')
     assert args['extra_args']['custom_key'] == 'value'
+
+
+@pytest.mark.parametrize('placeholder', [
+    '',
+    '<link rel="alternate" type="application/rss+xml">'
+    '<link rel="alternate" type="application/rss+xml" href="/podcast/">',
+])
+def test_autodiscovery_prefers_first_feed(httpserver, placeholder):
+    page = f'''<html><head>
+        {placeholder}
+        <link rel="alternate" type="application/atom+xml" href="../main.xml">
+        <link rel="alternate" type="application/rss+xml" href="/comments.xml">
+    </head></html>'''
+    httpserver.expect_request('/podcast/').respond_with_data(page, content_type='text/html')
+    httpserver.expect_request('/main.xml').respond_with_data(SIMPLE_RSS, content_type='text/xml')
+    httpserver.expect_request('/comments.xml').respond_with_data(SIMPLE_RSS, content_type='text/xml')
+
+    result = MyFetcher().fetch(httpserver.url_for('/podcast/'))
+
+    assert result.status == NEW_LOCATION
+    assert result.feed == httpserver.url_for('/main.xml')
+
+
+def test_autodiscovery_youtube_canonical_fallback():
+    channel_url = 'https://www.youtube.com/channel/CHANNEL_ID'
+    parser = FeedAutodiscovery(channel_url)
+    parser.feed(f'<link rel="canonical" href="{channel_url}">')
+
+    assert parser._resolved_url == 'https://www.youtube.com/feeds/videos.xml?channel_id=CHANNEL_ID'
+
+
+def test_autodiscovery_prefers_feed_link_to_youtube_canonical():
+    parser = FeedAutodiscovery('https://www.youtube.com/channel/CHANNEL_ID')
+    parser.feed('''<link rel="canonical" href="/channel/CHANNEL_ID">
+        <link rel="alternate" type="application/atom+xml" href="/feeds/main.xml">
+        <link rel="canonical" href="/channel/OTHER_CHANNEL_ID">''')
+
+    assert parser._resolved_url == 'https://www.youtube.com/feeds/main.xml'
 
 
 def test_redirect(httpserver):
