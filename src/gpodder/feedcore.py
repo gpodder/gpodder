@@ -95,25 +95,31 @@ class FeedAutodiscovery(HTMLParser):
         HTMLParser.__init__(self)
         self._base = base
         self._resolved_url = None
+        self._found_feed_link = False
 
     def handle_starttag(self, tag, attrs):
-        if tag == 'link':
-            attrs = dict(attrs)
+        if tag != 'link' or self._found_feed_link:
+            return
 
-            is_feed = attrs.get('type', '') in Fetcher.FEED_TYPES
-            is_youtube = 'youtube.com' in self._base
-            is_alternate = attrs.get('rel', '') == 'alternate'
-            is_canonical = attrs.get('rel', '') == 'canonical'
-            url = attrs.get('href', None)
-            url = urllib.parse.urljoin(self._base, url)
+        attrs = dict(attrs)
+        href = (attrs.get('href') or '').strip()
+        if not href:
+            return
 
-            if is_feed and is_alternate and url:
-                logger.info('Feed autodiscovery: %s', url)
-                self._resolved_url = url
-            elif is_youtube and is_canonical and url:
-                url = youtube.parse_youtube_url(url)
-                logger.info('Feed autodiscovery: %s', url)
-                self._resolved_url = url
+        url = urllib.parse.urljoin(self._base, href)
+        rel = attrs.get('rel', '')
+        if rel == 'alternate' and attrs.get('type', '') in Fetcher.FEED_TYPES:
+            if url == self._base:
+                return
+            # The first alternate feed is the site's preferred feed.
+            self._found_feed_link = True
+        elif rel == 'canonical' and 'youtube.com' in self._base:
+            url = youtube.parse_youtube_url(url)
+        else:
+            return
+
+        logger.info('Feed autodiscovery: %s', url)
+        self._resolved_url = url
 
 
 class FetcherFeedData:
