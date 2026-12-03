@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Requirements: apt-get install python-kaa-metadata  ffmpeg python-dbus
+# Requirements: FFmpeg, including ffprobe (for example: apt-get install ffmpeg)
 # To use, copy it as a Python script into ~/.config/gpodder/extensions/rockbox_mp4_convert.py
 # See the module "gpodder.extensions" for a description of when each extension
 # gets called and what the parameters of each extension are.
@@ -9,12 +9,11 @@
 # Copyright (c) 2011-04-04 Thomas Perl <thp.io>
 # Licensed under the same terms as gPodder itself
 
+import json
 import logging
 import os
 import shlex
 import subprocess
-
-import kaa.metadata
 
 import gpodder
 from gpodder import util
@@ -44,9 +43,9 @@ class gPodderExtension:
     def __init__(self, container):
         self.container = container
 
-        program = shlex.split(FFMPEG_CMD)[0]
-        if not util.find_command(program):
-            raise ImportError("Couldn't find program '%s'" % program)
+        for program in ('ffmpeg', 'ffprobe'):
+            if not util.find_command(program):
+                raise ImportError("Couldn't find program '%s'" % program)
 
     def on_load(self):
         logger.info('Extension "%s" is being loaded.' % __title__)
@@ -84,20 +83,14 @@ class gPodderExtension:
         return os.path.join(dirname, new_filename)
 
     def _calc_resolution(self, video_width, video_height, device_width, device_height):
-        if video_height is None:
+        if not video_width or not video_height or min(device_width, device_height) < 2:
             return None
 
-        width_ratio = device_width // video_width
-        height_ratio = device_height // video_height
-
-        dest_width = device_width
-        dest_height = width_ratio * video_height
-
-        if dest_height > device_height:
-            dest_width = height_ratio * video_width
-            dest_height = device_height
-
-        return (int(round(dest_width)), round(int(dest_height)))
+        scale = min(device_width / video_width, device_height / video_height)
+        # Round down to even dimensions for the MPEG-2 output.
+        dest_width = max(2, 2 * int(video_width * scale / 2))
+        dest_height = max(2, 2 * int(video_height * scale / 2))
+        return dest_width, dest_height
 
     def _convert_mp4(self, episode, from_file):
         """Convert MP4 file to rockbox mpg file."""
@@ -112,13 +105,23 @@ class gPodderExtension:
         gpodder.user_extensions.on_notification_show("Converting", episode.title)
 
         # calculate the new screen resolution
-        info = kaa.metadata.parse(from_file)
-        resolution = self._calc_resolution(
-            info.video[0].width,
-            info.video[0].height,
-            self.container.config.device_width,
-            self.container.config.device_height
-        )
+        try:
+            probe = subprocess.run(
+                ['ffprobe', '-v', 'error', '-select_streams', 'V:0',
+                 '-show_entries', 'stream=width,height', '-of', 'json', '-i', from_file],
+                capture_output=True, text=True, check=True,
+            )
+            stream = json.loads(probe.stdout)['streams'][0]
+            resolution = self._calc_resolution(
+                stream['width'], stream['height'],
+                self.container.config.device_width, self.container.config.device_height,
+            )
+        except subprocess.CalledProcessError as error:
+            logger.error('ffprobe could not read %s: %s', from_file, error.stderr.strip())
+            return None
+        except (OSError, ValueError, KeyError, IndexError) as error:
+            logger.error('Could not read video dimensions from %s: %s', from_file, error)
+            return None
         if resolution is None:
             logger.error("Error calculating the new screen resolution")
             return None
