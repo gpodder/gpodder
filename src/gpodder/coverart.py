@@ -27,6 +27,7 @@ import logging
 import os
 import shutil
 import urllib.parse
+from xml.parsers import expat
 
 import gpodder
 from gpodder import util, youtube
@@ -34,6 +35,31 @@ from gpodder import util, youtube
 _ = gpodder.gettext
 
 logger = logging.getLogger(__name__)
+
+
+def _is_svg(data):
+    if data.startswith(b'<svg '):
+        return True
+
+    # Identify the first element in the cover-art header without parsing the image.
+    parser = expat.ParserCreate(namespace_separator='}')
+    result = False
+
+    def stop(*_args):
+        raise StopIteration
+
+    def check_root(name, _attributes):
+        nonlocal result
+        result = name in ('svg', 'http://www.w3.org/2000/svg}svg')
+        stop()
+
+    parser.StartElementHandler = check_root
+    parser.StartDoctypeDeclHandler = stop
+    try:
+        parser.Parse(data[:512], False)
+    except (StopIteration, expat.ExpatError):
+        pass
+    return result
 
 
 class CoverDownloader(object):
@@ -44,7 +70,7 @@ class CoverDownloader(object):
         '.jpg': lambda d: d.startswith(b'\xff\xd8'),
         '.gif': lambda d: d.startswith(b'GIF89a') or d.startswith(b'GIF87a'),
         '.ico': lambda d: d.startswith(b'\0\0\1\0'),
-        '.svg': lambda d: d.startswith(b'<svg '),
+        '.svg': _is_svg,
     }
 
     EXTENSIONS = list(SUPPORTED_EXTENSIONS.keys())
