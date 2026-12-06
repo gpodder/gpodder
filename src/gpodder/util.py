@@ -1012,6 +1012,30 @@ def filename_from_url(url):
     return (filename, extension.lower())
 
 
+def sanitize_disposition_filename(disposition_filename):
+    """Sanitize a filename fetched from a Content-Disposition header.
+
+    >>> sanitize_disposition_filename('hello.mp4')
+    'hello.mp4'
+
+    As per #591, some servers append a query string to the filename.
+    >>> sanitize_disposition_filename('hello.mp4?dest-id=754182')
+    'hello.mp4'
+
+    As per #1903, filenames can contain ? and other special characters.
+    >>> sanitize_disposition_filename('v1.2: hello?.mp4')
+    'v1.2: hello?.mp4'
+    >>> sanitize_disposition_filename('v1.2: hello?.mp4?dest-id=754182')
+    'v1.2: hello?.mp4'
+    """
+    (base, ext) = os.path.splitext(disposition_filename)
+    if '?' in ext:
+        # Assume everything after the last ? is query string
+        return disposition_filename.rsplit('?', 1)[0]
+
+    return disposition_filename
+
+
 def file_type_by_extension(extension):
     """Guess the file type from the filename extension.
 
