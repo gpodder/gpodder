@@ -698,8 +698,8 @@ class PodcastEpisode(PodcastModelObject):
                 template = None
 
             # Try to find a new filename for the current file
-            if template is not None:
-                # If template is specified, trust the template's extension
+            if template is not None and re.fullmatch(r'.+\.[a-zA-Z0-9]+', template):
+                # Template is specified and has a sensible extension
                 episode_filename, ext = os.path.splitext(template)
             else:
                 episode_filename, _ = util.filename_from_url(self.url)
