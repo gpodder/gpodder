@@ -1017,6 +1017,14 @@ def sanitize_disposition_filename(disposition_filename):
 
     >>> sanitize_disposition_filename('hello.mp4')
     'hello.mp4'
+    >>> sanitize_disposition_filename('/etc/passwd')
+    'passwd'
+    >>> sanitize_disposition_filename('../test.mp3')
+    'test.mp3'
+
+    It's discouraged, but servers can %-encode the filename.
+    >>> sanitize_disposition_filename('well%20hello%20there.mp4')
+    'well hello there.mp4'
 
     As per #591, some servers append a query string to the filename.
     >>> sanitize_disposition_filename('hello.mp4?dest-id=754182')
@@ -1028,12 +1036,13 @@ def sanitize_disposition_filename(disposition_filename):
     >>> sanitize_disposition_filename('v1.2: hello?.mp4?dest-id=754182')
     'v1.2: hello?.mp4'
     """
-    (base, ext) = os.path.splitext(disposition_filename)
+    filename = urllib.parse.unquote(os.path.basename(disposition_filename))
+    (base, ext) = os.path.splitext(filename)
     if '?' in ext:
         # Assume everything after the last ? is query string
-        return disposition_filename.rsplit('?', 1)[0]
+        return filename.rsplit('?', 1)[0]
 
-    return disposition_filename
+    return filename
 
 
 def file_type_by_extension(extension):
