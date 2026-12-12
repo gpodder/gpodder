@@ -220,6 +220,10 @@ empty value:
 If you want to report a bug, please try to disable all extensions and
 check if the bug still appears to see if an extension causes the bug.
 
+## Contributing
+
+This project does not accept contributions made with AI / LLM tools.
+Please see details in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## More Information
 
