@@ -53,7 +53,6 @@ to install dependencies.
 - Native OS X support: ige-mac-integration
 - iPod Sync Support: libgpod (tested with 0.8.3) and at least one of:
   - FFmpeg (`ffprobe`)
-  - MPlayer
   - python-eyed3 (0.7 or newer)
 - Clickable links in GTK UI show notes: html5lib
 - HTML show notes: WebKit2 gobject bindings

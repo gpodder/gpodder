@@ -49,7 +49,6 @@ except:
     logger.info('iPod sync not available')
     gpod_available = False
 
-mplayer_command = util.find_command('mplayer')
 ffprobe_command = util.find_command('ffprobe')
 
 eyed3mp3_available = True
@@ -93,33 +92,10 @@ def get_track_length(filename):
             logger.error('ffprobe could not determine length: %s', filename, exc_info=True)
             attempted = True
 
-    if mplayer_command is not None:
-        try:
-            process = util.Popen([mplayer_command,
-                             '-msglevel', 'all=-1',
-                             '-identify',
-                             '-vo', 'null',
-                             '-ao', 'null',
-                             '-frames', '0',
-                             filename], close_fds=True, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
-            stdout, _ = process.communicate()
-            mplayer_output = stdout.decode()
-            mplayer_metadata = {}
-            for line in mplayer_output.splitlines():
-                parts = line.split('=', 1)
-                if len(parts) == 2:
-                    key, value = parts
-                    mplayer_metadata[key] = value
-
-            return int(float(mplayer_metadata.get('ID_LENGTH')) * 1000)
-        except Exception:
-            logger.error('MPlayer could not determine length: %s', filename, exc_info=True)
-            attempted = True
-
     if eyed3mp3_available:
         try:
             length = int(eyed3.mp3.Mp3AudioFile(filename).info.time_secs * 1000)
-            # Notify user on eyed3 success if mplayer failed.
+            # Notify user on eyed3 success if ffprobe failed.
             # A warning is used to make it visible in gpo or on console.
             if attempted:
                 logger.warning('eyed3.mp3 successfully determined length: %s', filename)
@@ -130,7 +106,7 @@ def get_track_length(filename):
 
     if not attempted:
         logger.warning('Could not determine length: %s', filename)
-        logger.warning('Please install eyed3 module, FFMpeg or MPlayer for track length detection.')
+        logger.warning('Please install eyed3 module or ffprobe for track length detection.')
 
     return int(60 * 60 * 1000 * 3)
     # Default is three hours (to be on the safe side)
