@@ -31,9 +31,6 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 - [mygpoclient](http://gpodder.org/mygpoclient/) 1.7 or newer
 - [requests](https://requests.readthedocs.io) 2.24.0 or newer
 
-As an alternative to python-dbus on Mac OS X and Windows, you can use
-the dummy (no-op) D-Bus module provided in "tools/fake-dbus-module/".
-
 For quick testing, see [Run from Git](
 https://gpodder.github.io/docs/run-from-git.html)
 to install dependencies.
