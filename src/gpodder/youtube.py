@@ -687,7 +687,7 @@ def get_channel_title(url, feed_data=None):
                 self.title = ''
 
             def handle_starttag(self, tag, attributes):
-                if self.title or tag != 'meta':
+                if tag != 'meta':
                     return
 
                 attribute_dict = {attribute[0]: attribute[1] for attribute in attributes}
@@ -695,6 +695,7 @@ def get_channel_title(url, feed_data=None):
                 # Get YouTube channel title.
                 if 'property' in attribute_dict and attribute_dict['property'] == "og:title":
                     self.title = attribute_dict['content']
+                    raise StopIteration
 
         try:
             channel_url = get_channel_id_url(url, feed_data)
@@ -703,7 +704,10 @@ def get_channel_title(url, feed_data=None):
                 raise YouTubeError('Youtube "%s": %d %s' % (url, r.status_code, r.reason))
             html_data = util.response_text(r)
             parser = YouTubeHTMLTitle()
-            parser.feed(html_data)
+            try:
+                parser.feed(html_data)
+            except StopIteration:
+                pass
             if parser.title:
                 logger.debug('YouTube title for %s is: %s', url, parser.title)
                 return parser.title
@@ -725,7 +729,7 @@ def get_channel_desc(url, feed_data=None):
                 self.description = ''
 
             def handle_starttag(self, tag, attributes):
-                if self.description or tag != 'meta':
+                if tag != 'meta':
                     return
 
                 attribute_dict = {attribute[0]: attribute[1] for attribute in attributes}
@@ -733,6 +737,7 @@ def get_channel_desc(url, feed_data=None):
                 # Get YouTube channel description.
                 if 'name' in attribute_dict and attribute_dict['name'] == "description":
                     self.description = attribute_dict['content']
+                    raise StopIteration
 
         try:
             channel_url = get_channel_id_url(url, feed_data)
@@ -741,7 +746,10 @@ def get_channel_desc(url, feed_data=None):
                 raise YouTubeError('Youtube "%s": %d %s' % (url, r.status_code, r.reason))
             html_data = util.response_text(r)
             parser = YouTubeHTMLDesc()
-            parser.feed(html_data)
+            try:
+                parser.feed(html_data)
+            except StopIteration:
+                pass
             if parser.description:
                 logger.debug('YouTube description for %s is: %s', url, parser.description)
                 return parser.description
