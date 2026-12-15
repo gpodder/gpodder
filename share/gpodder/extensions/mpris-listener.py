@@ -392,7 +392,11 @@ class gPodderExtension:
 
     def on_ui_initialized(self, model, update_podcast_callback,
             download_episode_callback):
-        bus = Gio.bus_get_sync(Gio.BusType.SESSION, None)
+        try:
+            bus = Gio.bus_get_sync(Gio.BusType.SESSION, None)
+        except GLib.Error:
+            bus = None
+
         if bus is None:
             logger.debug("dbus session bus not available, not loading")
             return

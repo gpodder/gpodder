@@ -89,9 +89,6 @@ for po in po/*; do
 	$macos/msgfmt $po -o $msgdir/gpodder.mo
 done
 
-# copy fake dbus
-cp -r tools/fake-dbus-module/dbus $resources/lib/python3.11/site-packages/dbus
-
 # install
 "$run_python" setup.py install --root="$resources/" --prefix=. --optimize=0
 

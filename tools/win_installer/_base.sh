@@ -182,10 +182,9 @@ function install_gpodder {
         GPO_VERSION_DESC="$GPO_VERSION-rev$GIT_REV-$GIT_HASH"
     fi
 
-	# install fake dbus
+	# get site-packages location
     site_packages=$(build_python -c 'import sys;print(next(c for c in sys.path if "site-packages" in c and ".local" not in c))')
     site_packages_unix=$(echo "/$site_packages" | sed -e 's/\\/\//g' -e 's/://')
-    rsync -arv --delete "${REPO_CLONE}"/tools/fake-dbus-module/dbus "${site_packages_unix}/"
 
 	# install gtk3 settings for a proper font
 	mkdir -p "${MINGW_ROOT}"/etc/gtk-3.0
