@@ -220,6 +220,7 @@ class gPodderFetcher(feedcore.Fetcher):
             feed['headers'] = headers
             return feedcore.Result(status, PodcastParserFeed(feed, self, max_episodes))
         except ValueError as e:
+            logger.debug('Raw data for feed: %s\n%s' % (url, feed_data.text))
             raise feedcore.InvalidFeed('Could not parse feed: {url}: {msg}'.format(url=url, msg=e))
 
 
