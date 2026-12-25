@@ -954,10 +954,9 @@ class DownloadTask(object):
             # an empty filename, resulting in an empty string here (bug 1440)
             if disposition_filename is not None and disposition_filename != '':
                 # The server specifies a download filename - try to use it
-                # filename_from_url to remove query string; see #591
-                fn, ext = util.filename_from_url(disposition_filename)
-                logger.debug("converting disposition filename '%s' to local filename '%s%s'", disposition_filename, fn, ext)
-                disposition_filename = fn + ext
+                cleaned = util.sanitize_disposition_filename(disposition_filename)
+                logger.debug("converting disposition filename '%s' to local filename '%s'", disposition_filename, cleaned)
+                disposition_filename = cleaned
                 self.filename = self.__episode.local_filename(create=True,
                         force_update=True, template=disposition_filename)
                 new_mimetype, encoding = mimetypes.guess_type(self.filename)
