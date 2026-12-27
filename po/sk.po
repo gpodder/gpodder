@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gPodder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-14 03:56-0600\n"
+"POT-Creation-Date: 2026-12-27 17:32+0100\n"
 "PO-Revision-Date: 2023-09-23 13:37+0200\n"
 "Last-Translator: Thomas Perl <m@thp.io>\n"
 "Language-Team: Slovak (http://www.transifex.com/projects/p/gpodder/language/"
@@ -23,12 +23,12 @@ msgstr ""
 msgid "gPodder on %s"
 msgstr "gPodder na %s"
 
-#: src/gpodder/deviceplaylist.py:133
+#: src/gpodder/deviceplaylist.py:130
 #, python-format
 msgid "Folder %s could not be created."
 msgstr "Priečinok %s nebolo možné vytvoriť."
 
-#: src/gpodder/deviceplaylist.py:133
+#: src/gpodder/deviceplaylist.py:130
 msgid "Error writing playlist"
 msgstr "Chyba pri zapisovaní zoznamu"
 
@@ -78,68 +78,68 @@ msgstr ""
 msgid "Imported OPML file"
 msgstr "Importovaný OPML súbor"
 
-#: src/gpodder/download.py:588 src/gpodder/sync.py:657
+#: src/gpodder/download.py:589 src/gpodder/sync.py:674
 msgid "Queued"
 msgstr "Zaradené do poradia"
 
-#: src/gpodder/download.py:588 src/gpodder/gtkui/model.py:390
+#: src/gpodder/download.py:589 src/gpodder/gtkui/model.py:390
 msgid "Downloading"
 msgstr "Sťahovanie"
 
-#: src/gpodder/download.py:589 src/gpodder/model.py:905 src/gpodder/sync.py:658
+#: src/gpodder/download.py:590 src/gpodder/model.py:906 src/gpodder/sync.py:675
 msgid "Finished"
 msgstr "Dokončené"
 
-#: src/gpodder/download.py:589 src/gpodder/sync.py:658
+#: src/gpodder/download.py:590 src/gpodder/sync.py:675
 msgid "Failed"
 msgstr "Zlyhalo"
 
-#: src/gpodder/download.py:589 src/gpodder/sync.py:658
+#: src/gpodder/download.py:590 src/gpodder/sync.py:675
 msgid "Cancelling"
 msgstr "Rušenie"
 
-#: src/gpodder/download.py:589 src/gpodder/sync.py:658
+#: src/gpodder/download.py:590 src/gpodder/sync.py:675
 msgid "Cancelled"
 msgstr "Zrušené"
 
-#: src/gpodder/download.py:589 src/gpodder/sync.py:658
+#: src/gpodder/download.py:590 src/gpodder/sync.py:675
 msgid "Pausing"
 msgstr "Pozastavenie"
 
-#: src/gpodder/download.py:589 src/gpodder/sync.py:658
+#: src/gpodder/download.py:590 src/gpodder/sync.py:675
 #: src/gpodder/gtkui/model.py:386
 msgid "Paused"
 msgstr "Pozastavené"
 
-#: src/gpodder/download.py:981
+#: src/gpodder/download.py:989
 msgid "Episode has no URL to download"
 msgstr "Epizóda nemá URL adresu na stiahnutie"
 
-#: src/gpodder/download.py:984
+#: src/gpodder/download.py:992
 msgid "Missing content from server"
 msgstr "Chýbajuci obsah zo servera"
 
-#: src/gpodder/download.py:990
+#: src/gpodder/download.py:998
 #, python-format
 msgid "Couldn't connect to server %(host)s:%(port)s"
 msgstr "Nepodarilo sa pripojiť k serveru %(host)s:%(port)s"
 
-#: src/gpodder/download.py:999
+#: src/gpodder/download.py:1007
 #, python-format
 msgid "Request Error: %(error)s"
 msgstr "Chyba požiadavky: %(error)s"
 
-#: src/gpodder/download.py:1005
+#: src/gpodder/download.py:1013
 #, python-format
 msgid "I/O Error: %(error)s: %(filename)s"
 msgstr "Chyba vstupu/výstupu: %(error)s: %(filename)s"
 
-#: src/gpodder/download.py:1011
+#: src/gpodder/download.py:1019
 #, python-format
 msgid "HTTP Error %(code)s: %(message)s"
 msgstr "Chyba HTTP %(code)s: %(message)s"
 
-#: src/gpodder/download.py:1015 src/gpodder/sync.py:858
+#: src/gpodder/download.py:1023 src/gpodder/sync.py:875
 #, python-format
 msgid "Error: %s"
 msgstr "Chyba: %s"
@@ -149,63 +149,76 @@ msgid "Desktop Integration"
 msgstr "Integrácia"
 
 #: src/gpodder/extensions.py:49
+#, fuzzy
+#| msgid "Device name:"
+msgid "Device Sync"
+msgstr "Názov zariadenia:"
+
+#: src/gpodder/extensions.py:50 src/gpodder/gtkui/main.py:1805
+#: src/gpodder/gtkui/main.py:2050
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:205
+#: share/gpodder/ui/gtk/gpodder.ui.h:3 share/gpodder/ui/gtk/menus.ui.h:24
+msgid "Download"
+msgstr "Stiahnuť"
+
+#: src/gpodder/extensions.py:51
 msgid "Interface"
 msgstr "Rozhranie"
 
-#: src/gpodder/extensions.py:50
+#: src/gpodder/extensions.py:52
 msgid "Post download"
 msgstr "Po stiahnutí"
 
-#: src/gpodder/extensions.py:52 src/gpodder/model.py:970
-#: src/gpodder/model.py:1393
+#: src/gpodder/extensions.py:54 src/gpodder/model.py:971
+#: src/gpodder/model.py:1398
 msgid "Other"
 msgstr "Iné"
 
-#: src/gpodder/extensions.py:93
+#: src/gpodder/extensions.py:101
 msgid "No description for this extension."
 msgstr "Pre toto rozšírenie nie je dostupný popis."
 
-#: src/gpodder/extensions.py:217
+#: src/gpodder/extensions.py:225
 #, python-format
 msgid "Command not found: %(command)s"
 msgstr "Príkaz %(command)s nebol nájdený"
 
-#: src/gpodder/extensions.py:233
+#: src/gpodder/extensions.py:241
 #, python-format
 msgid "Need at least one of the following commands: %(list_of_commands)s"
 msgstr "Je potrebný aspoň jeden z nasledujúcich príkazov: %(list_of_commands)s"
 
-#: src/gpodder/extensions.py:271
+#: src/gpodder/extensions.py:279
 #, python-format
 msgid "Python module not found: %(module)s"
 msgstr "Pythonový modul %(module)s nebol nájdený"
 
-#: src/gpodder/model.py:605 src/gpodder/model.py:612 src/gpodder/youtube.py:591
+#: src/gpodder/model.py:603 src/gpodder/model.py:610 src/gpodder/youtube.py:758
 msgid "No description available"
 msgstr "Popis nie je k dispozícii"
 
-#: src/gpodder/model.py:841
+#: src/gpodder/model.py:842
 msgid "unknown"
 msgstr "neznáme"
 
-#: src/gpodder/model.py:935
+#: src/gpodder/model.py:936
 msgid "Default"
 msgstr "Predvolené"
 
-#: src/gpodder/model.py:936
+#: src/gpodder/model.py:937
 msgid "Only keep latest"
 msgstr "Zachovať iba najnovšie"
 
-#: src/gpodder/model.py:1376 src/gpodder/model.py:1391
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:56
+#: src/gpodder/model.py:1381 src/gpodder/model.py:1396
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:57
 msgid "Video"
 msgstr "Video"
 
-#: src/gpodder/model.py:1389
+#: src/gpodder/model.py:1394
 msgid "Audio"
 msgstr "Audio"
 
-#: src/gpodder/model.py:1569
+#: src/gpodder/model.py:1574
 #, python-format
 msgid ""
 "Warning: path to gPodder home (%(root)s) is very long and can result in "
@@ -214,65 +227,65 @@ msgstr ""
 "Upozornenie: cesta k domovskému priečinku gPodderu (%(root)s) je veľmi dlhá "
 "a môže spôsobiť zlyhanie stiahnutia súborov.\n"
 
-#: src/gpodder/model.py:1571
+#: src/gpodder/model.py:1576
 msgid "You're advised to set it to a shorter path."
 msgstr "Odporúča sa nastaviť kratšiu cestu."
 
-#: src/gpodder/my.py:180
+#: src/gpodder/my.py:200
 #, python-format
 msgid "Add %s"
 msgstr "Pridať %s"
 
-#: src/gpodder/my.py:182
+#: src/gpodder/my.py:202
 #, python-format
 msgid "Remove %s"
 msgstr "Odstrániť %s"
 
-#: src/gpodder/sync.py:205
+#: src/gpodder/sync.py:215
 msgid "Cancelled by user"
 msgstr "Zrušené používateľom"
 
-#: src/gpodder/sync.py:208
+#: src/gpodder/sync.py:218
 msgid "Writing data to disk"
 msgstr "Zápis dát na disk"
 
-#: src/gpodder/sync.py:310
+#: src/gpodder/sync.py:324
 msgid "Opening iPod database"
 msgstr "Otváranie databázy iPodu"
 
-#: src/gpodder/sync.py:316
+#: src/gpodder/sync.py:330
 msgid "iPod opened"
 msgstr "iPod bol otvorený"
 
-#: src/gpodder/sync.py:325
+#: src/gpodder/sync.py:339
 msgid "Saving iPod database"
 msgstr "Ukladanie databázy iPodu"
 
-#: src/gpodder/sync.py:358 src/gpodder/sync.py:633
+#: src/gpodder/sync.py:372 src/gpodder/sync.py:650
 #, python-format
 msgid "Removing %s"
 msgstr "Odstránenie %s"
 
-#: src/gpodder/sync.py:369 src/gpodder/sync.py:504
+#: src/gpodder/sync.py:383 src/gpodder/sync.py:521
 #, python-format
 msgid "Adding %s"
 msgstr "Pridávanie %s"
 
-#: src/gpodder/sync.py:386
+#: src/gpodder/sync.py:400
 #, python-format
 msgid "Error copying %(episode)s: Not enough free space on %(mountpoint)s"
 msgstr ""
 "Chyba pri kopírovaní %(episode)s: Nedostatok voľného miesta na %(mountpoint)s"
 
-#: src/gpodder/sync.py:444
+#: src/gpodder/sync.py:461
 msgid "Opening MP3 player"
 msgstr "Otváranie MP3 prehrávača"
 
-#: src/gpodder/sync.py:469
+#: src/gpodder/sync.py:486
 msgid "MP3 player opened"
 msgstr "MP3 prehrávač bol otvorený"
 
-#: src/gpodder/sync.py:523
+#: src/gpodder/sync.py:540
 #, python-format
 msgid ""
 "Not enough space in %(path)s: %(free)s available, but need at least %(need)s"
@@ -280,28 +293,28 @@ msgstr ""
 "Nedostatok voľného miesta na %(path)s: %(free)s voľného miesta, potrebných "
 "je aspoň %(need)s"
 
-#: src/gpodder/sync.py:560
+#: src/gpodder/sync.py:577
 #, python-format
 msgid "Error copying %(from_file)s to %(to_file)s: %(message)s"
 msgstr "Chyba pri kopírovaní %(from_file)s do %(to_file)s: %(message)s"
 
-#: src/gpodder/sync.py:657
+#: src/gpodder/sync.py:674
 msgid "Syncing"
 msgstr "Synchronizácia"
 
-#: src/gpodder/syncui.py:88
+#: src/gpodder/syncui.py:89
 msgid "No device configured"
 msgstr "Žiadne nakonfigurované zariadenia"
 
-#: src/gpodder/syncui.py:89
+#: src/gpodder/syncui.py:90
 msgid "Please set up your device in the preferences dialog."
 msgstr "Konfigurujte vaše zariadenie v okne Nastavenia."
 
-#: src/gpodder/syncui.py:94
+#: src/gpodder/syncui.py:95
 msgid "Cannot open device"
 msgstr "Zariadenie nie je možné otvoriť"
 
-#: src/gpodder/syncui.py:95
+#: src/gpodder/syncui.py:96
 msgid "Please check logs and the settings in the preferences dialog."
 msgstr "Skontrolujte záznamy a konfiguráciu v okne Nastavenia."
 
@@ -326,18 +339,18 @@ msgstr "Aktualizácia bola úspešná"
 msgid "The playlist on your MP3 player has been updated."
 msgstr "Zoznam na vašom MP3 prehrávači bol aktualizovaný."
 
-#: src/gpodder/syncui.py:294 src/gpodder/gtkui/main.py:982
-#: src/gpodder/gtkui/main.py:1185 src/gpodder/gtkui/main.py:3104
-#: src/gpodder/gtkui/main.py:3378
+#: src/gpodder/syncui.py:306 src/gpodder/gtkui/main.py:903
+#: src/gpodder/gtkui/main.py:1106 src/gpodder/gtkui/main.py:3015
+#: src/gpodder/gtkui/main.py:3289
 #: src/gpodder/gtkui/desktop/episodeselector.py:130
 msgid "Episode"
 msgstr "Epizóda"
 
-#: src/gpodder/syncui.py:299
+#: src/gpodder/syncui.py:311
 msgid "Episodes have been deleted on device"
 msgstr "Epizódy boli odstránené zo zariadenia"
 
-#: src/gpodder/syncui.py:311
+#: src/gpodder/syncui.py:323
 msgid "Error writing playlist files"
 msgstr "Chyba pri zapisovaní zoznamov"
 
@@ -349,47 +362,47 @@ msgstr[0] "Pred %(count)d dňom"
 msgstr[1] "Pred %(count)d dňami"
 msgstr[2] "Pred %(count)d dňami"
 
-#: src/gpodder/util.py:560
+#: src/gpodder/util.py:562
 msgid "Today"
 msgstr "Dnes"
 
-#: src/gpodder/util.py:562
+#: src/gpodder/util.py:564
 msgid "Yesterday"
 msgstr "Včera"
 
-#: src/gpodder/util.py:577
+#: src/gpodder/util.py:579
 msgid "kB"
 msgstr "kB"
 
-#: src/gpodder/util.py:578
+#: src/gpodder/util.py:580
 msgid "MB"
 msgstr "MB"
 
-#: src/gpodder/util.py:579
+#: src/gpodder/util.py:581
 msgid "GB"
 msgstr "GB"
 
-#: src/gpodder/util.py:583
+#: src/gpodder/util.py:585
 msgid "KiB"
 msgstr "KiB"
 
-#: src/gpodder/util.py:584
+#: src/gpodder/util.py:586
 msgid "MiB"
 msgstr "MiB"
 
-#: src/gpodder/util.py:585
+#: src/gpodder/util.py:587
 msgid "GiB"
 msgstr "GiB"
 
-#: src/gpodder/util.py:591 src/gpodder/util.py:594
+#: src/gpodder/util.py:593 src/gpodder/util.py:596
 msgid "(unknown)"
 msgstr "(neznáme)"
 
-#: src/gpodder/util.py:601
+#: src/gpodder/util.py:603
 msgid "B"
 msgstr "B"
 
-#: src/gpodder/util.py:1484 src/gpodder/util.py:1506
+#: src/gpodder/util.py:1580 src/gpodder/util.py:1602
 #, python-format
 msgid "%(count)d second"
 msgid_plural "%(count)d seconds"
@@ -397,7 +410,7 @@ msgstr[0] "%(count)d sekunda"
 msgstr[1] "%(count)d sekundy"
 msgstr[2] "%(count)d sekúnd"
 
-#: src/gpodder/util.py:1498
+#: src/gpodder/util.py:1594
 #, python-format
 msgid "%(count)d hour"
 msgid_plural "%(count)d hours"
@@ -405,7 +418,7 @@ msgstr[0] "%(count)d hodina"
 msgstr[1] "%(count)d hodiny"
 msgstr[2] "%(count)d hodín"
 
-#: src/gpodder/util.py:1502
+#: src/gpodder/util.py:1598
 #, python-format
 msgid "%(count)d minute"
 msgid_plural "%(count)d minutes"
@@ -413,45 +426,36 @@ msgstr[0] "%(count)d minúta"
 msgstr[1] "%(count)d minúty"
 msgstr[2] "%(count)d minút"
 
-#: src/gpodder/util.py:1510
+#: src/gpodder/util.py:1606
 msgid "and"
 msgstr "a"
 
-#: src/gpodder/util.py:1546
+#: src/gpodder/util.py:1642
 #, python-format
 msgid "System default program '%(opener)s' not found"
 msgstr "Predvolený program '%(opener)s' nebol nájdený"
 
-#: src/gpodder/util.py:1555
+#: src/gpodder/util.py:1652
 #, python-format
 msgid "Cannot open file/folder '%(filename)s' using default program"
 msgstr ""
 "Súbor alebo priečinok '%(filename)s' nie je možné otvoriť pomocou "
 "predvoleného programu"
 
-#: src/gpodder/util.py:1557
+#: src/gpodder/util.py:1654
 #, python-format
 msgid "Cannot open '%(filename)s' using '%(opener)s'"
 msgstr "'%(filename)s' nie je možné otvoriť pomocou '%(opener)s'"
 
-#: src/gpodder/util.py:1559
+#: src/gpodder/util.py:1656
 msgid "Cannot open file/folder"
 msgstr "Súbor alebo priečinok nie je možné otvoriť"
 
-#: src/gpodder/gtkui/app.py:192
-msgid "Cannot start gPodder"
-msgstr "gPodder nie je možné spustiť"
-
-#: src/gpodder/gtkui/app.py:193
-#, python-format
-msgid "D-Bus error: %s"
-msgstr "Chyba D-Bus: %s"
-
-#: src/gpodder/gtkui/app.py:286
+#: src/gpodder/gtkui/app.py:285
 msgid "About gPodder"
 msgstr "O aplikácii gPodder"
 
-#: src/gpodder/gtkui/app.py:288
+#: src/gpodder/gtkui/app.py:287
 #: src/gpodder/gtkui/desktop/episodeselector.py:330
 #: share/gpodder/extensions/subscription_stats.py:177
 #: share/gpodder/ui/gtk/gpodderconfigeditor.ui.h:2
@@ -459,11 +463,11 @@ msgstr "O aplikácii gPodder"
 msgid "_Close"
 msgstr "_Zavrieť"
 
-#: src/gpodder/gtkui/app.py:310
+#: src/gpodder/gtkui/app.py:309
 msgid "Website"
 msgstr "Webová stránka"
 
-#: src/gpodder/gtkui/app.py:311
+#: src/gpodder/gtkui/app.py:310
 msgid "Bug Tracker"
 msgstr "Nahlasovanie chýb"
 
@@ -501,13 +505,13 @@ msgstr "Predvolená aplikácia"
 msgid "%(status)s (%(progress).0f%%, %(rate)s/s, %(remaining)s)"
 msgstr "%(status)s (%(progress).0f%%, %(rate)s/s, %(remaining)s)"
 
-#: src/gpodder/gtkui/main.py:178 share/applications/gpodder.desktop.in.h:1
+#: src/gpodder/gtkui/main.py:172 share/applications/gpodder.desktop.in.h:1
 msgid "gPodder"
 msgstr "gPodder"
 
-#: src/gpodder/gtkui/main.py:218 src/gpodder/gtkui/main.py:808
-#: src/gpodder/gtkui/main.py:950
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:65
+#: src/gpodder/gtkui/main.py:218 src/gpodder/gtkui/main.py:729
+#: src/gpodder/gtkui/main.py:871
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:68
 msgid "Extensions"
 msgstr "Rozšírenia"
 
@@ -531,35 +535,35 @@ msgstr[2] "%(count)d neúplných súborov"
 msgid "Cleaning up..."
 msgstr "Čistenie..."
 
-#: src/gpodder/gtkui/main.py:584
+#: src/gpodder/gtkui/main.py:505
 msgid "Action"
 msgstr "Akcia"
 
-#: src/gpodder/gtkui/main.py:632
+#: src/gpodder/gtkui/main.py:553
 msgid "Confirm changes from gpodder.net"
 msgstr "Potvrdiť zmeny z gpodder.net"
 
-#: src/gpodder/gtkui/main.py:633
+#: src/gpodder/gtkui/main.py:554
 msgid "Select the actions you want to carry out."
 msgstr "Vyberte akcie, ktoré chcete vykonať."
 
-#: src/gpodder/gtkui/main.py:637
+#: src/gpodder/gtkui/main.py:558
 msgid "A_pply"
 msgstr "_Použiť"
 
-#: src/gpodder/gtkui/main.py:673
+#: src/gpodder/gtkui/main.py:594
 msgid "Uploading subscriptions"
 msgstr "Nahrávanie odberov"
 
-#: src/gpodder/gtkui/main.py:674
+#: src/gpodder/gtkui/main.py:595
 msgid "Your subscriptions are being uploaded to the server."
 msgstr "Vaše odbery sú nahrávané na server."
 
-#: src/gpodder/gtkui/main.py:679
+#: src/gpodder/gtkui/main.py:600
 msgid "List uploaded successfully."
 msgstr "Zoznam bol úspešne nahraný na server."
 
-#: src/gpodder/gtkui/main.py:687
+#: src/gpodder/gtkui/main.py:608
 msgid ""
 "Could not find your device.\n"
 "\n"
@@ -571,56 +575,56 @@ msgstr ""
 "Skontrolujte, že sa prihlasujete používateľským menom (nie emailom)\n"
 "a že názov zariadenia je zhodný s tým vo vašom účte."
 
-#: src/gpodder/gtkui/main.py:693
+#: src/gpodder/gtkui/main.py:614
 msgid "Error while uploading"
 msgstr "Pri nahrávaní došlo k chybe"
 
-#: src/gpodder/gtkui/main.py:1001
+#: src/gpodder/gtkui/main.py:922
 msgid "Size"
 msgstr "Veľkosť"
 
-#: src/gpodder/gtkui/main.py:1006
+#: src/gpodder/gtkui/main.py:927
 msgid "Duration"
 msgstr "Dĺžka"
 
-#: src/gpodder/gtkui/main.py:1011
+#: src/gpodder/gtkui/main.py:932
 msgid "Released"
 msgstr "Vydané"
 
-#: src/gpodder/gtkui/main.py:1019
+#: src/gpodder/gtkui/main.py:940
 msgid "Size+"
 msgstr "Veľkosť+"
 
-#: src/gpodder/gtkui/main.py:1027
+#: src/gpodder/gtkui/main.py:948
 msgid "Duration+"
 msgstr "Dĺžka+"
 
-#: src/gpodder/gtkui/main.py:1205 src/gpodder/gtkui/main.py:1398
+#: src/gpodder/gtkui/main.py:1127 src/gpodder/gtkui/main.py:1320
 #: share/gpodder/ui/gtk/gpodder.ui.h:16
 msgid "Progress"
 msgstr "Priebeh"
 
-#: src/gpodder/gtkui/main.py:1259
+#: src/gpodder/gtkui/main.py:1181
 msgid "No episodes in current view"
 msgstr "Žiadne epizódy v aktuálnom zobrazení"
 
-#: src/gpodder/gtkui/main.py:1261
+#: src/gpodder/gtkui/main.py:1183
 msgid "No episodes available"
 msgstr "Žiadne dostupné epizódy"
 
-#: src/gpodder/gtkui/main.py:1267
+#: src/gpodder/gtkui/main.py:1189
 msgid "No podcasts in this view"
 msgstr "Žiadne podcasty v tomto zobrazení"
 
-#: src/gpodder/gtkui/main.py:1269
+#: src/gpodder/gtkui/main.py:1191
 msgid "No subscriptions"
 msgstr "Žiadne odbery"
 
-#: src/gpodder/gtkui/main.py:1271
+#: src/gpodder/gtkui/main.py:1193
 msgid "No active tasks"
 msgstr "Žiadne aktívne úlohy"
 
-#: src/gpodder/gtkui/main.py:1402 src/gpodder/gtkui/main.py:1404
+#: src/gpodder/gtkui/main.py:1324 src/gpodder/gtkui/main.py:1326
 #, python-format
 msgid "%(count)d active"
 msgid_plural "%(count)d active"
@@ -628,7 +632,7 @@ msgstr[0] "%(count)d aktívny"
 msgstr[1] "%(count)d aktívne"
 msgstr[2] "%(count)d aktívnych"
 
-#: src/gpodder/gtkui/main.py:1406
+#: src/gpodder/gtkui/main.py:1328
 #, python-format
 msgid "%(count)d pausing"
 msgid_plural "%(count)d pausing"
@@ -636,7 +640,7 @@ msgstr[0] "%(count)d sa pozastavuje"
 msgstr[1] "%(count)d sa pozastavujú"
 msgstr[2] "%(count)d sa pozastavuje"
 
-#: src/gpodder/gtkui/main.py:1408
+#: src/gpodder/gtkui/main.py:1330
 #, python-format
 msgid "%(count)d cancelling"
 msgid_plural "%(count)d cancelling"
@@ -644,7 +648,7 @@ msgstr[0] "%(count)d sa ruší"
 msgstr[1] "%(count)d sa rušia"
 msgstr[2] "%(count)d sa ruší"
 
-#: src/gpodder/gtkui/main.py:1410
+#: src/gpodder/gtkui/main.py:1332
 #, python-format
 msgid "%(count)d queued"
 msgid_plural "%(count)d queued"
@@ -652,7 +656,7 @@ msgstr[0] "%(count)d v poradí"
 msgstr[1] "%(count)d v poradí"
 msgstr[2] "%(count)d v poradí"
 
-#: src/gpodder/gtkui/main.py:1412
+#: src/gpodder/gtkui/main.py:1334
 #, python-format
 msgid "%(count)d paused"
 msgid_plural "%(count)d paused"
@@ -660,7 +664,7 @@ msgstr[0] "%(count)d pozastavený"
 msgstr[1] "%(count)d pozastavené"
 msgstr[2] "%(count)d pozastavených"
 
-#: src/gpodder/gtkui/main.py:1414
+#: src/gpodder/gtkui/main.py:1336
 #, python-format
 msgid "%(count)d failed"
 msgid_plural "%(count)d failed"
@@ -668,7 +672,7 @@ msgstr[0] "%(count)d zlyhal"
 msgstr[1] "%(count)d zlyhali"
 msgstr[2] "%(count)d zlyhalo"
 
-#: src/gpodder/gtkui/main.py:1427
+#: src/gpodder/gtkui/main.py:1349
 #, python-format
 msgid "downloading %(count)d file"
 msgid_plural "downloading %(count)d files"
@@ -676,7 +680,7 @@ msgstr[0] "sťahuje sa %(count)d súbor"
 msgstr[1] "sťahujú sa %(count)d súbory"
 msgstr[2] "sťahuje sa %(count)d súborov"
 
-#: src/gpodder/gtkui/main.py:1439
+#: src/gpodder/gtkui/main.py:1361
 #, python-format
 msgid "synchronizing %(count)d file"
 msgid_plural "synchronizing %(count)d files"
@@ -684,7 +688,7 @@ msgstr[0] "synchronizácia %(count)d súboru"
 msgstr[1] "synchronizácia %(count)d súborov"
 msgstr[2] "synchronizácia %(count)d súborov"
 
-#: src/gpodder/gtkui/main.py:1443
+#: src/gpodder/gtkui/main.py:1365
 #, python-format
 msgid "%(queued)d task queued"
 msgid_plural "%(queued)d tasks queued"
@@ -692,50 +696,50 @@ msgstr[0] "%(queued)d úloha v poradí"
 msgstr[1] "%(queued)d úlohy v poradí"
 msgstr[2] "%(queued)d úloh v poradí"
 
-#: src/gpodder/gtkui/main.py:1470
+#: src/gpodder/gtkui/main.py:1392
 msgid "Please report this problem and restart gPodder:"
 msgstr "Nahláste prosím tento problém a reštartujte gPodder:"
 
-#: src/gpodder/gtkui/main.py:1471
+#: src/gpodder/gtkui/main.py:1393
 msgid "Unhandled exception"
 msgstr "Neošetrená výnimka"
 
-#: src/gpodder/gtkui/main.py:1564
+#: src/gpodder/gtkui/main.py:1488
 #, python-format
 msgid "Feedparser error: %s"
 msgstr "Chyba pri spracovaní zdroja: %s"
 
-#: src/gpodder/gtkui/main.py:1580 src/gpodder/gtkui/model.py:444
-#: src/gpodder/gtkui/model.py:787 src/gpodder/gtkui/desktop/channel.py:97
+#: src/gpodder/gtkui/main.py:1504 src/gpodder/gtkui/model.py:444
+#: src/gpodder/gtkui/model.py:787 src/gpodder/gtkui/desktop/channel.py:98
 #, python-format
 msgid "ERROR: %s"
 msgstr "CHYBA: %s"
 
-#: src/gpodder/gtkui/main.py:1694
+#: src/gpodder/gtkui/main.py:1618
 msgid "Could not download some episodes:"
 msgstr "Niektoré epizódy nie je možné stiahnuť:"
 
-#: src/gpodder/gtkui/main.py:1696 src/gpodder/gtkui/main.py:1699
+#: src/gpodder/gtkui/main.py:1620 src/gpodder/gtkui/main.py:1623
 msgid "Downloads finished"
 msgstr "Sťahovanie bolo dokončené"
 
-#: src/gpodder/gtkui/main.py:1702
+#: src/gpodder/gtkui/main.py:1626
 msgid "Downloads failed"
 msgstr "Sťahovanie zlyhalo"
 
-#: src/gpodder/gtkui/main.py:1707
+#: src/gpodder/gtkui/main.py:1631
 msgid "Could not sync some episodes:"
 msgstr "Niektoré epizódy nie je možné synchronizovať:"
 
-#: src/gpodder/gtkui/main.py:1710 src/gpodder/gtkui/main.py:1714
+#: src/gpodder/gtkui/main.py:1634 src/gpodder/gtkui/main.py:1638
 msgid "Device synchronization finished"
 msgstr "Synchronizácia so zariadením bola dokončená"
 
-#: src/gpodder/gtkui/main.py:1718
+#: src/gpodder/gtkui/main.py:1642
 msgid "Device synchronization failed"
 msgstr "Synchronizácia so zariadením zlyhala"
 
-#: src/gpodder/gtkui/main.py:1760
+#: src/gpodder/gtkui/main.py:1684
 #, python-format
 msgid "%(count)d more episode"
 msgid_plural "%(count)d more episodes"
@@ -743,41 +747,35 @@ msgstr[0] "%(count)d ďalšia epizóda"
 msgstr[1] "%(count)d ďalšie epizódy"
 msgstr[2] "%(count)d ďalších epizód"
 
-#: src/gpodder/gtkui/main.py:1777 src/gpodder/gtkui/main.py:3252
+#: src/gpodder/gtkui/main.py:1701 src/gpodder/gtkui/main.py:3163
 msgid "Queueing"
 msgstr "Zaradenie do poradia"
 
-#: src/gpodder/gtkui/main.py:1778
+#: src/gpodder/gtkui/main.py:1702
 msgid "Removing"
 msgstr "Odstránenie"
 
-#: src/gpodder/gtkui/main.py:1845 src/gpodder/gtkui/main.py:3281
-#: src/gpodder/gtkui/main.py:3362
+#: src/gpodder/gtkui/main.py:1769 src/gpodder/gtkui/main.py:3192
+#: src/gpodder/gtkui/main.py:3273
 msgid "Updating..."
 msgstr "Aktualizácia..."
 
-#: src/gpodder/gtkui/main.py:1879 share/gpodder/ui/gtk/gpodder.ui.h:2
+#: src/gpodder/gtkui/main.py:1803 share/gpodder/ui/gtk/gpodder.ui.h:2
 #: share/gpodder/ui/gtk/menus.ui.h:63
 msgid "Start download now"
 msgstr "Spustiť sťahovanie"
 
-#: src/gpodder/gtkui/main.py:1881 src/gpodder/gtkui/main.py:2106
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:207
-#: share/gpodder/ui/gtk/gpodder.ui.h:3 share/gpodder/ui/gtk/menus.ui.h:24
-msgid "Download"
-msgstr "Stiahnuť"
-
-#: src/gpodder/gtkui/main.py:1978
+#: src/gpodder/gtkui/main.py:1922
 msgid "File already exists"
 msgstr "Súbor už existuje"
 
-#: src/gpodder/gtkui/main.py:1980
+#: src/gpodder/gtkui/main.py:1924
 #, python-format
 msgid ""
 "A file named \"%(filename)s\" already exists. Do you want to replace it?"
 msgstr "Súbor s názvom \"%(filename)s\" už existuje. Chcete ho nahradiť?"
 
-#: src/gpodder/gtkui/main.py:2025
+#: src/gpodder/gtkui/main.py:1969
 #, python-format
 msgid ""
 "Error saving to local folder: %(error)r.\n"
@@ -786,143 +784,143 @@ msgstr ""
 "Chyba pri ukladaní do lokálneho priečinka: %(error)r.\n"
 "Chcete pokračovať?"
 
-#: src/gpodder/gtkui/main.py:2027 src/gpodder/gtkui/main.py:2032
+#: src/gpodder/gtkui/main.py:1971 src/gpodder/gtkui/main.py:1976
 msgid "Error saving to local folder"
 msgstr "Chyba pri ukladaní do lokálneho priečinka"
 
-#: src/gpodder/gtkui/main.py:2031
+#: src/gpodder/gtkui/main.py:1975
 #, python-format
 msgid "Error saving to local folder: %(error)r"
 msgstr "Chyba pri ukladaní do lokálneho priečinka: %(error)r"
 
-#: src/gpodder/gtkui/main.py:2056
+#: src/gpodder/gtkui/main.py:2000
 msgid "Error converting file."
 msgstr "Chyba pri prevode súboru."
 
-#: src/gpodder/gtkui/main.py:2056
+#: src/gpodder/gtkui/main.py:2000
 msgid "Bluetooth file transfer"
 msgstr "Prenos súborov cez Bluetooth"
 
-#: src/gpodder/gtkui/main.py:2091 src/gpodder/gtkui/main.py:2150
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:210
+#: src/gpodder/gtkui/main.py:2035 src/gpodder/gtkui/main.py:2094
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:208
 #: share/gpodder/ui/gtk/menus.ui.h:23
 msgid "Open"
 msgstr "Otvoriť"
 
-#: src/gpodder/gtkui/main.py:2094 src/gpodder/gtkui/main.py:2158
+#: src/gpodder/gtkui/main.py:2038 src/gpodder/gtkui/main.py:2102
 #: share/gpodder/ui/gtk/gpodder.ui.h:1 share/gpodder/ui/gtk/menus.ui.h:22
 msgid "Play"
 msgstr "Prehrať"
 
-#: src/gpodder/gtkui/main.py:2096 src/gpodder/gtkui/main.py:2160
+#: src/gpodder/gtkui/main.py:2040 src/gpodder/gtkui/main.py:2104
 msgid "Preview"
 msgstr "Ukážka"
 
-#: src/gpodder/gtkui/main.py:2098 src/gpodder/gtkui/main.py:2162
+#: src/gpodder/gtkui/main.py:2042 src/gpodder/gtkui/main.py:2106
 msgid "Stream"
 msgstr "Prehrať zo siete"
 
-#: src/gpodder/gtkui/main.py:2104 share/gpodder/ui/gtk/gpodder.ui.h:4
+#: src/gpodder/gtkui/main.py:2048 share/gpodder/ui/gtk/gpodder.ui.h:4
 #: share/gpodder/ui/gtk/menus.ui.h:25
 msgid "Pause"
 msgstr "Pozastaviť"
 
-#: src/gpodder/gtkui/main.py:2115 src/gpodder/gtkui/desktop/channel.py:206
+#: src/gpodder/gtkui/main.py:2059 src/gpodder/gtkui/desktop/channel.py:207
 #: share/gpodder/ui/gtk/gpodder.ui.h:5 share/gpodder/ui/gtk/menus.ui.h:26
 msgid "Cancel"
 msgstr "Zrušiť"
 
-#: src/gpodder/gtkui/main.py:2127
+#: src/gpodder/gtkui/main.py:2071
 msgid "Send to"
 msgstr "Odoslať kam"
 
-#: src/gpodder/gtkui/main.py:2321
+#: src/gpodder/gtkui/main.py:2236
 msgid "Please check your media player settings in the preferences dialog."
 msgstr "Skontrolujte konfiguráciu vášho prehrávača médií v okne Nastavenia."
 
-#: src/gpodder/gtkui/main.py:2322
+#: src/gpodder/gtkui/main.py:2237
 msgid "Error opening player"
 msgstr "Chyba pri otváraní prehrávača"
 
-#: src/gpodder/gtkui/main.py:2592
+#: src/gpodder/gtkui/main.py:2502
 msgid "Adding podcasts"
 msgstr "Pridávanie podcastov"
 
-#: src/gpodder/gtkui/main.py:2593
+#: src/gpodder/gtkui/main.py:2503
 msgid "Please wait while episode information is downloaded."
 msgstr "Počkajte, kým budú informácie o epizódach stiahnuté."
 
-#: src/gpodder/gtkui/main.py:2601
+#: src/gpodder/gtkui/main.py:2511
 msgid "Existing subscriptions skipped"
 msgstr "Existujúce odbery boli preskočené"
 
-#: src/gpodder/gtkui/main.py:2602
+#: src/gpodder/gtkui/main.py:2512
 msgid "You are already subscribed to these podcasts:"
 msgstr "Tieto podcasty už odoberáte:"
 
-#: src/gpodder/gtkui/main.py:2610 bin/gpo:350
+#: src/gpodder/gtkui/main.py:2520 bin/gpo:350
 msgid "Podcast requires authentication"
 msgstr "Podcast vyžaduje overenie"
 
-#: src/gpodder/gtkui/main.py:2611 bin/gpo:351
+#: src/gpodder/gtkui/main.py:2521 bin/gpo:351
 #, python-format
 msgid "Please login to %s:"
 msgstr "Prihláste sa na %s:"
 
-#: src/gpodder/gtkui/main.py:2619 src/gpodder/gtkui/main.py:2717
+#: src/gpodder/gtkui/main.py:2529 src/gpodder/gtkui/main.py:2627
 msgid "Authentication failed"
 msgstr "Overenie zlyhalo"
 
-#: src/gpodder/gtkui/main.py:2625
+#: src/gpodder/gtkui/main.py:2535
 msgid "Website redirection detected"
 msgstr "Bolo zistené presmerovanie webovej stránky"
 
-#: src/gpodder/gtkui/main.py:2626
+#: src/gpodder/gtkui/main.py:2536
 #, python-format
 msgid "The URL %(url)s redirects to %(target)s."
 msgstr "URL adresa %(url)s je presmerovaná na %(target)s."
 
-#: src/gpodder/gtkui/main.py:2627
+#: src/gpodder/gtkui/main.py:2537
 msgid "Do you want to visit the website now?"
 msgstr "Chcete navštíviť webovú stránku?"
 
-#: src/gpodder/gtkui/main.py:2636
+#: src/gpodder/gtkui/main.py:2546
 msgid "Could not add some podcasts"
 msgstr "Niektoré podcasty nebolo možné pridať"
 
-#: src/gpodder/gtkui/main.py:2637
+#: src/gpodder/gtkui/main.py:2547
 msgid "Some podcasts could not be added to your list:"
 msgstr "Niektoré podcasty nebolo možné pridať do vášho zoznamu:"
 
-#: src/gpodder/gtkui/main.py:2639
+#: src/gpodder/gtkui/main.py:2549
 msgid "Unknown"
 msgstr "Neznáme"
 
-#: src/gpodder/gtkui/main.py:2726
+#: src/gpodder/gtkui/main.py:2636
 msgid "Redirection detected"
 msgstr "Bolo zistené presmerovanie"
 
-#: src/gpodder/gtkui/main.py:2760
+#: src/gpodder/gtkui/main.py:2671
 msgid "Merging episode actions"
 msgstr "Zlúčenie akcií epizód"
 
-#: src/gpodder/gtkui/main.py:2761
+#: src/gpodder/gtkui/main.py:2672
 msgid "Episode actions from gpodder.net are merged."
 msgstr "Akcie epizód z gpodder.net sú zlúčené"
 
-#: src/gpodder/gtkui/main.py:2787
+#: src/gpodder/gtkui/main.py:2698
 msgid "Cancelling..."
 msgstr "Rušenie..."
 
-#: src/gpodder/gtkui/main.py:2796
+#: src/gpodder/gtkui/main.py:2707
 msgid "Please connect to a network, then try again."
 msgstr "Pripojte sa k sieti a skúste to znovu."
 
-#: src/gpodder/gtkui/main.py:2797
+#: src/gpodder/gtkui/main.py:2708
 msgid "No network connection"
 msgstr "Žiadne sieťové pripojenie"
 
-#: src/gpodder/gtkui/main.py:2818
+#: src/gpodder/gtkui/main.py:2729
 #, python-format
 msgid "Updating %(count)d feed..."
 msgid_plural "Updating %(count)d feeds..."
@@ -930,12 +928,12 @@ msgstr[0] "Aktualizácia %(count)d zdroja..."
 msgstr[1] "Aktualizácia %(count)d zdrojov..."
 msgstr[2] "Aktualizácia %(count)d zdrojov..."
 
-#: src/gpodder/gtkui/main.py:2835
+#: src/gpodder/gtkui/main.py:2746
 #, python-format
 msgid "Updating %(podcast)s (%(position)d/%(total)d)"
 msgstr "Aktualizácia %(podcast)s (%(position)d z %(total)d)"
 
-#: src/gpodder/gtkui/main.py:2881
+#: src/gpodder/gtkui/main.py:2792
 #, python-format
 msgid "%(count)d channel failed to update"
 msgid_plural "%(count)d channels failed to update"
@@ -943,19 +941,19 @@ msgstr[0] "Zlyhala aktualizácia %(count)d zdroja"
 msgstr[1] "Zlyhala aktualizácia %(count)d zdrojov"
 msgstr[2] "Zlyhala aktualizácia %(count)d zdrojov"
 
-#: src/gpodder/gtkui/main.py:2884
+#: src/gpodder/gtkui/main.py:2795
 msgid "Error while updating feeds"
 msgstr "Chyba pri aktualizácii zdrojov"
 
-#: src/gpodder/gtkui/main.py:2916
+#: src/gpodder/gtkui/main.py:2827
 msgid "No new episodes with downloadable content"
 msgstr "Žiadne nové epizódy s obsahom na stiahnutie"
 
-#: src/gpodder/gtkui/main.py:2916
+#: src/gpodder/gtkui/main.py:2827
 msgid "No new episodes"
 msgstr "Žiadne nové epizódy"
 
-#: src/gpodder/gtkui/main.py:2931
+#: src/gpodder/gtkui/main.py:2842
 #, python-format
 msgid "Downloading %(count)d new episode."
 msgid_plural "Downloading %(count)d new episodes."
@@ -963,12 +961,12 @@ msgstr[0] "Sťahovanie %(count)d novej epizódy"
 msgstr[1] "Sťahovanie %(count)d nových epizód"
 msgstr[2] "Sťahovanie %(count)d nových epizód"
 
-#: src/gpodder/gtkui/main.py:2934 src/gpodder/gtkui/main.py:2941
-#: src/gpodder/gtkui/main.py:3401
+#: src/gpodder/gtkui/main.py:2845 src/gpodder/gtkui/main.py:2852
+#: src/gpodder/gtkui/main.py:3312
 msgid "New episodes available"
 msgstr "Sú dostupné nové epizódy"
 
-#: src/gpodder/gtkui/main.py:2938
+#: src/gpodder/gtkui/main.py:2849
 #, python-format
 msgid "%(count)d new episode added to download list."
 msgid_plural "%(count)d new episodes added to download list."
@@ -976,7 +974,7 @@ msgstr[0] "%(count)d nová epizóda bola pridaná do zoznamu sťahovaní"
 msgstr[1] "%(count)d nové epizódy boli pridané do zoznamu sťahovaní"
 msgstr[2] "%(count)d nových epizód bolo pridaných do zoznamu sťahovaní"
 
-#: src/gpodder/gtkui/main.py:2947
+#: src/gpodder/gtkui/main.py:2858
 #, python-format
 msgid "%(count)d new episode available"
 msgid_plural "%(count)d new episodes available"
@@ -984,13 +982,13 @@ msgstr[0] "Dostupná %(count)d nová epizóda"
 msgstr[1] "Dostupné %(count)d nové epizódy"
 msgstr[2] "Dostupných %(count)d nových epizód"
 
-#: src/gpodder/gtkui/main.py:2975 src/gpodder/gtkui/main.py:3671
-#: src/gpodder/gtkui/main.py:3698 src/gpodder/gtkui/interface/common.py:133
-#: src/gpodder/gtkui/interface/common.py:269
-#: src/gpodder/gtkui/desktop/channel.py:145
+#: src/gpodder/gtkui/main.py:2886 src/gpodder/gtkui/main.py:3582
+#: src/gpodder/gtkui/main.py:3609 src/gpodder/gtkui/interface/common.py:158
+#: src/gpodder/gtkui/interface/common.py:294
+#: src/gpodder/gtkui/desktop/channel.py:146
 #: src/gpodder/gtkui/desktop/episodeselector.py:328
-#: src/gpodder/gtkui/desktop/preferences.py:850
-#: src/gpodder/gtkui/desktop/preferences.py:868
+#: src/gpodder/gtkui/desktop/preferences.py:899
+#: src/gpodder/gtkui/desktop/preferences.py:917
 #: share/gpodder/extensions/concatenate_videos.py:40
 #: share/gpodder/ui/gtk/gpodderaddpodcast.ui.h:2
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:2
@@ -1000,15 +998,15 @@ msgstr[2] "Dostupných %(count)d nových epizód"
 msgid "_Cancel"
 msgstr "_Zrušiť"
 
-#: src/gpodder/gtkui/main.py:2976
+#: src/gpodder/gtkui/main.py:2887
 msgid "_Quit"
 msgstr "_Ukončiť"
 
-#: src/gpodder/gtkui/main.py:2978
+#: src/gpodder/gtkui/main.py:2889
 msgid "Quit gPodder"
 msgstr "Ukončiť gPodder"
 
-#: src/gpodder/gtkui/main.py:2979
+#: src/gpodder/gtkui/main.py:2890
 msgid ""
 "You are downloading episodes. You can resume downloads the next time you "
 "start gPodder. Do you want to quit now?"
@@ -1016,11 +1014,11 @@ msgstr ""
 "Prebieha sťahovanie epizód. Sťahovanie je možné obnoviť pri budúcom spustení "
 "gPodderu. Naozaj chcete aplikáciu ukončiť?"
 
-#: src/gpodder/gtkui/main.py:3033 bin/gpo:870
+#: src/gpodder/gtkui/main.py:2944 bin/gpo:870
 msgid "Episodes are locked"
 msgstr "Epizódy sú uzamknuté"
 
-#: src/gpodder/gtkui/main.py:3035 bin/gpo:872
+#: src/gpodder/gtkui/main.py:2946 bin/gpo:872
 msgid ""
 "The selected episodes are locked. Please unlock the episodes that you want "
 "to delete before trying to delete them."
@@ -1028,7 +1026,7 @@ msgstr ""
 "Označené epizódy sú uzamknuté. Pre ich vymazanie je tieto epizódy najprv "
 "potrebné odomknúť."
 
-#: src/gpodder/gtkui/main.py:3042 bin/gpo:879
+#: src/gpodder/gtkui/main.py:2953 bin/gpo:879
 #, python-format
 msgid "Delete %(count)d episode?"
 msgid_plural "Delete %(count)d episodes?"
@@ -1036,19 +1034,19 @@ msgstr[0] "Odstrániť %(count)d epizódu?"
 msgstr[1] "Odstrániť %(count)d epizódy?"
 msgstr[2] "Odstrániť %(count)d epizód?"
 
-#: src/gpodder/gtkui/main.py:3044 bin/gpo:881
+#: src/gpodder/gtkui/main.py:2955 bin/gpo:881
 msgid "Deleting episodes removes downloaded files."
 msgstr "Odstránenie epizód zmaže stiahnuté súbory."
 
-#: src/gpodder/gtkui/main.py:3053
+#: src/gpodder/gtkui/main.py:2964
 msgid "Deleting episodes"
 msgstr "Odstránenie epizód"
 
-#: src/gpodder/gtkui/main.py:3054 bin/gpo:886
+#: src/gpodder/gtkui/main.py:2965 bin/gpo:886
 msgid "Please wait while episodes are deleted"
 msgstr "Počkajte, kým budú epizódy odstránené"
 
-#: src/gpodder/gtkui/main.py:3107
+#: src/gpodder/gtkui/main.py:3018
 #, python-format
 msgid "Select older than %(count)d day"
 msgid_plural "Select older than %(count)d days"
@@ -1056,99 +1054,99 @@ msgstr[0] "Vybrať staršie ako %(count)d deň"
 msgstr[1] "Vybrať staršie ako %(count)d dni"
 msgstr[2] "Vybrať staršie ako %(count)d dní"
 
-#: src/gpodder/gtkui/main.py:3109
+#: src/gpodder/gtkui/main.py:3020
 msgid "Select played"
 msgstr "Vybrať prehrané"
 
-#: src/gpodder/gtkui/main.py:3110
+#: src/gpodder/gtkui/main.py:3021
 msgid "Select finished"
 msgstr "Vybrať dokončené"
 
-#: src/gpodder/gtkui/main.py:3115
+#: src/gpodder/gtkui/main.py:3026
 msgid "Select the episodes you want to delete:"
 msgstr "Vyberte epizódy, ktoré chcete odstrániť:"
 
-#: src/gpodder/gtkui/main.py:3132 share/gpodder/ui/gtk/menus.ui.h:11
+#: src/gpodder/gtkui/main.py:3043 share/gpodder/ui/gtk/menus.ui.h:11
 msgid "Delete episodes"
 msgstr "Odstrániť epizódy"
 
-#: src/gpodder/gtkui/main.py:3135 src/gpodder/gtkui/main.py:3569
+#: src/gpodder/gtkui/main.py:3046 src/gpodder/gtkui/main.py:3480
 msgid "_Delete"
 msgstr "Odst_rániť"
 
-#: src/gpodder/gtkui/main.py:3202 src/gpodder/gtkui/main.py:3543
-#: src/gpodder/gtkui/main.py:3652
+#: src/gpodder/gtkui/main.py:3113 src/gpodder/gtkui/main.py:3454
+#: src/gpodder/gtkui/main.py:3563
 msgid "No podcast selected"
 msgstr "Nevybraný žiaden podcast"
 
-#: src/gpodder/gtkui/main.py:3203
+#: src/gpodder/gtkui/main.py:3114
 msgid "Please select a podcast in the podcasts list to update."
 msgstr "Vyberte podcast, ktorý chcete aktualizovať."
 
-#: src/gpodder/gtkui/main.py:3335
+#: src/gpodder/gtkui/main.py:3246
 #, python-format
 msgid "Download error while downloading %(episode)s: %(message)s"
 msgstr "Chyba sťahovania pri sťahovaní %(episode)s: %(message)s"
 
-#: src/gpodder/gtkui/main.py:3336
+#: src/gpodder/gtkui/main.py:3247
 msgid "Download error"
 msgstr "Chyba sťahovania"
 
-#: src/gpodder/gtkui/main.py:3381
+#: src/gpodder/gtkui/main.py:3292
 msgid "Select the episodes you want to download:"
 msgstr "Vyberte epizódy, ktoré chcete stiahnuť:"
 
-#: src/gpodder/gtkui/main.py:3409
+#: src/gpodder/gtkui/main.py:3320
 msgid "_Mark as old"
 msgstr "Označiť ako s_taré"
 
-#: src/gpodder/gtkui/main.py:3416
+#: src/gpodder/gtkui/main.py:3327
 msgid "Please check for new episodes later."
 msgstr "Skontrolujte prosím nové epizódy neskôr."
 
-#: src/gpodder/gtkui/main.py:3417
+#: src/gpodder/gtkui/main.py:3328
 msgid "No new episodes available"
 msgstr "Žiadne nové epizódy"
 
-#: src/gpodder/gtkui/main.py:3506
+#: src/gpodder/gtkui/main.py:3417
 #, python-format
 msgid "Subscriptions on %(server)s"
 msgstr "Odbery na %(server)s"
 
-#: src/gpodder/gtkui/main.py:3517
+#: src/gpodder/gtkui/main.py:3428
 msgid "Login to gpodder.net"
 msgstr "Prihlásenie na gpodder.net"
 
-#: src/gpodder/gtkui/main.py:3518
+#: src/gpodder/gtkui/main.py:3429
 msgid "Please login to download your subscriptions."
 msgstr "Prihláste sa na stiahnutie vašich odberov."
 
-#: src/gpodder/gtkui/main.py:3544
+#: src/gpodder/gtkui/main.py:3455
 msgid "Please select a podcast in the podcasts list to edit."
 msgstr "Vyberte podcast, ktorý chcete upraviť."
 
-#: src/gpodder/gtkui/main.py:3558
+#: src/gpodder/gtkui/main.py:3469
 #: share/gpodder/extensions/subscription_stats.py:68
 msgid "Podcast"
 msgstr "Podcast"
 
-#: src/gpodder/gtkui/main.py:3564 share/gpodder/ui/gtk/menus.ui.h:16
+#: src/gpodder/gtkui/main.py:3475 share/gpodder/ui/gtk/menus.ui.h:16
 msgid "Delete podcasts"
 msgstr "Odstrániť podcasty"
 
-#: src/gpodder/gtkui/main.py:3565
+#: src/gpodder/gtkui/main.py:3476
 msgid "Select the podcast you want to delete."
 msgstr "Vyberte podcast, ktorý chcete odstrániť."
 
-#: src/gpodder/gtkui/main.py:3578
+#: src/gpodder/gtkui/main.py:3489
 msgid "Deleting podcast"
 msgstr "Odstránenie podcastu"
 
-#: src/gpodder/gtkui/main.py:3579
+#: src/gpodder/gtkui/main.py:3490
 msgid "Please wait while the podcast is deleted"
 msgstr "Počkajte, kým bude podcast odstránený"
 
-#: src/gpodder/gtkui/main.py:3580
+#: src/gpodder/gtkui/main.py:3491
 msgid ""
 "This podcast and all its episodes will be PERMANENTLY DELETED.\n"
 "Are you sure you want to continue?"
@@ -1156,15 +1154,15 @@ msgstr ""
 "Tento podcast a všetky jeho epizódy budú TRVALO ODSTRÁNENÉ.\n"
 "Ste si istý, že chcete pokračovať?"
 
-#: src/gpodder/gtkui/main.py:3582
+#: src/gpodder/gtkui/main.py:3493
 msgid "Deleting podcasts"
 msgstr "Odstránenie podcastov"
 
-#: src/gpodder/gtkui/main.py:3583
+#: src/gpodder/gtkui/main.py:3494
 msgid "Please wait while the podcasts are deleted"
 msgstr "Počkajte, kým budú podcasty odstránené"
 
-#: src/gpodder/gtkui/main.py:3584
+#: src/gpodder/gtkui/main.py:3495
 msgid ""
 "These podcasts and all their episodes will be PERMANENTLY DELETED.\n"
 "Are you sure you want to continue?"
@@ -1172,33 +1170,33 @@ msgstr ""
 "Tieto podcasty a všetky ich epizódy budú TRVALO ODSTRÁNENÉ.\n"
 "Ste si istý, že chcete pokračovať?"
 
-#: src/gpodder/gtkui/main.py:3653
+#: src/gpodder/gtkui/main.py:3564
 msgid "Please select a podcast in the podcasts list to remove."
 msgstr "Vyberte podcast, ktorý chcete odstrániť."
 
-#: src/gpodder/gtkui/main.py:3663
+#: src/gpodder/gtkui/main.py:3574
 msgid "OPML files"
 msgstr "Súbory OPML"
 
-#: src/gpodder/gtkui/main.py:3668
+#: src/gpodder/gtkui/main.py:3579
 msgid "Import from OPML"
 msgstr "Importovať z OPML"
 
-#: src/gpodder/gtkui/main.py:3672 src/gpodder/gtkui/desktop/channel.py:146
-#: src/gpodder/gtkui/desktop/preferences.py:851
-#: src/gpodder/gtkui/desktop/preferences.py:869
+#: src/gpodder/gtkui/main.py:3583 src/gpodder/gtkui/desktop/channel.py:147
+#: src/gpodder/gtkui/desktop/preferences.py:900
+#: src/gpodder/gtkui/desktop/preferences.py:918
 msgid "_Open"
 msgstr "_Otvoriť"
 
-#: src/gpodder/gtkui/main.py:3682
+#: src/gpodder/gtkui/main.py:3593
 msgid "Import podcasts from OPML file"
 msgstr "Importovať podcasty z OPML súboru"
 
-#: src/gpodder/gtkui/main.py:3688
+#: src/gpodder/gtkui/main.py:3599
 msgid "Nothing to export"
 msgstr "Niet čo exportovať"
 
-#: src/gpodder/gtkui/main.py:3689
+#: src/gpodder/gtkui/main.py:3600
 msgid ""
 "Your list of podcast subscriptions is empty. Please subscribe to some "
 "podcasts first before trying to export your subscription list."
@@ -1206,19 +1204,19 @@ msgstr ""
 "Váš zoznam podcastov je prázdny. Pred exportovaním zoznamu podcastov sa "
 "prihláste na odber nejakého podcastu."
 
-#: src/gpodder/gtkui/main.py:3695
+#: src/gpodder/gtkui/main.py:3606
 msgid "Export to OPML"
 msgstr "Exportovať do OPML"
 
-#: src/gpodder/gtkui/main.py:3699 src/gpodder/gtkui/interface/common.py:270
-#: src/gpodder/gtkui/desktop/channel.py:195
-#: src/gpodder/gtkui/desktop/channel.py:203
+#: src/gpodder/gtkui/main.py:3610 src/gpodder/gtkui/interface/common.py:295
+#: src/gpodder/gtkui/desktop/channel.py:196
+#: src/gpodder/gtkui/desktop/channel.py:204
 #: share/gpodder/extensions/concatenate_videos.py:41
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:4
 msgid "_Save"
 msgstr "_Uložiť"
 
-#: src/gpodder/gtkui/main.py:3708
+#: src/gpodder/gtkui/main.py:3619
 #, python-format
 msgid "%(count)d subscription exported"
 msgid_plural "%(count)d subscriptions exported"
@@ -1226,62 +1224,62 @@ msgstr[0] "Bol exportovaný %(count)d podcast"
 msgstr[1] "Boli exportované %(count)d podcasty"
 msgstr[2] "Bolo exportovaných %(count)d podcastov"
 
-#: src/gpodder/gtkui/main.py:3711
+#: src/gpodder/gtkui/main.py:3622
 msgid "Your podcast list has been successfully exported."
 msgstr "Zoznam vašich podcastov bol úspešne exportovaný."
 
-#: src/gpodder/gtkui/main.py:3715
+#: src/gpodder/gtkui/main.py:3626
 msgid "Could not export OPML to file. Please check your permissions."
 msgstr "Nebolo možné exportovať OPML do súboru. Skontrolujte svoje oprávnenia."
 
-#: src/gpodder/gtkui/main.py:3717
+#: src/gpodder/gtkui/main.py:3628
 msgid "OPML export failed"
 msgstr "Export do OPML zlyhal"
 
-#: src/gpodder/gtkui/main.py:3730
+#: src/gpodder/gtkui/main.py:3641
 msgid "Managed by distribution"
 msgstr "Spravované distribúciou"
 
-#: src/gpodder/gtkui/main.py:3731
+#: src/gpodder/gtkui/main.py:3642
 msgid "Please check your distribution for gPodder updates."
 msgstr "Skontrolujte prosím aktualizácie gPodderu vo svojej distribúcii."
 
-#: src/gpodder/gtkui/main.py:3746
+#: src/gpodder/gtkui/main.py:3657
 msgid "Could not check for updates"
 msgstr "Nebolo možné skontrolovať aktualizácie"
 
-#: src/gpodder/gtkui/main.py:3747
+#: src/gpodder/gtkui/main.py:3658
 msgid "Please try again later."
 msgstr "Skúste neskôr prosím."
 
-#: src/gpodder/gtkui/main.py:3752
+#: src/gpodder/gtkui/main.py:3663
 msgid "No updates available"
 msgstr "Žiadne aktualizácie nie sú k dispozícii"
 
-#: src/gpodder/gtkui/main.py:3753
+#: src/gpodder/gtkui/main.py:3664
 msgid "You have the latest version of gPodder."
 msgstr "Máte najnovšiu verziu gPodderu."
 
-#: src/gpodder/gtkui/main.py:3757
+#: src/gpodder/gtkui/main.py:3668
 msgid "New version available"
 msgstr "Nová verzia je k dispozícii"
 
-#: src/gpodder/gtkui/main.py:3759
+#: src/gpodder/gtkui/main.py:3670
 #, python-format
 msgid "Installed version: %s"
 msgstr "Nainštalovaná verzia: %s"
 
-#: src/gpodder/gtkui/main.py:3760
+#: src/gpodder/gtkui/main.py:3671
 #, python-format
 msgid "Newest version: %s"
 msgstr "Najnovšia verzia: %s"
 
-#: src/gpodder/gtkui/main.py:3761
+#: src/gpodder/gtkui/main.py:3672
 #, python-format
 msgid "Release date: %s"
 msgstr "Dátum vydania: %s"
 
-#: src/gpodder/gtkui/main.py:3763
+#: src/gpodder/gtkui/main.py:3674
 msgid "Download the latest version from gpodder.org?"
 msgstr "Stiahnuť najnovšiu verziu z gpodder.org?"
 
@@ -1291,8 +1289,8 @@ msgid "released %s"
 msgstr "vydané %s"
 
 #: src/gpodder/gtkui/model.py:59 src/gpodder/gtkui/model.py:77
-#: src/gpodder/gtkui/model.py:303 src/gpodder/gtkui/shownotes.py:212
-#: src/gpodder/gtkui/shownotes.py:355
+#: src/gpodder/gtkui/model.py:303 src/gpodder/gtkui/shownotes.py:211
+#: src/gpodder/gtkui/shownotes.py:354
 #, python-format
 msgid "from %s"
 msgstr "od %s"
@@ -1382,24 +1380,24 @@ msgstr "zo všetkých podcastov"
 msgid "Subscription paused"
 msgstr "Pozastavený odber"
 
-#: src/gpodder/gtkui/shownotes.py:69
+#: src/gpodder/gtkui/shownotes.py:68
 #, python-format
 msgid "%(date)s | %(size)s | %(duration)s"
 msgstr "%(date)s | %(size)s | %(duration)s"
 
-#: src/gpodder/gtkui/shownotes.py:156
+#: src/gpodder/gtkui/shownotes.py:155
 msgid "Please select an episode"
 msgstr "Vyberte epizódu"
 
-#: src/gpodder/gtkui/shownotes.py:262
+#: src/gpodder/gtkui/shownotes.py:261
 msgid "Open Episode Title Link"
 msgstr "Otvoriť adresu epizódy"
 
-#: src/gpodder/gtkui/shownotes.py:267
+#: src/gpodder/gtkui/shownotes.py:266
 msgid "Copy Episode Title Link Address"
 msgstr "Kopírovať adresu epizódy"
 
-#: src/gpodder/gtkui/shownotes.py:362
+#: src/gpodder/gtkui/shownotes.py:361
 #, python-format
 msgid ""
 "<div id=\"gpodder-title\">\n"
@@ -1412,11 +1410,11 @@ msgstr ""
 "<p>%(subheading)s</p>\n"
 "<p>%(details)s</p></div>\n"
 
-#: src/gpodder/gtkui/shownotes.py:402
+#: src/gpodder/gtkui/shownotes.py:401
 msgid "Open shownotes in web browser"
 msgstr "Otvoriť poznámky k epizóde v prehliadači"
 
-#: src/gpodder/gtkui/shownotes.py:408
+#: src/gpodder/gtkui/shownotes.py:407
 msgid "Open link in web browser"
 msgstr "Otvoriť odkaz v prehliadači"
 
@@ -1428,45 +1426,52 @@ msgstr "Niet čo vložiť."
 msgid "Clipboard is empty"
 msgstr "Schránka je prázdna"
 
-#: src/gpodder/gtkui/interface/common.py:129
+#: src/gpodder/gtkui/interface/common.py:95
+#, fuzzy
+#| msgid "Password"
+msgid "Hide Password"
+msgstr "Heslo"
+
+#: src/gpodder/gtkui/interface/common.py:95
+#: src/gpodder/gtkui/interface/common.py:252
+msgid "Show Password"
+msgstr "Ukázať heslo"
+
+#: src/gpodder/gtkui/interface/common.py:154
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:3
 #: share/gpodder/ui/gtk/gpodderepisodeselector.ui.h:4
 msgid "_OK"
 msgstr "_OK"
 
-#: src/gpodder/gtkui/interface/common.py:176
+#: src/gpodder/gtkui/interface/common.py:201
 msgid "Username"
 msgstr "Používateľské meno"
 
-#: src/gpodder/gtkui/interface/common.py:179
+#: src/gpodder/gtkui/interface/common.py:204
 msgid "New user"
 msgstr "Nový používateľ"
 
-#: src/gpodder/gtkui/interface/common.py:186
+#: src/gpodder/gtkui/interface/common.py:211
 msgid "Login"
 msgstr "Prihlásiť"
 
-#: src/gpodder/gtkui/interface/common.py:188
+#: src/gpodder/gtkui/interface/common.py:213
 msgid "Authentication required"
 msgstr "Vyžadované overenie"
 
-#: src/gpodder/gtkui/interface/common.py:197
+#: src/gpodder/gtkui/interface/common.py:222
 msgid "hostname or root URL (e.g. https://gpodder.net)"
 msgstr "meno hostiteľa alebo koreňová adresa URL (napr. https://gpodder.net)"
 
-#: src/gpodder/gtkui/interface/common.py:218
+#: src/gpodder/gtkui/interface/common.py:243
 msgid "Server"
 msgstr "Server"
 
-#: src/gpodder/gtkui/interface/common.py:224
+#: src/gpodder/gtkui/interface/common.py:249
 msgid "Password"
 msgstr "Heslo"
 
-#: src/gpodder/gtkui/interface/common.py:227
-msgid "Show Password"
-msgstr "Ukázať heslo"
-
-#: src/gpodder/gtkui/interface/common.py:264
+#: src/gpodder/gtkui/interface/common.py:289
 #: share/gpodder/ui/gtk/gpodderexporttolocalfolder.ui.h:1
 msgid "Select destination"
 msgstr "Vybrať umiestnenie"
@@ -1489,33 +1494,33 @@ msgstr ""
 msgid "Error setting option"
 msgstr "Chyba pri nastavovaní možnosti"
 
-#: src/gpodder/gtkui/desktop/channel.py:128
+#: src/gpodder/gtkui/desktop/channel.py:129
 msgid "Add section"
 msgstr "Pridať sekciu"
 
-#: src/gpodder/gtkui/desktop/channel.py:128
+#: src/gpodder/gtkui/desktop/channel.py:129
 msgid "New section:"
 msgstr "Nová sekcia:"
 
-#: src/gpodder/gtkui/desktop/channel.py:129
+#: src/gpodder/gtkui/desktop/channel.py:130
 #: share/gpodder/ui/gtk/gpodderaddpodcast.ui.h:3
 msgid "_Add"
 msgstr "_Pridať"
 
-#: src/gpodder/gtkui/desktop/channel.py:142
+#: src/gpodder/gtkui/desktop/channel.py:143
 msgid "Select new podcast cover artwork"
 msgstr "Vyberte nový obal podcastu"
 
-#: src/gpodder/gtkui/desktop/channel.py:174
+#: src/gpodder/gtkui/desktop/channel.py:175
 msgid "You can only drop a single image or URL here."
 msgstr "Sem môžete umiestniť iba jeden obrázok alebo adresu URL."
 
-#: src/gpodder/gtkui/desktop/channel.py:175
-#: src/gpodder/gtkui/desktop/channel.py:187
+#: src/gpodder/gtkui/desktop/channel.py:176
+#: src/gpodder/gtkui/desktop/channel.py:188
 msgid "Drag and drop"
 msgstr "Presunutie myšou"
 
-#: src/gpodder/gtkui/desktop/channel.py:186
+#: src/gpodder/gtkui/desktop/channel.py:187
 msgid "You can only drop local files and http:// URLs here."
 msgstr "Sem môžete umiestniť iba lokálne súbory a http:// adresy."
 
@@ -1571,34 +1576,34 @@ msgstr[2] ""
 "Exportovať zvyšných %(count)d epizód do tohto priečinka pod ich predvoleným "
 "menom"
 
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:203
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:201
 msgid "Search:"
 msgstr "Hľadať:"
 
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:204
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:202
 msgid "Search"
 msgstr "Hľadať"
 
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:206
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:204
 #: share/gpodder/ui/gtk/gpodderaddpodcast.ui.h:4
 msgid "URL:"
 msgstr "URL adresa:"
 
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:209
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:207
 msgid "Filename:"
 msgstr "Názov súboru:"
 
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:230
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:228
 msgid "Please wait while the podcast list is downloaded"
 msgstr "Počkajte, kým bude zoznam podcastov stiahnutý."
 
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:263
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:261
 #, fuzzy
 #| msgid "Error: %s"
 msgid "Error"
 msgstr "Chyba: %s"
 
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:267
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:265
 #, fuzzy, python-format
 #| msgid "Error: %s"
 msgid ""
@@ -1607,11 +1612,11 @@ msgid ""
 "%s"
 msgstr "Chyba: %s"
 
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:270
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:268
 msgid "No results"
 msgstr ""
 
-#: src/gpodder/gtkui/desktop/podcastdirectory.py:271
+#: src/gpodder/gtkui/desktop/podcastdirectory.py:269
 #, fuzzy
 #| msgid "No podcasts found."
 msgid "Sorry, no podcasts were found"
@@ -1635,7 +1640,7 @@ msgid "Download immediately"
 msgstr "Stiahnuť ihneď"
 
 #: src/gpodder/gtkui/desktop/preferences.py:69
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:63
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:64
 msgid "None"
 msgstr "Žiadne"
 
@@ -1687,45 +1692,42 @@ msgstr ""
 msgid "HTTP"
 msgstr ""
 
-#: src/gpodder/gtkui/desktop/preferences.py:499
-msgid "Name"
-msgstr "Meno"
-
-#: src/gpodder/gtkui/desktop/preferences.py:551
-msgid "Documentation"
-msgstr "Dokumentácia"
-
-#: src/gpodder/gtkui/desktop/preferences.py:556
+#: src/gpodder/gtkui/desktop/preferences.py:482
+#: src/gpodder/gtkui/desktop/preferences.py:584
 msgid "Extension info"
 msgstr "Informácie o rozšírení"
 
-#: src/gpodder/gtkui/desktop/preferences.py:561
-msgid "Support the author"
-msgstr "Podporiť"
+#: src/gpodder/gtkui/desktop/preferences.py:527
+msgid "Name"
+msgstr "Meno"
 
-#: src/gpodder/gtkui/desktop/preferences.py:604 bin/gpo:1084
+#: src/gpodder/gtkui/desktop/preferences.py:579
+msgid "Documentation"
+msgstr "Dokumentácia"
+
+#: src/gpodder/gtkui/desktop/preferences.py:627 bin/gpo:1084
 msgid "Extension cannot be activated"
 msgstr "Rozšírenie nie je možné aktivovať"
 
-#: src/gpodder/gtkui/desktop/preferences.py:656
+#: src/gpodder/gtkui/desktop/preferences.py:694
 msgid "Configure audio player"
 msgstr "Nastaviť prehrávač audia"
 
-#: src/gpodder/gtkui/desktop/preferences.py:657
-#: src/gpodder/gtkui/desktop/preferences.py:667
+#: src/gpodder/gtkui/desktop/preferences.py:695
+#: src/gpodder/gtkui/desktop/preferences.py:705
 msgid "Command:"
 msgstr "Príkaz:"
 
-#: src/gpodder/gtkui/desktop/preferences.py:666
+#: src/gpodder/gtkui/desktop/preferences.py:704
 msgid "Configure video player"
 msgstr "Nastaviť prehrávač videa"
 
-#: src/gpodder/gtkui/desktop/preferences.py:679
-#: src/gpodder/gtkui/desktop/preferences.py:703
+#: src/gpodder/gtkui/desktop/preferences.py:717
+#: src/gpodder/gtkui/desktop/preferences.py:741
 msgid "manually"
 msgstr "manuálne"
 
-#: src/gpodder/gtkui/desktop/preferences.py:705
+#: src/gpodder/gtkui/desktop/preferences.py:743
 #, python-format
 msgid "after %(count)d day"
 msgid_plural "after %(count)d days"
@@ -1733,11 +1735,11 @@ msgstr[0] "po %(count)d dni"
 msgstr[1] "po %(count)d dňoch"
 msgstr[2] "po %(count)d dňoch"
 
-#: src/gpodder/gtkui/desktop/preferences.py:739
+#: src/gpodder/gtkui/desktop/preferences.py:777
 msgid "Replace subscription list on server"
 msgstr "Nahradiť zoznam podcastov na serveri"
 
-#: src/gpodder/gtkui/desktop/preferences.py:740
+#: src/gpodder/gtkui/desktop/preferences.py:778
 msgid ""
 "Remote podcasts that have not been added locally will be removed on the "
 "server. Continue?"
@@ -1745,15 +1747,15 @@ msgstr ""
 "Podcasty na serveri, ktoré neboli pridané lokálne, budú odstránené. "
 "Pokračovať?"
 
-#: src/gpodder/gtkui/desktop/preferences.py:847
+#: src/gpodder/gtkui/desktop/preferences.py:896
 msgid "Select folder for mount point"
 msgstr "Vyberte priečinok pre prípojný bod"
 
-#: src/gpodder/gtkui/desktop/preferences.py:865
+#: src/gpodder/gtkui/desktop/preferences.py:914
 msgid "Select folder for playlists"
 msgstr "Vyberte priečinok pre zoznamy skladieb"
 
-#: src/gpodder/gtkui/desktop/preferences.py:879
+#: src/gpodder/gtkui/desktop/preferences.py:928
 msgid "The playlists folder must be on the device"
 msgstr "Priečinok zoznamov skladieb musí byť na zariadení"
 
@@ -1781,50 +1783,419 @@ msgstr "Obľúbené skladby používateľa %s na Soundcloud"
 msgid "Tracks favorited by %s on Soundcloud."
 msgstr "Skladby označené ako obľúbené používateľom %s na Soundcloud."
 
-#: share/gpodder/extensions/audio_converter.py:20
+#: share/gpodder/extensions/10_youtube-dl.py:39
+msgid ""
+"Manage YouTube subscriptions using youtube-dl (pip install youtube_dl) or yt-"
+"dlp (pip install yt-dlp)"
+msgstr ""
+"Spravovať YouTube odbery pomocou youtube-dl (pip install youtube_dl) alebo "
+"yt-dlp (pip install yt-dlp)"
+
+#: share/gpodder/extensions/10_youtube-dl.py:45
+#, python-format
+msgid ""
+"Your version of youtube-dl/yt-dlp %(have_version)s has known issues, please "
+"upgrade to %(want_version)s or newer."
+msgstr ""
+"Vaša youtube-dl/yt-dlp verzia %(have_version)s má známe problémy, "
+"aktualizujte prosím na verziu %(want_version)s alebo novšiu."
+
+#: share/gpodder/extensions/10_youtube-dl.py:538
+msgid "This channel does not have a videos tab"
+msgstr ""
+
+#: share/gpodder/extensions/10_youtube-dl.py:587
+msgid "Not checked"
+msgstr ""
+
+#: share/gpodder/extensions/10_youtube-dl.py:620
+msgid "Old youtube-dl"
+msgstr "Staré youtube-dl"
+
+#: share/gpodder/extensions/10_youtube-dl.py:624
+msgid "Download with youtube-dl"
+msgstr "Stiahnuť s youtube-dl"
+
+#: share/gpodder/extensions/10_youtube-dl.py:684
+#, fuzzy, python-format
+#| msgid "Installed version: %s"
+msgid "Available version: %(version)s"
+msgstr "Nainštalovaná verzia: %s"
+
+#: share/gpodder/extensions/10_youtube-dl.py:687
+#, fuzzy
+#| msgid "No updates available"
+msgid "No update available"
+msgstr "Žiadne aktualizácie nie sú k dispozícii"
+
+#: share/gpodder/extensions/10_youtube-dl.py:690
+#, fuzzy
+#| msgid "Could not check for updates"
+msgid "Error checking for update"
+msgstr "Nebolo možné skontrolovať aktualizácie"
+
+#: share/gpodder/extensions/10_youtube-dl.py:718
+msgid ""
+"Parse YouTube channel feeds with youtube-dl to access more than 15 episodes"
+msgstr ""
+"Spracovať YouTube zdroje s youtube-dl pre prístup k viac ako 15 epizódam"
+
+#: share/gpodder/extensions/10_youtube-dl.py:725
+msgid "Download all supported episodes with youtube-dl"
+msgstr "Stiahnuť všetky podporované epizódy s youtube-dl"
+
+#: share/gpodder/extensions/10_youtube-dl.py:730
+msgid ""
+"youtube-dl provides access to additional YouTube formats and DRM content.  "
+"Episodes from non-YouTube channels, that have youtube-dl support, will "
+"<b>fail</b> to download unless you manually <a href=\"https://"
+"gpodder.github.io/docs/youtube.html#formats\">add custom formats</a> for "
+"each site.  <b>Download with youtube-dl</b> appears in the episode menu when "
+"this option is disabled, and can be used to manually download from supported "
+"sites."
+msgstr ""
+"youtube-dl poskytuje prístup k ďalším YouTube formátom a DRM obsahu.  "
+"Epizódy, ktoré nepochádzajú z YouTube kanálov, a youtube-dl ich podporuje, "
+"<b>nebudú</b> stiahnuté, pokiaľ nepridáte <a href=\"https://"
+"gpodder.github.io/docs/youtube.html#formats\">vlastné formáty</a> pre každú "
+"stránku.  Keď je táto možnosť zakázaná, objaví sa v menu epizódy položka "
+"<b>Stiahnuť s youtube-dl</b>, ktorú je možné použiť na manuálne sťahovanie z "
+"podporovaných stránok."
+
+#: share/gpodder/extensions/10_youtube-dl.py:741
+msgid "Embed all available subtitles in downloaded video"
+msgstr "Vložiť všetky dostupné titulky do stiahnutých videí"
+
+#: share/gpodder/extensions/10_youtube-dl.py:746
+msgid "Read youtube-dl/yt-dlp config file for additional options"
+msgstr ""
+
+#: share/gpodder/extensions/10_youtube-dl.py:751
+msgid ""
+"The <a href=\"https://gpodder.github.io/docs/extensions/youtubedl.html#read-"
+"settings-from-youtube-dl-or-yt-dlp-config-file\">config file</a> must be "
+"<b>created</b> if you do not already have one."
+msgstr ""
+
+#: share/gpodder/extensions/10_youtube-dl.py:759
+msgid ""
+"The \"ffmpeg\" command was not found. FFmpeg is required for embedding "
+"subtitles."
+msgstr ""
+"Príkaz \"ffmpeg\" nebol nájdený. FFmpeg je potrebný na vloženie titulkov."
+
+#: share/gpodder/extensions/10_youtube-dl.py:767
+#, python-format
+msgid "Note: You need to restart gpodder after updating %s"
+msgstr ""
+
+#: share/gpodder/extensions/10_youtube-dl.py:770
+#, fuzzy
+#| msgid "Could not check for updates"
+msgid "Check for update"
+msgstr "Nebolo možné skontrolovať aktualizácie"
+
+#: share/gpodder/extensions/10_youtube-dl.py:772
+#, fuzzy
+#| msgid "Installed version: %s"
+msgid "Available version:"
+msgstr "Nainštalovaná verzia: %s"
+
+#: share/gpodder/extensions/10_youtube-dl.py:773
+#, fuzzy
+#| msgid "Update podcast"
+msgid "Update"
+msgstr "Aktualizovať podcast"
+
+#: share/gpodder/extensions/10_youtube-dl.py:787
+msgid "youtube-dl"
+msgstr "youtube-dl"
+
+#: share/gpodder/extensions/20_audio_converter.py:24
 msgid "Convert audio files"
 msgstr "Prevod audio súborov"
 
-#: share/gpodder/extensions/audio_converter.py:21
+#: share/gpodder/extensions/20_audio_converter.py:25
 msgid "Transcode audio files to mp3/ogg"
 msgstr "Prekódovať audio súbory na mp3/ogg"
 
-#: share/gpodder/extensions/audio_converter.py:93
-#: share/gpodder/extensions/video_converter.py:84
+#: share/gpodder/extensions/20_audio_converter.py:97
+#: share/gpodder/extensions/20_video_converter.py:83
 #, python-format
 msgid "Convert to %(format)s"
 msgstr "Previesť na %(format)s"
 
-#: share/gpodder/extensions/audio_converter.py:134
-#: share/gpodder/extensions/rockbox_convert2mp4.py:65
-#: share/gpodder/extensions/video_converter.py:115
+#: share/gpodder/extensions/20_audio_converter.py:138
+#: share/gpodder/extensions/20_video_converter.py:114
+#: share/gpodder/extensions/30_rockbox_convert2mp4.py:65
 msgid "File converted"
 msgstr "Súbor bol prevedený"
 
-#: share/gpodder/extensions/audio_converter.py:137
-#: share/gpodder/extensions/video_converter.py:118
+#: share/gpodder/extensions/20_audio_converter.py:141
+#: share/gpodder/extensions/20_video_converter.py:117
 msgid "Conversion failed"
 msgstr "Pri prevode došlo k chybe"
 
-#: share/gpodder/extensions/command_on_download.py:17
-msgid "Run a Command on Download"
+#: share/gpodder/extensions/20_audio_converter.py:163
+msgid "Add Context Menu Option"
+msgstr ""
+
+#: share/gpodder/extensions/20_audio_converter.py:175
+msgid "Output type:"
+msgstr ""
+
+#: share/gpodder/extensions/20_audio_converter.py:186
+msgid "AudioConverter"
+msgstr ""
+
+#: share/gpodder/extensions/20_video_converter.py:20
+msgid "Convert video files"
+msgstr "Previesť videosúbory"
+
+#: share/gpodder/extensions/20_video_converter.py:21
+msgid "Transcode video files to avi/mp4/m4v"
+msgstr "Prekódovať videosúbory na avi/mp4/m4v"
+
+#: share/gpodder/extensions/30_normalize_audio.py:21
+msgid "Normalize audio with re-encoding"
+msgstr "Normalizovať audio opätovným kódovaním"
+
+#: share/gpodder/extensions/30_normalize_audio.py:22
+msgid "Normalize the volume of audio files with normalize-audio"
+msgstr "Normalizovať úroveň hlasitosti"
+
+#: share/gpodder/extensions/30_normalize_audio.py:105
+msgid "File normalized"
+msgstr "Súbor bol normalizovaný"
+
+#: share/gpodder/extensions/30_rockbox_convert2mp4.py:26
+msgid "Convert video files to MP4 for Rockbox"
+msgstr "Previesť videosúbory do MP4 pre Rockbox"
+
+#: share/gpodder/extensions/30_rockbox_convert2mp4.py:27
+msgid "Converts all videos to a Rockbox-compatible format"
+msgstr "Prevedie všetky videá na kompatibilný formát pre Rockbox"
+
+#: share/gpodder/extensions/40_rm_ogg_cover.py:37
+msgid "Remove cover art from OGG files"
+msgstr "Odstrániť obal zo súborov OGG"
+
+#: share/gpodder/extensions/40_rm_ogg_cover.py:38
+msgid "removes coverart from all downloaded ogg files"
+msgstr "Odstráni obal zo všetkých stiahnutých súborov OGG"
+
+#: share/gpodder/extensions/40_rm_ogg_cover.py:66
+msgid "Remove cover art"
+msgstr "Odstrániť obal"
+
+#: share/gpodder/extensions/50_tagging.py:55
+msgid "Tag downloaded files using Mutagen"
+msgstr "Tagovať stiahnuté súbory pomocou Mutagenu"
+
+#: share/gpodder/extensions/50_tagging.py:56
+msgid "Add episode and podcast titles to MP3/OGG tags"
+msgstr "Pridať názvy epizód a podcastov do MP3/OGG tagov"
+
+#: share/gpodder/extensions/50_tagging.py:539
+msgid "Only Remove Existing Tags"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:544
+msgid "Modify tags"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:549
+msgid "Remove existing tags before writing"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:556
+msgid "Write Title tag"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:561
+msgid "Write Album tag"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:566
+msgid "Write Artist tag (to same as Album)"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:571
+msgid "Write Subtitle tag"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:576
+msgid "Write Comments tag (to same as Subtitle)"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:581
+msgid "Note: Subtitle is often very long. Can cause parsing issues."
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:585
+msgid "Write Genre tag"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:590
+msgid "Write Publish Date tag"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:597
+#, fuzzy
+#| msgid "Remove from list"
+msgid "Remove Album from Title (if present)"
+msgstr "Odstrániť zo zoznamu"
+
+#: share/gpodder/extensions/50_tagging.py:607
+msgid "Genre tag:"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:617
+#, fuzzy
+#| msgid "Remove cover art"
+msgid "Embed Coverart"
+msgstr "Odstrániť obal"
+
+#: share/gpodder/extensions/50_tagging.py:622
+msgid "Prefer channel coverart"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:627
+#: share/gpodder/extensions/rockbox_coverart.py:173
+msgid "Process art: convert, resize, and make baseline"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:633
+msgid ""
+"Enable conversion and resizing of art.\n"
+"\n"
+" If enabled, convert art to desired format (default JPEG) and size (default "
+"500px),\n"
+" and if format is JPEG, write as Baseline (rather than Progressive) format.\n"
+" If disabled, embed art as-is."
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:650
+#: share/gpodder/extensions/rockbox_coverart.py:202
+msgid "Image size (px):"
+msgstr ""
+
+#: share/gpodder/extensions/50_tagging.py:663
+#, fuzzy
+#| msgid "Device type:"
+msgid "Image type:"
+msgstr "Typ zariadenia:"
+
+#: share/gpodder/extensions/50_tagging.py:677
+msgid "Tagging"
+msgstr ""
+
+#: share/gpodder/extensions/80_rename_download.py:22
+msgid "Rename episodes after download"
+msgstr "Premenovať epizódy po stiahnutí"
+
+#: share/gpodder/extensions/80_rename_download.py:23
+msgid "Rename episodes to \"<Episode Title>.<ext>\" on download"
+msgstr "Premenovať epizódy po stiahnutí na \"<Názov epizódy>.<prípona>\""
+
+#: share/gpodder/extensions/80_rename_download.py:57
+#: share/gpodder/extensions/80_rename_download.py:64
+#: share/gpodder/extensions/80_rename_download.py:86
+msgid "Rename all downloaded episodes"
+msgstr "Premenovať všetky stiahnuté epizódy"
+
+#: share/gpodder/extensions/80_rename_download.py:63
+msgid "No downloaded episodes to rename"
+msgstr "Žiadne stiahnuté epizódy na premenovanie"
+
+#: share/gpodder/extensions/80_rename_download.py:69
+msgid "Renaming all downloaded episodes"
+msgstr "Premenovanie všetkých stiahnutých epizód"
+
+#: share/gpodder/extensions/80_rename_download.py:83
+#, python-format
+msgid "Renamed %(count)d downloaded episode"
+msgid_plural "Renamed %(count)d downloaded episodes"
+msgstr[0] "Premenovaná %(count)d stiahnutá epizóda"
+msgstr[1] "Premenované %(count)d stiahnuté epizódy"
+msgstr[2] "Premenovaných %(count)d stiahnutých epizód"
+
+#: share/gpodder/extensions/80_rename_download.py:137
+msgid "Add Sort Date"
+msgstr ""
+
+#: share/gpodder/extensions/80_rename_download.py:142
+#, fuzzy
+#| msgid "gPodder Podcast Client"
+msgid "Add Podcast Title"
+msgstr "Podcastový klient gPodder"
+
+#: share/gpodder/extensions/80_rename_download.py:147
+msgid "Put Sortdate After Podcast Title"
+msgstr ""
+
+#: share/gpodder/extensions/80_rename_download.py:156
+#, fuzzy
+#| msgid "Rename episodes after download"
+msgid "RenameAfterDownload"
+msgstr "Premenovať epizódy po stiahnutí"
+
+#: share/gpodder/extensions/90_command_on_download.py:20
+#, fuzzy
+#| msgid "Run a Command on Download"
+msgid "Run a command after download"
 msgstr "Spustiť príkaz po stiahnutí"
 
-#: share/gpodder/extensions/command_on_download.py:18
+#: share/gpodder/extensions/90_command_on_download.py:21
 msgid "Run a predefined external command upon download completion."
 msgstr "Spustiť preddefinovaný externý príkaz po dokončení sťahovania."
 
-#: share/gpodder/extensions/command_on_sync.py:17
+#: share/gpodder/extensions/90_command_on_download.py:84
+#: share/gpodder/extensions/command_on_sync.py:62
+#, fuzzy
+#| msgid "Command:"
+msgid "Command: "
+msgstr "Príkaz:"
+
+#: share/gpodder/extensions/90_command_on_download.py:94
+msgid "CmdOnDwnld"
+msgstr ""
+
+#: share/gpodder/extensions/91_enqueue_in_mediaplayer.py:22
+msgid "Enqueue/Resume in media players"
+msgstr "Pridať do poradia/Pokračovať v prehrávačoch medií"
+
+#: share/gpodder/extensions/91_enqueue_in_mediaplayer.py:23
+msgid ""
+"Add a context menu item for enqueueing/resuming playback of episodes in "
+"installed media players"
+msgstr ""
+"Pridať položku kontextového menu pre pridanie do poradia/pokračovanie v "
+"prehrávaní v nainštalovaných prehrávačoch médií"
+
+#: share/gpodder/extensions/91_enqueue_in_mediaplayer.py:40
+msgid "Enqueue in"
+msgstr "Pridať do poradia v"
+
+#: share/gpodder/extensions/91_enqueue_in_mediaplayer.py:100
+msgid "Resume in"
+msgstr "Pokračovať v"
+
+#: share/gpodder/extensions/command_on_sync.py:20
 #, fuzzy
 #| msgid "Run a Command on Download"
-msgid "Run a Command on Sync"
+msgid "Run a command after sync"
 msgstr "Spustiť príkaz po stiahnutí"
 
-#: share/gpodder/extensions/command_on_sync.py:18
+#: share/gpodder/extensions/command_on_sync.py:21
 #, fuzzy
 #| msgid "Run a predefined external command upon download completion."
 msgid "Run a custom external command upon sync completion."
 msgstr "Spustiť preddefinovaný externý príkaz po dokončení sťahovania."
+
+#: share/gpodder/extensions/command_on_sync.py:72
+msgid "CmdOnSync"
+msgstr ""
 
 #: share/gpodder/extensions/concatenate_videos.py:19
 #: share/gpodder/extensions/concatenate_videos.py:103
@@ -1860,26 +2231,6 @@ msgstr "Chyba pri prevode videí"
 msgid "Concatenation result"
 msgstr "Výsledok zreťazenia"
 
-#: share/gpodder/extensions/enqueue_in_mediaplayer.py:22
-msgid "Enqueue/Resume in media players"
-msgstr "Pridať do poradia/Pokračovať v prehrávačoch medií"
-
-#: share/gpodder/extensions/enqueue_in_mediaplayer.py:23
-msgid ""
-"Add a context menu item for enqueueing/resuming playback of episodes in "
-"installed media players"
-msgstr ""
-"Pridať položku kontextového menu pre pridanie do poradia/pokračovanie v "
-"prehrávaní v nainštalovaných prehrávačoch médií"
-
-#: share/gpodder/extensions/enqueue_in_mediaplayer.py:41
-msgid "Enqueue in"
-msgstr "Pridať do poradia v"
-
-#: share/gpodder/extensions/enqueue_in_mediaplayer.py:101
-msgid "Resume in"
-msgstr "Pokračovať v"
-
 #: share/gpodder/extensions/episode_website_context_menu.py:15
 msgid "\"Open website\" episode and podcast context menu"
 msgstr "\"Otvoriť webovú stránku\" kontextové menu epizódy a podcastu"
@@ -1904,19 +2255,19 @@ msgstr "Filtrovať epizódy"
 msgid "Disable automatic downloads based on episode title."
 msgstr "Zakázať automatické sťahovania na základe názvu epizódy."
 
-#: share/gpodder/extensions/filter.py:55
+#: share/gpodder/extensions/filter.py:56
 msgid "Regular Expression"
 msgstr "Regulárny výraz"
 
-#: share/gpodder/extensions/filter.py:58
+#: share/gpodder/extensions/filter.py:59
 msgid "Ignore Case"
 msgstr "Nerozlišovať veľké/malé písmená"
 
-#: share/gpodder/extensions/filter.py:128
+#: share/gpodder/extensions/filter.py:129
 msgid "Filter"
 msgstr "Filter"
 
-#: share/gpodder/extensions/filter.py:142
+#: share/gpodder/extensions/filter.py:143
 msgid ""
 "<b>Note:</b> The Cancel button does <b>not</b> return the filter settings to "
 "the values they had before. The changes are saved immediately after they are "
@@ -1925,15 +2276,15 @@ msgstr ""
 "<b>Poznámka:</b> Tlačidlo Zrušiť <b>nevráti</b> nastavenia filtra na "
 "predchádzajúce hodnoty. Zmeny budú uložené ihneď po ich vykonaní."
 
-#: share/gpodder/extensions/filter.py:152
+#: share/gpodder/extensions/filter.py:153
 msgid "Block"
 msgstr "Blokovať"
 
-#: share/gpodder/extensions/filter.py:161
+#: share/gpodder/extensions/filter.py:162
 msgid "Except"
 msgstr "Výnimky"
 
-#: share/gpodder/extensions/filter.py:168
+#: share/gpodder/extensions/filter.py:169
 msgid ""
 "Clicking the block checkbox and leaving it empty will disable auto-download "
 "for all episodes in this channel.  The patterns match partial text in "
@@ -1946,11 +2297,11 @@ msgstr ""
 "odblokuje blokované epizódy (na zablokovanie všetkých a následné "
 "odblokovanie niektorých)."
 
-#: share/gpodder/extensions/filter.py:177
+#: share/gpodder/extensions/filter.py:178
 msgid "Filter episodes now"
 msgstr "Filtrovať epizódy"
 
-#: share/gpodder/extensions/filter.py:181
+#: share/gpodder/extensions/filter.py:182
 msgid "Undoes any episodes you marked as old."
 msgstr "Vráti späť označenie epizód ako staré."
 
@@ -1970,25 +2321,13 @@ msgstr "Minimalizovať pri štarte"
 msgid "Minimizes the gPodder window on startup."
 msgstr "Minimalizuje okno aplikácie gPodder pri štarte."
 
-#: share/gpodder/extensions/mpris-listener.py:36
+#: share/gpodder/extensions/mpris-listener.py:40
 msgid "MPRIS Listener"
 msgstr "Integrácia MPRIS"
 
-#: share/gpodder/extensions/mpris-listener.py:37
+#: share/gpodder/extensions/mpris-listener.py:41
 msgid "Convert MPRIS notifications to gPodder Media Player D-Bus API"
 msgstr "Previesť oznámenia MPRIS na gPodder Media Player D-Bus API"
-
-#: share/gpodder/extensions/normalize_audio.py:21
-msgid "Normalize audio with re-encoding"
-msgstr "Normalizovať audio opätovným kódovaním"
-
-#: share/gpodder/extensions/normalize_audio.py:22
-msgid "Normalize the volume of audio files with normalize-audio"
-msgstr "Normalizovať úroveň hlasitosti"
-
-#: share/gpodder/extensions/normalize_audio.py:106
-msgid "File normalized"
-msgstr "Súbor bol normalizovaný"
 
 #: share/gpodder/extensions/notification-win32.py:50
 msgid "Notification Bubbles for Windows"
@@ -2024,56 +2363,6 @@ msgstr ""
 msgid "Error searching: %s"
 msgstr "Chyba: %s"
 
-#: share/gpodder/extensions/rename_download.py:18
-msgid "Rename episodes after download"
-msgstr "Premenovať epizódy po stiahnutí"
-
-#: share/gpodder/extensions/rename_download.py:19
-msgid "Rename episodes to \"<Episode Title>.<ext>\" on download"
-msgstr "Premenovať epizódy po stiahnutí na \"<Názov epizódy>.<prípona>\""
-
-#: share/gpodder/extensions/rename_download.py:54
-#: share/gpodder/extensions/rename_download.py:61
-#: share/gpodder/extensions/rename_download.py:83
-msgid "Rename all downloaded episodes"
-msgstr "Premenovať všetky stiahnuté epizódy"
-
-#: share/gpodder/extensions/rename_download.py:60
-msgid "No downloaded episodes to rename"
-msgstr "Žiadne stiahnuté epizódy na premenovanie"
-
-#: share/gpodder/extensions/rename_download.py:66
-msgid "Renaming all downloaded episodes"
-msgstr "Premenovanie všetkých stiahnutých epizód"
-
-#: share/gpodder/extensions/rename_download.py:80
-#, python-format
-msgid "Renamed %(count)d downloaded episode"
-msgid_plural "Renamed %(count)d downloaded episodes"
-msgstr[0] "Premenovaná %(count)d stiahnutá epizóda"
-msgstr[1] "Premenované %(count)d stiahnuté epizódy"
-msgstr[2] "Premenovaných %(count)d stiahnutých epizód"
-
-#: share/gpodder/extensions/rm_ogg_cover.py:37
-msgid "Remove cover art from OGG files"
-msgstr "Odstrániť obal zo súborov OGG"
-
-#: share/gpodder/extensions/rm_ogg_cover.py:38
-msgid "removes coverart from all downloaded ogg files"
-msgstr "Odstráni obal zo všetkých stiahnutých súborov OGG"
-
-#: share/gpodder/extensions/rm_ogg_cover.py:67
-msgid "Remove cover art"
-msgstr "Odstrániť obal"
-
-#: share/gpodder/extensions/rockbox_convert2mp4.py:26
-msgid "Convert video files to MP4 for Rockbox"
-msgstr "Previesť videosúbory do MP4 pre Rockbox"
-
-#: share/gpodder/extensions/rockbox_convert2mp4.py:27
-msgid "Converts all videos to a Rockbox-compatible format"
-msgstr "Prevedie všetky videá na kompatibilný formát pre Rockbox"
-
 #: share/gpodder/extensions/rockbox_coverart.py:25
 msgid "Rockbox Cover Art Sync"
 msgstr "Synchronizovať obaly s prehrávačom médií Rockbox"
@@ -2082,24 +2371,7 @@ msgstr "Synchronizovať obaly s prehrávačom médií Rockbox"
 msgid "Copy Cover Art To Rockboxed Media Player"
 msgstr "Kopírovať obaly na prehrávač médií Rockbox"
 
-#: share/gpodder/extensions/rockbox_coverart.py:173
-msgid "<b><big>Rockbox Coverart Extension</big></b>"
-msgstr ""
-
-#: share/gpodder/extensions/rockbox_coverart.py:178
-msgid ""
-"This extension writes podcast cover art to a media player. This extension "
-"assumes that each podcast has its own folder on device. Only folder-wide "
-"coverart is written - this extension does not do anything about embedded "
-"cover art."
-msgstr ""
-
-#: share/gpodder/extensions/rockbox_coverart.py:188
-#: share/gpodder/extensions/tagging.py:641
-msgid "Process art: convert, resize, and make baseline"
-msgstr ""
-
-#: share/gpodder/extensions/rockbox_coverart.py:194
+#: share/gpodder/extensions/rockbox_coverart.py:179
 msgid ""
 "Enable conversion and resizing of art.\n"
 "\n"
@@ -2109,29 +2381,24 @@ msgid ""
 " If disabled, fall back to simple behavior."
 msgstr ""
 
-#: share/gpodder/extensions/rockbox_coverart.py:201
+#: share/gpodder/extensions/rockbox_coverart.py:186
 msgid "Allow upscaling of art"
 msgstr ""
 
-#: share/gpodder/extensions/rockbox_coverart.py:217
-#: share/gpodder/extensions/tagging.py:664
-msgid "Image size (px):"
-msgstr ""
-
-#: share/gpodder/extensions/rockbox_coverart.py:228
+#: share/gpodder/extensions/rockbox_coverart.py:213
 #, fuzzy
 #| msgid "Create playlists on device"
 msgid "Art name on device:"
 msgstr "Vytvoriť zoznam na zariadení"
 
-#: share/gpodder/extensions/rockbox_coverart.py:235
+#: share/gpodder/extensions/rockbox_coverart.py:220
 msgid ""
 "Only JPEG and PNG formats are allowed. Note that Rockbox only supports JPEG "
 "format images, so PNG is not recommended if using a Rockbox player. "
 "Typically, devices look for art named either \"cover.jpg\" or \"folder.jpg\"."
 msgstr ""
 
-#: share/gpodder/extensions/rockbox_coverart.py:247
+#: share/gpodder/extensions/rockbox_coverart.py:232
 #, fuzzy
 #| msgid "Rockbox Cover Art Sync"
 msgid "Rockbox Coverart"
@@ -2194,106 +2461,6 @@ msgstr ""
 msgid "Average days between the last %d episodes."
 msgstr ""
 
-#: share/gpodder/extensions/tagging.py:56
-msgid "Tag downloaded files using Mutagen"
-msgstr "Tagovať stiahnuté súbory pomocou Mutagenu"
-
-#: share/gpodder/extensions/tagging.py:57
-msgid "Add episode and podcast titles to MP3/OGG tags"
-msgstr "Pridať názvy epizód a podcastov do MP3/OGG tagov"
-
-#: share/gpodder/extensions/tagging.py:541
-msgid "<b><big>Tagging Extension</big></b>"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:546
-msgid "This extension writes tags on MP3/MP4/OGG episodes after download."
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:553
-msgid "Only Remove Existing Tags"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:558
-msgid "Modify tags"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:563
-msgid "Remove existing tags before writing"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:570
-msgid "Write Title tag"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:575
-msgid "Write Album tag"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:580
-msgid "Write Artist tag (to same as Album)"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:585
-msgid "Write Subtitle tag"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:590
-msgid "Write Comments tag (to same as Subtitle)"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:595
-msgid "Note: Subtitle is often very long. Can cause parsing issues."
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:599
-msgid "Write Genre tag"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:604
-msgid "Write Publish Date tag"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:611
-#, fuzzy
-#| msgid "Remove from list"
-msgid "Remove Album from Title (if present)"
-msgstr "Odstrániť zo zoznamu"
-
-#: share/gpodder/extensions/tagging.py:621
-msgid "Genre tag:"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:631
-#, fuzzy
-#| msgid "Remove cover art"
-msgid "Embed Coverart"
-msgstr "Odstrániť obal"
-
-#: share/gpodder/extensions/tagging.py:636
-msgid "Prefer channel coverart"
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:647
-msgid ""
-"Enable conversion and resizing of art.\n"
-"\n"
-" If enabled, convert art to desired format (default JPEG) and size (default "
-"500px),\n"
-" and if format is JPEG, write as Baseline (rather than Progressive) format.\n"
-" If disabled, embed art as-is."
-msgstr ""
-
-#: share/gpodder/extensions/tagging.py:677
-#, fuzzy
-#| msgid "Device type:"
-msgid "Image type:"
-msgstr "Typ zariadenia:"
-
-#: share/gpodder/extensions/tagging.py:691
-msgid "Tagging"
-msgstr ""
-
 #: share/gpodder/extensions/taskbar_progress.py:42
 msgid "Show download progress on the taskbar"
 msgstr "Zobraziť priebeh sťahovania na paneli úloh"
@@ -2310,19 +2477,24 @@ msgstr "Sťahovanie titulkov pre TED Talks"
 msgid "Downloads .srt subtitles for TED Talks Videos"
 msgstr "Stiahne .srt titulky pre videá TED Talks"
 
-#: share/gpodder/extensions/ubuntu_appindicator.py:15
+#: share/gpodder/extensions/ubuntu_appindicator.py:17
 msgid "Ubuntu App Indicator"
 msgstr "Indikátor aplikácie Ubuntu"
 
-#: share/gpodder/extensions/ubuntu_appindicator.py:16
+#: share/gpodder/extensions/ubuntu_appindicator.py:18
 msgid "Show a status indicator in the top bar."
 msgstr "Zobraziť stavový indikátor na hornom paneli."
 
-#: share/gpodder/extensions/ubuntu_appindicator.py:47
+#: share/gpodder/extensions/ubuntu_appindicator.py:49
 msgid "Show main window"
 msgstr "Zobraziť hlavné okno"
 
-#: share/gpodder/extensions/ubuntu_appindicator.py:58
+#: share/gpodder/extensions/ubuntu_appindicator.py:60
+#: share/gpodder/ui/gtk/gpodder.ui.h:8 share/gpodder/ui/gtk/menus.ui.h:9
+msgid "Check for new episodes"
+msgstr "Skontrolovať nové epizódy"
+
+#: share/gpodder/extensions/ubuntu_appindicator.py:66
 #: share/gpodder/ui/gtk/gpodder.ui.h:7 share/gpodder/ui/gtk/menus.ui.h:7
 msgid "Quit"
 msgstr "Ukončiť"
@@ -2342,164 +2514,6 @@ msgstr "Hľadať nové epizódy pri štarte"
 #: share/gpodder/extensions/update_feeds_on_startup.py:16
 msgid "Starts the search for new episodes on startup"
 msgstr "Začne hľadanie nových epizód pri štarte"
-
-#: share/gpodder/extensions/video_converter.py:20
-msgid "Convert video files"
-msgstr "Previesť videosúbory"
-
-#: share/gpodder/extensions/video_converter.py:21
-msgid "Transcode video files to avi/mp4/m4v"
-msgstr "Prekódovať videosúbory na avi/mp4/m4v"
-
-#: share/gpodder/extensions/youtube-dl.py:38
-msgid ""
-"Manage YouTube subscriptions using youtube-dl (pip install youtube_dl) or yt-"
-"dlp (pip install yt-dlp)"
-msgstr ""
-"Spravovať YouTube odbery pomocou youtube-dl (pip install youtube_dl) alebo "
-"yt-dlp (pip install yt-dlp)"
-
-#: share/gpodder/extensions/youtube-dl.py:43
-#, python-format
-msgid ""
-"Your version of youtube-dl/yt-dlp %(have_version)s has known issues, please "
-"upgrade to %(want_version)s or newer."
-msgstr ""
-"Vaša youtube-dl/yt-dlp verzia %(have_version)s má známe problémy, "
-"aktualizujte prosím na verziu %(want_version)s alebo novšiu."
-
-#: share/gpodder/extensions/youtube-dl.py:521
-msgid "Not checked"
-msgstr ""
-
-#: share/gpodder/extensions/youtube-dl.py:554
-msgid "Old youtube-dl"
-msgstr "Staré youtube-dl"
-
-#: share/gpodder/extensions/youtube-dl.py:558
-msgid "Download with youtube-dl"
-msgstr "Stiahnuť s youtube-dl"
-
-#: share/gpodder/extensions/youtube-dl.py:611
-#, fuzzy, python-format
-#| msgid "Installed version: %s"
-msgid "Available version: %(version)s"
-msgstr "Nainštalovaná verzia: %s"
-
-#: share/gpodder/extensions/youtube-dl.py:614
-#, fuzzy
-#| msgid "No updates available"
-msgid "No update available"
-msgstr "Žiadne aktualizácie nie sú k dispozícii"
-
-#: share/gpodder/extensions/youtube-dl.py:617
-#, fuzzy
-#| msgid "Could not check for updates"
-msgid "Error checking for update"
-msgstr "Nebolo možné skontrolovať aktualizácie"
-
-#: share/gpodder/extensions/youtube-dl.py:641
-msgid ""
-"Parse YouTube channel feeds with youtube-dl to access more than 15 episodes"
-msgstr ""
-"Spracovať YouTube zdroje s youtube-dl pre prístup k viac ako 15 epizódam"
-
-#: share/gpodder/extensions/youtube-dl.py:648
-msgid "Download all supported episodes with youtube-dl"
-msgstr "Stiahnuť všetky podporované epizódy s youtube-dl"
-
-#: share/gpodder/extensions/youtube-dl.py:653
-msgid ""
-"youtube-dl provides access to additional YouTube formats and DRM content.  "
-"Episodes from non-YouTube channels, that have youtube-dl support, will "
-"<b>fail</b> to download unless you manually <a href=\"https://gpodder.github."
-"io/docs/youtube.html#formats\">add custom formats</a> for each site.  "
-"<b>Download with youtube-dl</b> appears in the episode menu when this option "
-"is disabled, and can be used to manually download from supported sites."
-msgstr ""
-"youtube-dl poskytuje prístup k ďalším YouTube formátom a DRM obsahu.  "
-"Epizódy, ktoré nepochádzajú z YouTube kanálov, a youtube-dl ich podporuje, "
-"<b>nebudú</b> stiahnuté, pokiaľ nepridáte <a href=\"https://gpodder.github."
-"io/docs/youtube.html#formats\">vlastné formáty</a> pre každú stránku.  Keď "
-"je táto možnosť zakázaná, objaví sa v menu epizódy položka <b>Stiahnuť s "
-"youtube-dl</b>, ktorú je možné použiť na manuálne sťahovanie z podporovaných "
-"stránok."
-
-#: share/gpodder/extensions/youtube-dl.py:664
-msgid "Embed all available subtitles in downloaded video"
-msgstr "Vložiť všetky dostupné titulky do stiahnutých videí"
-
-#: share/gpodder/extensions/youtube-dl.py:671
-msgid ""
-"The \"ffmpeg\" command was not found. FFmpeg is required for embedding "
-"subtitles."
-msgstr ""
-"Príkaz \"ffmpeg\" nebol nájdený. FFmpeg je potrebný na vloženie titulkov."
-
-#: share/gpodder/extensions/youtube-dl.py:679
-#, python-format
-msgid "Note: You need to restart gpodder after updating %s"
-msgstr ""
-
-#: share/gpodder/extensions/youtube-dl.py:682
-#, fuzzy
-#| msgid "Could not check for updates"
-msgid "Check for update"
-msgstr "Nebolo možné skontrolovať aktualizácie"
-
-#: share/gpodder/extensions/youtube-dl.py:684
-#, fuzzy
-#| msgid "Installed version: %s"
-msgid "Available version:"
-msgstr "Nainštalovaná verzia: %s"
-
-#: share/gpodder/extensions/youtube-dl.py:685
-#, fuzzy
-#| msgid "Update podcast"
-msgid "Update"
-msgstr "Aktualizovať podcast"
-
-#: share/gpodder/extensions/youtube-dl.py:699
-msgid "youtube-dl"
-msgstr "youtube-dl"
-
-#: share/gpodder/ui/gtk/gpodder.ui.h:6
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:1
-#: share/gpodder/ui/gtk/menus.ui.h:1
-msgid "Preferences"
-msgstr "Nastavenia"
-
-#: share/gpodder/ui/gtk/gpodder.ui.h:8 share/gpodder/ui/gtk/menus.ui.h:9
-msgid "Check for new episodes"
-msgstr "Skontrolovať nové epizódy"
-
-#: share/gpodder/ui/gtk/gpodder.ui.h:9
-msgid "Filter:"
-msgstr "Filter:"
-
-#: share/gpodder/ui/gtk/gpodder.ui.h:10
-msgid "Podcasts"
-msgstr "Podcasty"
-
-#: share/gpodder/ui/gtk/gpodder.ui.h:11
-msgid "Resume all"
-msgstr "Pokračovať vo všetkých"
-
-#: share/gpodder/ui/gtk/gpodder.ui.h:12
-msgid "Incomplete downloads from a previous session were found."
-msgstr "Boli nájdené nedokončené sťahovania z minulého spustenia."
-
-#: share/gpodder/ui/gtk/gpodder.ui.h:13
-msgid "Limit rate to"
-msgstr "Obmedziť rýchlosť na"
-
-#: share/gpodder/ui/gtk/gpodder.ui.h:14
-msgid "KiB/s"
-msgstr "KiB/s"
-
-#: share/gpodder/ui/gtk/gpodder.ui.h:15
-msgid "Limit downloads to"
-msgstr "Obmedziť počet sťahovaní na"
 
 #: share/gpodder/ui/gtk/gpodderaddpodcast.ui.h:1
 msgid "Add a new podcast"
@@ -2546,12 +2560,12 @@ msgid "<b>HTTP/FTP Authentication</b>"
 msgstr "<b>HTTP/FTP overenie</b>"
 
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:13
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:21
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:22
 msgid "Username:"
 msgstr "Používateľské meno:"
 
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:14
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:22 bin/gpo:354
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:23 bin/gpo:354
 msgid "Password:"
 msgstr "Heslo:"
 
@@ -2633,6 +2647,11 @@ msgstr "Nastavenia podcastu"
 msgid "Podcast Selection"
 msgstr "Nastavenia podcastu"
 
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:1
+#: share/gpodder/ui/gtk/gpodder.ui.h:6 share/gpodder/ui/gtk/menus.ui.h:1
+msgid "Preferences"
+msgstr "Nastavenia"
+
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:2
 msgid "_Edit config"
 msgstr "_Upraviť nastavenia"
@@ -2666,152 +2685,156 @@ msgid "Dark"
 msgstr ""
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:11
+msgid "Custom font:"
+msgstr ""
+
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:12
 msgid "General"
 msgstr "Všeobecné"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:12
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:13
 #: share/gpodder/ui/gtk/menus.ui.h:39
 msgid "Hide podcasts without episodes"
 msgstr "Skryť podcasty bez epizód"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:13
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:14
 #: share/gpodder/ui/gtk/menus.ui.h:40
 msgid "\"All episodes\" in podcast list"
 msgstr "\"Všetky epizódy\" v zozname podcastov"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:14
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:15
 #: share/gpodder/ui/gtk/menus.ui.h:41
 msgid "Use sections for podcast list"
 msgstr "Používať sekcie v zozname podcastov"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:15
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:16
 #: share/gpodder/ui/gtk/menus.ui.h:46
 msgid "Always show New Episodes"
 msgstr "Vždy zobraziť nové epizódy"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:16
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:17
 #: share/gpodder/ui/gtk/menus.ui.h:47
 msgid "Trim episode title prefix"
 msgstr "Skrátiť názvy epizód"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:17
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:18
 #: share/gpodder/ui/gtk/menus.ui.h:48
 msgid "Episode descriptions"
 msgstr "Popis epizód"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:18
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:19
 #, fuzzy
 #| msgid "_View"
 msgid "View"
 msgstr "_Zobraziť"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:19
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:20
 msgid "Synchronize subscriptions and episode actions"
 msgstr "Synchronizovať odbery a akcie epizód"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:20
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:21
 msgid "Server:"
 msgstr "Server:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:23
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:24
 msgid "Device name:"
 msgstr "Názov zariadenia:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:24
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:25
 msgid "Replace subscription list on server with local subscriptions:"
 msgstr "Nahradiť zoznam odberov na serveri lokálnymi odbermi:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:25
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:26
 msgid "Upload local subscriptions"
 msgstr "Nahrať lokálne odbery"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:26
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:27
 msgid "gpodder.net"
 msgstr "gpodder.net"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:27
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:28
 msgid "Update interval:"
 msgstr "Interval aktualizácie:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:28
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:29
 msgid "Maximum number of episodes per podcast:"
 msgstr "Maximálny počet epizód podcastu:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:29
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:30
 msgid "Consider only episodes added in the update as new"
 msgstr "Považovať iba epizódy pridané počas aktualizácie za nové"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:30
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:31
 msgid "When new episodes are found:"
 msgstr "Keď budú nájdené nové epizódy:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:31
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:32
 msgid "Check connection before updating (if supported)"
 msgstr "Skontrolovať pripojenie pred aktualizáciou (ak je to podporované)"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:32
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:33
 msgid "Updating"
 msgstr "Aktualizácia"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:33
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:34
 msgid "Delete played episodes:"
 msgstr "Odstrániť prehrané epizódy:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:34
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:35
 msgid "Remove played episodes even if unfinished"
 msgstr "Odstrániť prehraté epizódy, aj keď neboli dokončené"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:35
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:36
 msgid "Also remove unplayed episodes"
 msgstr "Odstrániť aj neprehrané epizódy"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:36
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:37
 msgid "Clean-up"
 msgstr "Čistenie"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:37
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:38
 msgid "Device type:"
 msgstr "Typ zariadenia:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:38
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:39
 msgid "Mountpoint:"
 msgstr "Prípojný bod:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:39
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:40
 msgid "Create separate folders for each podcast"
 msgstr ""
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:40
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:41
 msgid "Create playlists on device"
 msgstr "Vytvoriť zoznam na zariadení"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:41
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:42
 msgid "Use absolute paths in playlists"
 msgstr ""
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:42
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:43
 msgid "Playlists Folder:"
 msgstr "Priečinok zoznamov skladieb:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:43
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:44
 #, fuzzy
 #| msgid "Episodes are locked"
 msgid "Episode filename method:"
 msgstr "Epizódy sú uzamknuté"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:44
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:45
 msgid "Custom filename format:"
 msgstr ""
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:45
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:46
 msgid "Maximum filename length:"
 msgstr ""
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:46
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:47
 msgid "Only sync unplayed episodes"
 msgstr "Synchronizovať iba neprehrané epizódy"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:47
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:48
 msgid ""
 "Sync existing episodes on device when file size differs from gPodder "
 "(disable if device modifies files)"
@@ -2819,77 +2842,115 @@ msgstr ""
 "Synchronizovať existujúce epizódy so zariadením, keď sa líšia veľkosťou "
 "súborov (zakážte ak zariadenie modifikuje súbory)"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:48
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:49
 #, fuzzy
 #| msgid "Episodes have been deleted on device"
 msgid "Delete episodes from gPodder when deleted on Device"
 msgstr "Epizódy boli odstránené zo zariadenia"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:49
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:50
 msgid ""
 "Note: To detect episodes as deleted on the device, \"Create playlists on "
 "device\" must be enabled."
 msgstr ""
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:50
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:51
 #, fuzzy
 #| msgid "Remove episodes deleted in gPodder from device"
 msgid "Delete episodes from Device when deleted in gPodder"
 msgstr "Odstrániť epizódy vymazané z gPodderu zo zariadenia"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:51
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:52
 msgid "After syncing an episode:"
 msgstr "Po synchronizácii epizódy:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:52
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:53
 msgid "Devices"
 msgstr "Zariadenia"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:53
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:54
 msgid "Preferred YouTube format:"
 msgstr "Preferovaný formát pre YouTube:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:54
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:55
 msgid "Preferred YouTube HLS format:"
 msgstr "Preferovaný formát pre YouTube HLS:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:55
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:56
 msgid "Preferred Vimeo format:"
 msgstr "Preferovaný formát pre Vimeo:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:57
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:58
 msgid "Use proxy (Overrides environment variables)"
 msgstr ""
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:58
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:59
 msgid "Proxy type:"
 msgstr ""
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:59
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:60
 #, fuzzy
 #| msgid "Username:"
 msgid "Hostname:"
 msgstr "Používateľské meno:"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:60
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:61
 msgid "Port:"
 msgstr ""
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:61
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:62
 #, fuzzy
 #| msgid "Wrong username/password"
 msgid "Use username and password"
 msgstr "Nesprávne používateľské meno/heslo"
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:62
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:63
 msgid ""
 "Proxies given in environment variables (will be used only if proxy above is "
 "disabled):"
 msgstr ""
 
-#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:64
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:65
 msgid "Network"
 msgstr ""
+
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:66
+msgid "_System Extensions Folder"
+msgstr ""
+
+#: share/gpodder/ui/gtk/gpodderpreferences.ui.h:67
+#, fuzzy
+#| msgid "Extensions"
+msgid "_User Extensions Folder"
+msgstr "Rozšírenia"
+
+#: share/gpodder/ui/gtk/gpodder.ui.h:9
+msgid "Filter:"
+msgstr "Filter:"
+
+#: share/gpodder/ui/gtk/gpodder.ui.h:10
+msgid "Podcasts"
+msgstr "Podcasty"
+
+#: share/gpodder/ui/gtk/gpodder.ui.h:11
+msgid "Resume all"
+msgstr "Pokračovať vo všetkých"
+
+#: share/gpodder/ui/gtk/gpodder.ui.h:12
+msgid "Incomplete downloads from a previous session were found."
+msgstr "Boli nájdené nedokončené sťahovania z minulého spustenia."
+
+#: share/gpodder/ui/gtk/gpodder.ui.h:13
+msgid "Limit rate to"
+msgstr "Obmedziť rýchlosť na"
+
+#: share/gpodder/ui/gtk/gpodder.ui.h:14
+msgid "KiB/s"
+msgstr "KiB/s"
+
+#: share/gpodder/ui/gtk/gpodder.ui.h:15
+msgid "Limit downloads to"
+msgstr "Obmedziť počet sťahovaní na"
 
 #: share/gpodder/ui/gtk/gpodderwelcome.ui.h:3
 msgid "<big>Welcome to gPodder</big>"
@@ -3371,10 +3432,6 @@ msgstr "ukončiť po spustení (pre profilovanie)"
 msgid "Mac OS X application process number"
 msgstr "číslo procesu aplikácie v Mac OS X"
 
-#: share/applications/gpodder-url-handler.desktop.in.h:1
-msgid "gPodder (subscribe to feed)"
-msgstr "gPodder (prihlásiť sa na odber)"
-
 #: share/applications/gpodder.desktop.in.h:2
 msgid "gPodder Podcast Client"
 msgstr "Podcastový klient gPodder"
@@ -3386,3 +3443,7 @@ msgstr "Podcastový klient"
 #: share/applications/gpodder.desktop.in.h:4
 msgid "Subscribe to audio and video content from the web"
 msgstr "Odoberať audio a video obsah z internetu"
+
+#: share/applications/gpodder-url-handler.desktop.in.h:1
+msgid "gPodder (subscribe to feed)"
+msgstr "gPodder (prihlásiť sa na odber)"
