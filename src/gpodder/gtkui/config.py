@@ -185,7 +185,7 @@ class UIConfig(config.Config):
                 y1 = max(r.y + r.height for r in monitor_geometries)
                 return x1 - x0, y1 - y0
             screen_width, screen_height = get_screen_size(Gdk.Display.get_default())
-            logger.debug('Screen %d x %d' % (screen_width, screen_height))
+            logger.debug('Screen %d x %d', screen_width, screen_height)
             # reset window position if more than 50% is off-screen
             half_width = cfg.width / 2
             half_height = cfg.height / 2
