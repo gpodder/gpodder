@@ -675,6 +675,9 @@ class gPodderExtension:
             logger.error("Error checking for latest version: %r", e)
             self.latest_version = None
 
+        # TODO: if program_name == 'yt-dlp', also check version of 'yt-dlp-ejs' and enable updating
+        # New yt-dlp-ejs versions are usually released along side a yt-dlp version that requires it.
+
         if success:
             # Need to remove zeros from single digit days and months
             # Because pip returns versions like 2021.2.9 but the module reports it like 2021.02.09
@@ -695,8 +698,11 @@ class gPodderExtension:
             # This method is only called in the Mac and Windows builds.
             # 'pythonw' runs scripts in a GUI without opening a terminal window.
             python = 'pythonw' if gpodder.ui.win32 else os.path.join(os.path.dirname(sys.executable), "run-python")
+            arguments = [python, '-m', 'pip', 'install', '--upgrade', program_name]
+            if program_name == 'yt-dlp':
+                arguments.append('yt-dlp-ejs')
             subprocess.check_output(
-                    [python, '-m', 'pip', 'install', '--upgrade', program_name],
+                    arguments,
                     stderr=subprocess.STDOUT,
                     encoding='utf-8',
                     close_fds=True,
