@@ -160,6 +160,15 @@ class UIConfig(config.Config):
             setattr(self, name, combo.get_active_id())
         combo_text.connect('changed', _combo_box_text_changed)
 
+    def connect_gtk_fontbutton_font(self, name, fontbutton):
+        current_font = getattr(self, name)
+        fontbutton.set_font(current_font)
+
+        def _fontbutton_font_activated(btn):
+            font_name = btn.get_font()
+            setattr(self, name, font_name)
+        fontbutton.connect('font-set', _fontbutton_font_activated)
+
     def connect_gtk_window(self, window, config_prefix, show_window=False):
         cfg = getattr(self.ui.gtk.state, config_prefix)
 
@@ -176,7 +185,7 @@ class UIConfig(config.Config):
                 y1 = max(r.y + r.height for r in monitor_geometries)
                 return x1 - x0, y1 - y0
             screen_width, screen_height = get_screen_size(Gdk.Display.get_default())
-            logger.debug('Screen %d x %d' % (screen_width, screen_height))
+            logger.debug('Screen %d x %d', screen_width, screen_height)
             # reset window position if more than 50% is off-screen
             half_width = cfg.width / 2
             half_height = cfg.height / 2

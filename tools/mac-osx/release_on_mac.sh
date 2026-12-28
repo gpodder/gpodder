@@ -73,7 +73,7 @@ $run_pip debug -v
 $run_pip install -v brotli || exit 1
 $run_pip install -v pycryptodomex || exit 1
 # install extension dependencies; no explicit version for yt-dlp
-$run_pip install html5lib==1.1 mutagen==1.47.0 yt-dlp || exit 1
+$run_pip install mutagen==1.47.0 yt-dlp yt-dlp-ejs || exit 1
 $run_pip install pillow==11.0.0 filelock==3.16.1 || exit 1
 
 cd "$checkout"
@@ -88,9 +88,6 @@ for po in po/*; do
 	mkdir -p "$msgdir"
 	$macos/msgfmt $po -o $msgdir/gpodder.mo
 done
-
-# copy fake dbus
-cp -r tools/fake-dbus-module/dbus $resources/lib/python3.11/site-packages/dbus
 
 # install
 "$run_python" setup.py install --root="$resources/" --prefix=. --optimize=0

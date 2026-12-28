@@ -1012,6 +1012,100 @@ def filename_from_url(url):
     return (filename, extension.lower())
 
 
+def sanitize_disposition_filename(disposition_filename):
+    """Sanitize a filename fetched from a Content-Disposition header.
+
+    The returned string has directory and special characters replaced,
+    but is not restricted in length.
+
+    >>> sanitize_disposition_filename('hello.mp4')
+    'hello.mp4'
+    >>> sanitize_disposition_filename('v1.2: hello?.mp4')
+    'v1.2_ hello_.mp4'
+    >>> sanitize_disposition_filename('Episode 1/2.ogg')
+    'Episode 1_2.ogg'
+    >>> sanitize_disposition_filename('Episode #123.mp4')
+    'Episode #123.mp4'
+
+    Strips things that look like attempted path traversal.
+    >>> sanitize_disposition_filename('/etc/passwd')
+    'passwd'
+    >>> sanitize_disposition_filename('../test.mp3')
+    'test.mp3'
+
+    It's discouraged, but servers can %-encode the filename.
+    >>> sanitize_disposition_filename('well%20hello%20there.3gp')
+    'well hello there.3gp'
+
+    As per #591, some servers append a query string to the filename.
+    >>> sanitize_disposition_filename('hello.mp4?dest-id=754182')
+    'hello.mp4'
+    >>> sanitize_disposition_filename('v1.2: hello?.mp4?dest-id=754.182')
+    'v1.2_ hello_.mp4'
+
+    Allow unknown extensions, or no extension at all!
+    >>> sanitize_disposition_filename('file.qwe')
+    'file.qwe'
+    >>> sanitize_disposition_filename('file name')
+    'file name'
+
+
+    The following cases are best-effort and arguable, open for change:
+
+    Looks like a path, but doesn't get trimmed.
+    >>> sanitize_disposition_filename('a/test.mp3')
+    'a_test.mp3'
+
+    Strip query string even if it ends with something like an extension.
+    >>> sanitize_disposition_filename('v1.2: hello?.mp4?dest-id=a.mp3')
+    'v1.2_ hello_.mp4'
+
+    Only strip key=value pair query strings.
+    >>> sanitize_disposition_filename('How are you? test')
+    'How are you_ test'
+    >>> sanitize_disposition_filename('How are you?test')
+    'How are you_test'
+    >>> sanitize_disposition_filename('How are you?test=yes')
+    'How are you'
+
+    Encoded questionmarks handled depending on their location.
+    >>> sanitize_disposition_filename('hello.mp4?id=a%3Fb')
+    'hello.mp4'
+    >>> sanitize_disposition_filename('How are you%3F.mp4')
+    'How are you_.mp4'
+
+    Fragments are stripped only as part of a query string.
+    >>> sanitize_disposition_filename('hello.mp4?qwe=asd#zxc')
+    'hello.mp4'
+    >>> sanitize_disposition_filename('hello.mp4#zxc')
+    'hello.mp4#zxc'
+
+    """
+    filename = disposition_filename
+    # Strip out attempts at path traversal.
+    if re.match(r'^(/|\.\.?/)', filename):
+        filename = os.path.basename(filename)
+
+    # We check for query string in the value *before* unquoting
+    # in case there's an encoded question mark in the query string itself.
+    if '?' in filename:
+        # It may not be a query string, so check before committing to removal.
+        before_qs, qs = filename.rsplit('?', 1)
+        # Remove any URL fragment.
+        if '#' in qs:
+            qs = qs.rsplit('#', 1)[0]
+        # Check that it's a real query string.
+        try:
+            urllib.parse.parse_qs(qs, strict_parsing=True, errors='strict')
+            filename = before_qs
+        except ValueError:
+            # Not actually a query string, so let it go.
+            pass
+
+    filename = urllib.parse.unquote(filename)
+    return sanitize_filename(filename, 0)
+
+
 def file_type_by_extension(extension):
     """Guess the file type from the filename extension.
 
@@ -1620,8 +1714,8 @@ def sanitize_filename(filename, max_length):
 
     Trim the filename if it is longer than max_length (0 = no limit).
 
-    >>> sanitize_filename('https://www.host.name/feed', 0)
-    'https___www.host.name_feed'
+    >>> sanitize_filename('https://www.host.name/feed?query=string#fragment', 0)
+    'https___www.host.name_feed_query=string#fragment'
     >>> sanitize_filename('Binärgewitter', 0)
     'Binärgewitter'
     >>> sanitize_filename('Cool feed (ogg)', 0)
@@ -1770,9 +1864,7 @@ def relpath(p1, p2):
 
 
 def get_hostname():
-    """Return the hostname of this computer.
-    """
-
+    """Return the hostname of this computer."""
     nodename = platform.node()
     if nodename:
         return nodename
@@ -1791,7 +1883,6 @@ def get_hostname_uid():
     This can be implemented in a different way on each
     platform and should yield a unique-per-user device ID.
     """
-
     # Generate a 32-bit random identifier
     random.seed()
     uid = '%X' % random.getrandbits(32)

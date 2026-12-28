@@ -30,10 +30,6 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 - [Podcastparser](http://gpodder.org/podcastparser/) 0.6.0 or newer
 - [mygpoclient](http://gpodder.org/mygpoclient/) 1.7 or newer
 - [requests](https://requests.readthedocs.io) 2.24.0 or newer
-- [dbus-python](http://dbus.freedesktop.org/doc/dbus-python/)
-
-As an alternative to python-dbus on Mac OS X and Windows, you can use
-the dummy (no-op) D-Bus module provided in "tools/fake-dbus-module/".
 
 For quick testing, see [Run from Git](
 https://gpodder.github.io/docs/run-from-git.html)
@@ -51,8 +47,9 @@ to install dependencies.
 - Bluetooth file sending: gnome-obex-send or bluetooth-sendto
 - Size detection on Windows: PyWin32
 - Native OS X support: ige-mac-integration
-- MP3 Player Sync Support: python-eyed3 (0.7 or newer)
-- iPod Sync Support: libgpod (tested with 0.8.3)
+- iPod Sync Support: libgpod (tested with 0.8.3) and at least one of:
+  - FFmpeg (`ffprobe`)
+  - python-eyed3 (0.7 or newer)
 - Clickable links in GTK UI show notes: html5lib
 - HTML show notes: WebKit2 gobject bindings
     (webkit2gtk, webkitgtk4 or gir1.2-webkit2-4.0 packages).
@@ -220,6 +217,10 @@ empty value:
 If you want to report a bug, please try to disable all extensions and
 check if the bug still appears to see if an extension causes the bug.
 
+## Contributing
+
+This project does not accept contributions made with AI / LLM tools.
+Please see details in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## More Information
 

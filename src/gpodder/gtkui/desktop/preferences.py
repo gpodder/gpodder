@@ -21,7 +21,7 @@ import html
 import logging
 from urllib.request import getproxies
 
-from gi.repository import Gdk, Gtk, Pango
+from gi.repository import Gdk, Gio, GLib, Gtk, Pango
 
 import gpodder
 from gpodder import util, vimeo, youtube
@@ -263,6 +263,12 @@ class gPodderPreferences(BuilderWidget):
             else:
                 self.combo_color_scheme.set_active_id(cs)
         self._config.connect_gtk_combo_box_text('ui.gtk.color_scheme', self.combo_color_scheme)
+        self._config.connect_gtk_fontbutton_font('ui.gtk.font_name', self.fontbutton_font)
+        self._config.connect_gtk_togglebutton('ui.gtk.custom_font', self.checkbutton_custom_font)
+        self.fontbutton_font.connect('font-set', self.font_preference_changed)
+        self.checkbutton_custom_font.connect('toggled', self.font_preference_changed)
+        self.checkbutton_custom_font.connect('toggled', self.on_checkbutton_custom_font_toggled)
+        self.on_checkbutton_custom_font_toggled(self.checkbutton_custom_font)  # disable it if it's unchecked
 
         self.preferred_youtube_format_model = YouTubeVideoFormatListModel(self._config)
         self.combobox_preferred_youtube_format.set_model(self.preferred_youtube_format_model)
@@ -399,6 +405,7 @@ class gPodderPreferences(BuilderWidget):
         self.entry_server.set_text(self._config.mygpo.server)
         self.entry_username.set_text(self._config.mygpo.username)
         self.entry_password.set_text(self._config.mygpo.password)
+        self.add_password_reveal(self.entry_password)
         self.entry_caption.set_text(self._config.mygpo.device.caption)
 
         # Disable mygpo sync while the dialog is open
@@ -411,6 +418,7 @@ class gPodderPreferences(BuilderWidget):
                                               self.checkbutton_proxy_use_username_password)
         self.entry_proxy_hostname.set_text(self._config.network.proxy_hostname)
         self.entry_proxy_port.set_text(self._config.network.proxy_port)
+        self.add_password_reveal(self.entry_proxy_password)
         # This will disable the proxy input details on creation if checkbutton
         # is unticked (value from _config) on each preferences menu creation
         self.on_checkbutton_use_proxy_toggled(self.checkbutton_use_proxy)
@@ -461,8 +469,27 @@ class gPodderPreferences(BuilderWidget):
         # add preferences buttons for all extensions
         result = gpodder.user_extensions.on_preferences()
         if result:
-            for label, callback in result:
+            for (label, callback), container in result:
                 page = callback()
+
+                title_display = Gtk.Label(use_markup=True, wrap=True,
+                                          label='<b><big>{}</big></b>'.format(
+                                              GLib.markup_escape_text(_(container.metadata.title))))
+                title_display.set_halign(Gtk.Align.CENTER)
+                desc_display = Gtk.Label(use_markup=True, wrap=True, xalign=0.0,
+                                         label=GLib.markup_escape_text(_(container.metadata.description)))
+
+                metadata_display = Gtk.Expander(label=_('Extension info'))
+                metadata_display_label = Gtk.Label(selectable=True, use_markup=True, wrap=True, xalign=0.0, margin_left=15,
+                                                   label=self.show_extension_info(self, container, False))
+                metadata_display.add(metadata_display_label)
+                metadata_display_label.show()
+
+                for i, child in enumerate([title_display, desc_display, metadata_display]):
+                    page.add(child)
+                    page.reorder_child(child, i)
+                    child.show()
+
                 name = "extension." + label
                 page.set_name(name)
                 page.foreach(self._wrap_checkbox_labels)
@@ -483,6 +510,20 @@ class gPodderPreferences(BuilderWidget):
             return True
         self.treeviewExtensions.set_search_equal_func(search_equal_func)
 
+        ag = Gio.SimpleActionGroup()
+        ag.add_action(Gio.SimpleAction.new('doc'))
+        ag.add_action(Gio.SimpleAction.new('info'))
+        self.treeviewExtensions.insert_action_group('exts', ag)
+        self.extensions_context_actions = ag
+
+        self.extensions_context_cbids = dict.fromkeys(('doc', 'info'))
+
+        mm = Gio.Menu()
+        mm.append_item(Gio.MenuItem.new(_('Documentation'), 'exts.doc'))
+        mm.append_item(Gio.MenuItem.new(_('Extension info'), 'exts.info'))
+        self.extensions_context_menu = Gtk.Popover.new_from_model(
+            self.treeviewExtensions, mm)
+
         selection = self.treeviewExtensions.get_selection()
         selection.set_select_function(self._extensions_select_function)
 
@@ -492,7 +533,7 @@ class gPodderPreferences(BuilderWidget):
         toggle_column.pack_start(toggle_cell, True)
         toggle_column.add_attribute(toggle_cell, 'active', self.C_TOGGLE)
         toggle_column.add_attribute(toggle_cell, 'visible', self.C_SHOW_TOGGLE)
-        toggle_column.set_property('min-width', 32)
+        toggle_column.set_property('min-width', 48)
         self.treeviewExtensions.append_column(toggle_column)
 
         name_cell = Gtk.CellRendererText()
@@ -502,6 +543,22 @@ class gPodderPreferences(BuilderWidget):
         extension_column.add_attribute(name_cell, 'markup', self.C_LABEL)
         extension_column.set_expand(True)
         self.treeviewExtensions.append_column(extension_column)
+
+        def activate_to_context_menu(treeview, path, column):
+            if column == extension_column:
+                self.on_treeview_extension_show_context_menu(treeview)
+            else:
+                return
+
+        self.treeviewExtensions.connect('row-activated',
+            activate_to_context_menu)
+
+        lp = Gtk.GestureLongPress.new(self.treeviewExtensions)
+        lp.set_touch_only(True)
+        lp.set_propagation_phase(Gtk.PropagationPhase.CAPTURE)
+        lp.connect("pressed", self.on_treeview_extension_long_press,
+            self.treeviewExtensions)
+        setattr(self.treeviewExtensions, "long-press-gesture", lp)
 
         self.extensions_model = Gtk.ListStore(bool, str, object, bool)
 
@@ -538,6 +595,9 @@ class gPodderPreferences(BuilderWidget):
 
         return False
 
+    def on_treeview_extension_long_press(self, gesture, x, y, treeview):
+        return self.on_treeview_extension_show_context_menu(treeview)
+
     def on_treeview_extension_show_context_menu(self, treeview, event=None):
         selection = treeview.get_selection()
         model, paths = selection.get_selected_rows()
@@ -546,29 +606,33 @@ class gPodderPreferences(BuilderWidget):
         if not container:
             return
 
-        menu = Gtk.Menu()
+        ag = self.extensions_context_actions
+        ids = self.extensions_context_cbids
+
+        # disconnect old callbacks
+        for name in ids:
+            action = ag.lookup_action(name)
+            action.set_enabled(False)
+            if ids[name] is not None:
+                action.disconnect(ids[name])
+                ids[name] = None
+
+        def connect_action_cb(name, callback):
+            action = ag.lookup_action(name)
+            ids[name] = action.connect('activate', callback)
+            action.set_enabled(True)
 
         if container.metadata.doc:
-            menu_item = Gtk.MenuItem(_('Documentation'))
-            menu_item.connect('activate', self.open_weblink,
-                container.metadata.doc)
-            menu.append(menu_item)
+            connect_action_cb("doc",
+                lambda a, p: util.open_website(container.metadata.doc))
 
-        menu_item = Gtk.MenuItem(_('Extension info'))
-        menu_item.connect('activate', self.show_extension_info, model, container)
-        menu.append(menu_item)
+        connect_action_cb("info",
+            lambda a, p: self.show_extension_info(None, container))
 
-        if container.metadata.payment:
-            menu_item = Gtk.MenuItem(_('Support the author'))
-            menu_item.connect('activate', self.open_weblink, container.metadata.payment)
-            menu.append(menu_item)
-
-        menu.show_all()
-        if event is None:
-            func = TreeViewHelper.make_popup_position_func(treeview)
-            menu.popup(None, None, func, None, 3, Gtk.get_current_event_time())
-        else:
-            menu.popup(None, None, None, None, 3, Gtk.get_current_event_time())
+        menu = self.extensions_context_menu
+        rect = TreeViewHelper.get_popup_rectangle(treeview, event, column=1)
+        menu.set_pointing_to(rect)
+        menu.popup()
 
         return True
 
@@ -605,18 +669,24 @@ class gPodderPreferences(BuilderWidget):
                     _('Extension cannot be activated'), important=True)
             model.set_value(it, self.C_TOGGLE, False)
 
-    def show_extension_info(self, w, model, container):
-        if not container or not model:
+    def show_extension_info(self, w, container, ownwindow=True):
+        if not container:
             return
 
         info = '\n'.join('<b>{}:</b> {}'.format(html.escape(key), html.escape(value))
                          for key, value in container.metadata.get_sorted()
-                         if key not in ('title', 'description'))
+                         if key not in ('title', 'description', 'doc'))
+        if container.metadata.doc:
+            link = GLib.markup_escape_text(container.metadata.doc)
+            if ownwindow:
+                info += '\n<b>{}:</b> {}'.format('doc', link)
+            else:
+                info += '\n<b>{}:</b> <a href="{}">{}</a>'.format('doc', link, link)
 
-        self.show_message_details(container.metadata.title, container.metadata.description, info)
-
-    def open_weblink(self, w, url):
-        util.open_website(url)
+        if ownwindow:
+            self.show_message_details(container.metadata.title, container.metadata.description, info)
+        else:
+            return info
 
     def on_dialog_destroy(self, widget):
         # Re-enable mygpo sync if the user has selected it
@@ -761,6 +831,17 @@ class gPodderPreferences(BuilderWidget):
         self.episode_filename_model.set_index(index)
         self.entry_custom_sync_name.set_sensitive(
             self._config.device_sync.custom_sync_name_enabled)
+
+    def font_preference_changed(self, _widget):
+        font_name = getattr(self._config, 'ui.gtk.font_name')
+        custom_font = getattr(self._config, 'ui.gtk.custom_font')
+        if custom_font:
+            Gtk.Settings.get_default().props.gtk_font_name = font_name
+        else:
+            Gtk.Settings.get_default().props.gtk_font_name = self.system_font
+
+    def on_checkbutton_custom_font_toggled(self, widget):
+        self.fontbutton_font.set_sensitive(widget.get_active())
 
     def on_checkbutton_create_playlists_toggled(
             self, widget, device_type_changed=False):

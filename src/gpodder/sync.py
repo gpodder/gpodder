@@ -25,6 +25,7 @@
 
 import logging
 import os.path
+import subprocess
 import threading
 import time
 
@@ -48,7 +49,7 @@ except:
     logger.info('iPod sync not available')
     gpod_available = False
 
-mplayer_available = True if util.find_command('mplayer') is not None else False
+ffprobe_command = util.find_command('ffprobe')
 
 eyed3mp3_available = True
 try:
@@ -77,18 +78,24 @@ def open_device(gui):
 def get_track_length(filename):
     attempted = False
 
-    if mplayer_available:
+    if ffprobe_command is not None:
         try:
-            mplayer_output = os.popen('mplayer -msglevel all=-1 -identify -vo null -ao null -frames 0 "%s" 2>/dev/null' % filename).read()
-            return int(float(mplayer_output[mplayer_output.index('ID_LENGTH'):].splitlines()[0][10:]) * 1000)
-        except Exception:
-            logger.error('MPlayer could not determine length: %s', filename, exc_info=True)
+            process = util.Popen([ffprobe_command,
+                                  '-v', 'error',
+                                  '-show_entries', 'format=duration',
+                                  '-of', 'default=noprint_wrappers=1:nokey=1',
+                                  filename], close_fds=True, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+            stdout, _ = process.communicate()
+            ffprobe_output = stdout.decode()
+            return int(float(ffprobe_output) * 1000)
+        except:
+            logger.error('ffprobe could not determine length: %s', filename, exc_info=True)
             attempted = True
 
     if eyed3mp3_available:
         try:
             length = int(eyed3.mp3.Mp3AudioFile(filename).info.time_secs * 1000)
-            # Notify user on eyed3 success if mplayer failed.
+            # Notify user on eyed3 success if ffprobe failed.
             # A warning is used to make it visible in gpo or on console.
             if attempted:
                 logger.warning('eyed3.mp3 successfully determined length: %s', filename)
@@ -99,7 +106,7 @@ def get_track_length(filename):
 
     if not attempted:
         logger.warning('Could not determine length: %s', filename)
-        logger.warning('Please install MPlayer or the eyed3.mp3 module for track length detection.')
+        logger.warning('Please install eyed3 module or ffprobe for track length detection.')
 
     return int(60 * 60 * 1000 * 3)
     # Default is three hours (to be on the safe side)
@@ -311,6 +318,7 @@ class iPodDevice(Device):
             logger.error('Please install libgpod 0.8.3 to sync with an iPod device.')
             return False
         if not os.path.isdir(self.mountpoint):
+            logger.error(f"iPod mountpoint '{self.mountpoint}' is not a directory")
             return False
 
         self.notify('status', _('Opening iPod database'))

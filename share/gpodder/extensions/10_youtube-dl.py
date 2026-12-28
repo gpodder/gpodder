@@ -4,6 +4,7 @@
 # (c) 2019-08-17 Eric Le Lay <elelay.fr:contact>
 # Released under the same license terms as gPodder itself.
 
+import copy
 import logging
 import os
 import re
@@ -39,6 +40,7 @@ __description__ = _('Manage YouTube subscriptions using youtube-dl (pip install 
 __only_for__ = 'gtk, cli'
 __authors__ = 'Eric Le Lay <elelay.fr:contact>'
 __doc__ = 'https://gpodder.github.io/docs/extensions/youtubedl.html'
+__category__ = 'download'
 
 want_ytdl_version_msg = _('Your version of youtube-dl/yt-dlp %(have_version)s has known issues, please upgrade to %(want_version)s or newer.')
 
@@ -51,6 +53,8 @@ DefaultConfig = {
     'manage_downloads': True,
     # Embed all available subtitles to downloaded videos. Needs ffmpeg.
     'embed_subtitles': False,
+    # Read youtube-dl or yt-dlp config file
+    'read_config_file': False,
 }
 
 
@@ -234,18 +238,24 @@ class YoutubeFeed(model.Feed):
         return None
 
     def get_new_episodes(self, channel, existing_guids):
+        # TODO: timestamp is not available and thus entries are unlikely to be sorted
         # entries are already sorted by decreasing date
         # trim guids to max episodes
         entries = [e for i, e in enumerate(self._ie_result['entries'])
                    if not self._max_episodes or i < self._max_episodes]
         all_seen_guids = {e['guid'] for e in entries}
+
         # only fetch new ones from youtube since they are so slow to get
-        new_entries = [e for e in entries if e['guid'] not in existing_guids]
+        # changes to existing episodes will not be fetched
+        # however, if total_time was zero (premieres), include episode for update
+        new_entries = [e for e in entries if e['guid'] not in existing_guids or existing_guids[e['guid']].total_time == 0]
+
         logger.debug('%i/%i new entries', len(new_entries), len(all_seen_guids))
         self._ie_result['entries'] = new_entries
         self._downloader.refresh_entries(self._ie_result)
+
         # episodes from entries
-        episodes = []
+        new_episodes = []
         for en in self._ie_result['entries']:
             guid = video_guid(en['id'])
             if en.get('ext'):
@@ -257,23 +267,50 @@ class YoutubeFeed(model.Feed):
             else:
                 filesize = sum(int(f.get('filesize') or 0)
                                for f in en.get('requested_formats', []))
+            if thumbnail := en.get('thumbnails', [{}])[0].get('url'):
+                thumbnail = re.sub(r'[?].*', '', thumbnail)
+            description = en.get('description') or ''
+            if en.get('upload_date'):
+                timestamp = youtube_parsedate(en.get('upload_date'))
+            elif en.get('release_timestamp'):
+                # TODO: unknown if string or unix timestamp
+                timestamp = en.get('release_timestamp')
+            elif en.get('timestamp'):
+                # TODO: unknown if string or unix timestamp
+                timestamp = en.get('timestamp')
+            else:
+                # no timestamp, fetch it directly from the video page
+                # also fetch the full description
+                timestamp, description = youtube.get_timestamp_description(en['id'])
             ep = {
                 'title': en.get('title', guid),
-                'link': en.get('webpage_url'),
-                'episode_art_url': en.get('thumbnail'),
-                'description': util.remove_html_tags(en.get('description') or ''),
+                'link': en.get('webpage_url') or en.get('url'),
+                'episode_art_url': thumbnail,
+                'description': util.remove_html_tags(description),
                 'description_html': '',
-                'url': en.get('webpage_url'),
+                'url': en.get('webpage_url') or en.get('url'),
                 'file_size': filesize,
                 'mime_type': mime_type,
                 'guid': guid,
-                'published': youtube_parsedate(en.get('upload_date', None)),
+                'published': timestamp,
                 'total_time': int(en.get('duration') or 0),
             }
+
             episode = channel.episode_factory(ep)
+
+            # Detect (and update) existing episode based on GUIDs
+            existing_episode = existing_guids.get(episode.guid, None)
+            if existing_episode:
+                # update existing_episode from episode
+                # exclude description since it is either empty or clipped
+                for k in ('title', 'link', 'url', 'episode_art_url', 'total_time'):
+                    setattr(existing_episode, k, getattr(episode, k))
+                episode = existing_episode
+            else:
+                new_episodes.append(episode)
+
             episode.save()
-            episodes.append(episode)
-        return episodes, all_seen_guids
+        return new_episodes, all_seen_guids
 
     def get_next_page(self, channel, max_episodes):
         """Paginated feed support (RFC 5005).
@@ -298,10 +335,19 @@ class gPodderYoutubeDL(download.CustomDownloader):
         # cachedir is not much used in youtube-dl, but set it anyway
         cachedir = os.path.join(gpodder.home, 'youtube-dl')
         os.makedirs(cachedir, exist_ok=True)
-        self._ydl_opts = {
-            'cachedir': cachedir,
-            'noprogress': True,  # prevent progress bar from appearing in console
-        }
+
+        if self.my_config.read_config_file:
+            # Read options from youtube-dl config file
+            _parser, _opts, _urls, self._ydl_opts = youtube_dl.parse_options()
+        else:
+            self._ydl_opts = {}
+
+        # Ensure these keys exist for extending and updating
+        self._ydl_opts['paths'] = self._ydl_opts.get('paths', {})
+        self._ydl_opts['postprocessors'] = self._ydl_opts.get('postprocessors', [])
+
+        self._ydl_opts['cachedir'] = cachedir
+        self._ydl_opts['noprogress'] = True  # prevent progress bar from appearing in console
         # prevent escape codes in desktop notifications on errors
         if program_name == 'yt-dlp':
             self._ydl_opts['color'] = 'no_color'
@@ -312,6 +358,7 @@ class gPodderYoutubeDL(download.CustomDownloader):
             self._ydl_opts['verbose'] = True
         else:
             self._ydl_opts['quiet'] = True
+
         # Don't create downloaders for URLs supported by these youtube-dl extractors
         self.ie_blacklist = ["Generic"]
         # Cache URL regexes from youtube-dl matches here, seed with youtube regex
@@ -323,7 +370,7 @@ class gPodderYoutubeDL(download.CustomDownloader):
             logger.debug('no stdout, setting youtube-dl logger')
             self._ydl_opts['logger'] = logger
 
-    def add_format(self, gpodder_config, opts, fallback=None):
+    def get_ydl_format(self, gpodder_config, fallback=None):
         """Construct youtube-dl -f argument from configured format."""
         # You can set a custom format or custom formats by editing the config for key
         # `youtube.preferred_fmt_ids`
@@ -335,33 +382,35 @@ class gPodderYoutubeDL(download.CustomDownloader):
         # See https://github.com/ytdl-org/youtube-dl#format-selection for details
         # about youtube-dl format specification.
         fmt_ids = youtube.get_fmt_ids(gpodder_config.youtube, False)
-        opts['format'] = '/'.join(str(fmt) for fmt in fmt_ids)
+        ydl_format = '/'.join(str(fmt) for fmt in fmt_ids)
         if fallback:
-            opts['format'] += '/' + fallback
-        logger.debug('format=%s', opts['format'])
+            ydl_format += '/' + fallback
+
+        logger.debug(f'{ydl_format=}')
+        return ydl_format
 
     def fetch_info(self, url, tempname, reporthook):
         subs = self.my_config.embed_subtitles
-        opts = {
-            'paths': {'home': os.path.dirname(tempname)},
-            # Postprocessing in yt-dlp breaks without ext
-            'outtmpl': (os.path.basename(tempname) if program_name == 'yt-dlp'
-                        else tempname) + '.%(ext)s',
-            'nopart': True,  # don't append .part (already .partial)
-            'retries': 3,  # retry a few times
-            'progress_hooks': [reporthook],  # to notify UI
-            'writesubtitles': subs,
-            'subtitleslangs': ['all'] if subs else [],
-            'postprocessors': [{'key': 'FFmpegEmbedSubtitle'}] if subs else [],
-        }
+        # deep copy: the nested 'paths' and 'postprocessors' must not be shared
+        # with self._ydl_opts and with concurrent downloads
+        opts = copy.deepcopy(self._ydl_opts)
+        opts['paths'].update({'home': os.path.dirname(tempname)})
+        # Postprocessing in yt-dlp breaks without ext
+        opts['outtmpl'] = ({'default': os.path.basename(tempname) + '.%(ext)s'} if program_name == 'yt-dlp'
+                           else tempname + '.%(ext)s')
+        opts['nopart'] = True  # don't append .part (already .partial)
+        opts['retries'] = 3  # retry a few times
+        opts['progress_hooks'] = [reporthook]  # to notify UI
+        opts['writesubtitles'] = subs
+        opts['subtitleslangs'] = opts.get('subtitleslangs') or (['all'] if subs else [])
+        opts['postprocessors'].extend([{'key': 'FFmpegEmbedSubtitle'}] if subs else [])
 
         # Need the proxy_url from src/gpodder/config.py:get_proxies_from_config()
         if gpodder.config._proxies:
             opts['proxy'] = gpodder.config._proxies['http']
             logger.debug(f"Setting proxy from network setting proxy: {opts['proxy']}")
 
-        opts.update(self._ydl_opts)
-        self.add_format(self.gpodder_config, opts)
+        opts['format'] = self.get_ydl_format(self.gpodder_config)
         with youtube_dl.YoutubeDL(opts) as ydl:
             info = ydl.extract_info(url, download=False)
             return info, opts
@@ -372,12 +421,12 @@ class gPodderYoutubeDL(download.CustomDownloader):
 
     def refresh_entries(self, ie_result):
         # only interested in video metadata
-        opts = {
+        opts = self._ydl_opts.copy()
+        opts.update({
             'skip_download': True,  # don't download the video
             'youtube_include_dash_manifest': False,  # don't download the DASH manifest
-        }
-        self.add_format(self.gpodder_config, opts, fallback='18')
-        opts.update(self._ydl_opts)
+        })
+        opts['format'] = self.get_ydl_format(self.gpodder_config, fallback='18')
         new_entries = []
 
         # Need the proxy_url from src/gpodder/config.py:get_proxies_from_config()
@@ -392,7 +441,7 @@ class gPodderYoutubeDL(download.CustomDownloader):
             try:
                 with youtube_dl.YoutubeDL(opts) as ydl:
                     ydl.process_ie_result(tmp, download=False)
-                    new_entries.extend(tmp.get('entries'))
+                    new_entries.extend(tmp.get('entries') or [])
             except youtube_dl.utils.DownloadError as ex:
                 if ex.exc_info[0] == youtube_dl.utils.ExtractorError:
                     # for instance "This video contains content from xyz, who has blocked it on copyright grounds"
@@ -418,10 +467,8 @@ class gPodderYoutubeDL(download.CustomDownloader):
             has_playlist = result_type in ('playlist', 'multi_video')
             return result_type, has_playlist
 
-        opts = {
-            'youtube_include_dash_manifest': False,  # only interested in video title and id
-        }
-        opts.update(self._ydl_opts)
+        opts = self._ydl_opts.copy()
+        opts['youtube_include_dash_manifest'] = False  # only interested in video title and id
 
         # Need the proxy_url from src/gpodder/config.py:get_proxies_from_config()
         if gpodder.config._proxies:
@@ -430,21 +477,35 @@ class gPodderYoutubeDL(download.CustomDownloader):
 
         with youtube_dl.YoutubeDL(opts) as ydl:
             ie_result = ydl.extract_info(url, download=False, process=False)
-            result_type, has_playlist = extract_type(ie_result)
-            while not has_playlist:
-                if result_type in ('url', 'url_transparent'):
-                    ie_result['url'] = youtube_dl.utils.sanitize_url(ie_result['url'])
-                if result_type == 'url':
-                    logger.debug("extract_info(%s) to get the video list", ie_result['url'])
-                    # We have to add extra_info to the results because it may be
-                    # contained in a playlist
-                    ie_result = ydl.extract_info(ie_result['url'],
-                                                 download=False,
-                                                 process=False,
-                                                 ie_key=ie_result.get('ie_key'))
+            if ie_result is None:
+                # yt-dlp shows a "This channel does not have a videos tab" error in terminal
+                ie_result = {'no_videos_tab': True}
+
+                # Must fetch webpage to get channel title when adding new channels
+                title = youtube.get_channel_title(channel_url)
+                if title is not None:
+                    ie_result['title'] = title
+
+                # And set URL
+                ie_result['webpage_url'] = url
+            else:
                 result_type, has_playlist = extract_type(ie_result)
-        cover_url = youtube.get_cover(channel_url)  # youtube-dl doesn't provide the cover url!
-        description = youtube.get_channel_desc(channel_url)  # youtube-dl doesn't provide the description!
+                while not has_playlist:
+                    if result_type in ('url', 'url_transparent'):
+                        ie_result['url'] = youtube_dl.utils.sanitize_url(ie_result['url'])
+                    if result_type == 'url':
+                        logger.debug("extract_info(%s) to get the video list", ie_result['url'])
+                        # We have to add extra_info to the results because it may be
+                        # contained in a playlist
+                        ie_result = ydl.extract_info(ie_result['url'],
+                                                     download=False,
+                                                     process=False,
+                                                     ie_key=ie_result.get('ie_key'))
+                    result_type, has_playlist = extract_type(ie_result)
+
+        thumbnails = ie_result.get('thumbnails', [])
+        cover_url = (thumbnails[0].get('url') if thumbnails else None) or youtube.get_cover(channel_url)
+        description = ie_result.get('description') or youtube.get_channel_desc(channel_url)
         return feedcore.Result(feedcore.UPDATED_FEED,
             YoutubeFeed(url, cover_url, description, max_episodes, ie_result, self))
 
@@ -470,7 +531,12 @@ class gPodderYoutubeDL(download.CustomDownloader):
                     url = 'https://www.youtube.com/playlist?list={}'.format(m.group(1))
         if url:
             logger.info('youtube-dl handling %s => %s', channel.url, url)
-            return self.refresh(url, channel.url, max_episodes)
+            result = self.refresh(url, channel.url, max_episodes)
+            if result.feed._ie_result.get('no_videos_tab', False):
+                # New channels that have not yet released content will throw this error on each update
+                # However, channels that have deleted all of their content should be unsubscribed from
+                channel._update_error = _('This channel does not have a videos tab')
+            return result
         return None
 
     def is_supported_url(self, url):
@@ -581,11 +647,18 @@ class gPodderExtension:
         else:
             self.container.config.embed_subtitles = False
 
+    def toggle_read_config_file(self, widget):
+        self.container.config.read_config_file = widget.get_active()
+
     def check_for_update(self, widget):
         success = False
         try:
+            # sys.executable is the 'gpodder.exe' in the Windows and Mac builds, see https://github.com/gpodder/gpodder/pull/1822
+            # This method is only called in the Mac and Windows builds.
+            # 'pythonw' runs scripts in a GUI without opening a terminal window.
+            python = 'pythonw' if gpodder.ui.win32 else os.path.join(os.path.dirname(sys.executable), "run-python")
             output = subprocess.check_output(
-                    [sys.executable, '-m', 'pip', 'index', 'versions', program_name],
+                    [python, '-m', 'pip', 'index', 'versions', program_name],
                     stderr=subprocess.STDOUT,
                     encoding='utf-8',
                     close_fds=True,
@@ -596,11 +669,14 @@ class gPodderExtension:
                 self.latest_version = match.group(1)
                 success = True
             else:
-                logger.Error("Could not find LATEST version in pip output:\n%s", output)
+                logger.error("Could not find LATEST version in pip output:\n%s", output)
                 self.latest_version = None
         except Exception as e:
-            logger.Error("Error checking for latest version: %r", e)
+            logger.error("Error checking for latest version: %r", e)
             self.latest_version = None
+
+        # TODO: if program_name == 'yt-dlp', also check version of 'yt-dlp-ejs' and enable updating
+        # New yt-dlp-ejs versions are usually released along side a yt-dlp version that requires it.
 
         if success:
             # Need to remove zeros from single digit days and months
@@ -618,8 +694,15 @@ class gPodderExtension:
 
     def do_update(self, widget):
         try:
+            # sys.executable is the 'gpodder.exe' in the Windows and Mac builds, see https://github.com/gpodder/gpodder/pull/1822
+            # This method is only called in the Mac and Windows builds.
+            # 'pythonw' runs scripts in a GUI without opening a terminal window.
+            python = 'pythonw' if gpodder.ui.win32 else os.path.join(os.path.dirname(sys.executable), "run-python")
+            arguments = [python, '-m', 'pip', 'install', '--upgrade', program_name]
+            if program_name == 'yt-dlp':
+                arguments.append('yt-dlp-ejs')
             subprocess.check_output(
-                    [sys.executable, '-m', 'pip', 'install', '--upgrade', program_name],
+                    arguments,
                     stderr=subprocess.STDOUT,
                     encoding='utf-8',
                     close_fds=True,
@@ -665,6 +748,17 @@ class gPodderExtension:
         checkbox.set_active(self.container.config.embed_subtitles)
         checkbox.connect('toggled', self.toggle_embed_subtitles)
         box.pack_start(checkbox, False, False, 0)
+
+        checkbox = Gtk.CheckButton(_('Read youtube-dl/yt-dlp config file for additional options'))
+        checkbox.set_active(self.container.config.read_config_file)
+        checkbox.connect('toggled', self.toggle_read_config_file)
+        box.pack_start(checkbox, False, False, 0)
+        note = Gtk.Label(use_markup=True, wrap=True, label=_(
+            'The <a href="https://gpodder.github.io/docs/extensions/youtubedl.html#read-settings-from-youtube-dl-or-yt-dlp-config-file"'
+            '>config file</a> must be <b>created</b> if you do not already have one.'))
+        note.connect('activate-link', lambda label, url: util.open_website(url))
+        note.set_property('xalign', 0.0)
+        box.add(note)
 
         infobar = Gtk.InfoBar()
         infobar.get_content_area().add(Gtk.Label(wrap=True, label=_(

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Requirements: apt-get install python-kaa-metadata  ffmpeg python-dbus
+# Requirements: apt-get install python-kaa-metadata ffmpeg
 # To use, copy it as a Python script into ~/.config/gpodder/extensions/rockbox_mp4_convert.py
 # See the module "gpodder.extensions" for a description of when each extension
 # gets called and what the parameters of each extension are.

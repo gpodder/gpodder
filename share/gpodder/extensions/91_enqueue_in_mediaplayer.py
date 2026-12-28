@@ -10,7 +10,7 @@ import urllib.parse
 
 import gi  # isort:skip
 gi.require_version('Gio', '2.0')
-from gi.repository import Gio, GLib
+from gi.repository import Gio
 
 import gpodder
 from gpodder import util
@@ -23,7 +23,6 @@ __title__ = _('Enqueue/Resume in media players')
 __description__ = _('Add a context menu item for enqueueing/resuming playback of episodes in installed media players')
 __authors__ = 'Thomas Perl <thp@gpodder.org>, Bernd Schlapsi <brot@gmx.info>'
 __doc__ = 'https://gpodder.github.io/docs/extensions/enqueueinmediaplayer.html'
-__payment__ = 'https://flattr.com/submit/auto?user_id=BerndSch&url=http://wiki.gpodder.org/wiki/Extensions/EnqueueInMediaplayer'
 __category__ = 'interface'
 __only_for__ = 'gtk'
 
@@ -287,9 +286,9 @@ class gPodderExtension:
 
         # needs dbus, doesn't handle more than 1 episode
         # and no point in using DBus when episode is not played.
-        # TODO: Detect Dbus availability with GDBus
-        if not hasattr(gpodder.dbus_session_bus, 'fake') and \
-                len(episodes) == 1 and episodes[0].current_position > 0:
+        if (gpodder.dbus_session_bus is not None
+                and len(episodes) == 1
+                and episodes[0].current_position > 0):
             ret.extend([(p.title, functools.partial(p.resume_episode, config=self.gpodder_config))
                         for p in self.resumers])
 

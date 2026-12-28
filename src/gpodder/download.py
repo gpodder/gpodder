@@ -38,7 +38,7 @@ from abc import ABC, abstractmethod
 
 import requests
 from requests.adapters import HTTPAdapter
-from requests.exceptions import ConnectionError, HTTPError, RequestException
+from requests.exceptions import HTTPError, RequestException
 from requests.packages.urllib3.exceptions import MaxRetryError
 from requests.packages.urllib3.util.retry import Retry
 
@@ -954,10 +954,9 @@ class DownloadTask(object):
             # an empty filename, resulting in an empty string here (bug 1440)
             if disposition_filename is not None and disposition_filename != '':
                 # The server specifies a download filename - try to use it
-                # filename_from_url to remove query string; see #591
-                fn, ext = util.filename_from_url(disposition_filename)
-                logger.debug("converting disposition filename '%s' to local filename '%s%s'", disposition_filename, fn, ext)
-                disposition_filename = fn + ext
+                cleaned = util.sanitize_disposition_filename(disposition_filename)
+                logger.debug("converting disposition filename '%s' to local filename '%s'", disposition_filename, cleaned)
+                disposition_filename = cleaned
                 self.filename = self.__episode.local_filename(create=True,
                         force_update=True, template=disposition_filename)
                 new_mimetype, encoding = mimetypes.guess_type(self.filename)
@@ -975,6 +974,8 @@ class DownloadTask(object):
 
             # Model- and database-related updates after a download has finished
             self.__episode.on_downloaded(self.filename)
+            # Fix #1871 Finished downloads are not committed to the database until the next feed update
+            self.__episode.db.commit()
         except DownloadCancelledException:
             logger.info('Download has been cancelled/paused: %s', self)
             if self.status == DownloadTask.CANCELLING:
@@ -989,7 +990,7 @@ class DownloadTask(object):
         except urllib.error.ContentTooShortError:
             result = DownloadTask.FAILED
             self.error_message = _('Missing content from server')
-        except ConnectionError as ce:
+        except requests.ConnectionError as ce:
             # special case request exception
             result = DownloadTask.FAILED
             logger.error('Download failed: %s', str(ce))
