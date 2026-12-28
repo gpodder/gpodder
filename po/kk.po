@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: gPodder\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-27 17:32+0100\n"
-"PO-Revision-Date: 2026-03-07 09:57+0500\n"
+"PO-Revision-Date: 2026-12-28 19:28+0500\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh (http://www.transifex.com/projects/p/gpodder/language/"
 "kk/)\n"
@@ -36,11 +36,11 @@ msgstr "Ойнату тізімін жазу қатесі"
 
 #: src/gpodder/directory.py:111
 msgid "gpodder.net search"
-msgstr "gpodder.net іздеу"
+msgstr "gpodder.net сайтынан іздеу"
 
 #: src/gpodder/directory.py:121
 msgid "OPML from web"
-msgstr "Вебтен OPML"
+msgstr "Вебтегі OPML"
 
 #: src/gpodder/directory.py:131
 msgid "OPML file"
@@ -48,11 +48,11 @@ msgstr "OPML файлы"
 
 #: src/gpodder/directory.py:141 share/gpodder/ui/gtk/gpodderwelcome.ui.h:1
 msgid "Getting started"
-msgstr "Бастау үшін"
+msgstr "Жұмысты бастау"
 
 #: src/gpodder/directory.py:151
 msgid "gpodder.net Top 50"
-msgstr "gpodder.net үздік 50"
+msgstr "gpodder.net сайтындағы үздік 50 подкаст"
 
 #: src/gpodder/directory.py:161
 msgid "gpodder.net Tags"
@@ -60,21 +60,21 @@ msgstr "gpodder.net тегтері"
 
 #: src/gpodder/directory.py:180
 msgid "Soundcloud search"
-msgstr "Soundcloud іздеу"
+msgstr "SoundCloud сайтынан іздеу"
 
 #: src/gpodder/directory.py:195
 msgid "Sorry, soundcloud search doesn't work anymore."
-msgstr "Кешіріңіз, soundcloud іздеуі енді жұмыс істемейді."
+msgstr "Өкінішке қарай, SoundCloud сайтынан іздеу енді жұмыс істемейді."
 
 #: src/gpodder/directory.py:198
 #, python-format
 msgid "Error querying soundcloud: %(code)s %(msg)s"
-msgstr "Soundcloud сұрау қатесі: %(code)s %(msg)s"
+msgstr "SoundCloud сайтына сұрау жіберу қатесі: %(code)s %(msg)s"
 
 #: src/gpodder/directory.py:199
 #, python-format
 msgid "Unexpected response from soundcloud: %r"
-msgstr "Soundcloud-тан күтпеген жауап: %r"
+msgstr "SoundCloud сайтынан күтпеген жауап келді: %r"
 
 #: src/gpodder/directory.py:204
 msgid "Imported OPML file"
@@ -90,7 +90,7 @@ msgstr "Жүктелуде"
 
 #: src/gpodder/download.py:590 src/gpodder/model.py:906 src/gpodder/sync.py:675
 msgid "Finished"
-msgstr "Аяқталған"
+msgstr "Аяқталды"
 
 #: src/gpodder/download.py:590 src/gpodder/sync.py:675
 msgid "Failed"
@@ -102,7 +102,7 @@ msgstr "Бас тартылуда"
 
 #: src/gpodder/download.py:590 src/gpodder/sync.py:675
 msgid "Cancelled"
-msgstr "Бас тартылған"
+msgstr "Бас тартылды"
 
 #: src/gpodder/download.py:590 src/gpodder/sync.py:675
 msgid "Pausing"
@@ -111,15 +111,15 @@ msgstr "Аялдатылуда"
 #: src/gpodder/download.py:590 src/gpodder/sync.py:675
 #: src/gpodder/gtkui/model.py:386
 msgid "Paused"
-msgstr "Аялдатылған"
+msgstr "Аялдатылды"
 
 #: src/gpodder/download.py:989
 msgid "Episode has no URL to download"
-msgstr "Эпизодта жүктеп алу үшін URL жоқ"
+msgstr "Эпизодты жүктеп алатын URL жоқ"
 
 #: src/gpodder/download.py:992
 msgid "Missing content from server"
-msgstr "Серверден құрама жоқ"
+msgstr "Сервер мазмұн жібермеді"
 
 #: src/gpodder/download.py:998
 #, python-format
@@ -151,10 +151,8 @@ msgid "Desktop Integration"
 msgstr "Жұмыс үстелімен интеграция"
 
 #: src/gpodder/extensions.py:49
-#, fuzzy
-#| msgid "Device name:"
 msgid "Device Sync"
-msgstr "Құрылғы атауы:"
+msgstr "Құрылғыны синхрондау"
 
 #: src/gpodder/extensions.py:50 src/gpodder/gtkui/main.py:1805
 #: src/gpodder/gtkui/main.py:2050
@@ -178,7 +176,7 @@ msgstr "Басқа"
 
 #: src/gpodder/extensions.py:101
 msgid "No description for this extension."
-msgstr "Бұл кеңейту үшін симаттамасы жоқ."
+msgstr "Бұл кеңейтудің сипаттамасы жоқ."
 
 #: src/gpodder/extensions.py:225
 #, python-format
@@ -197,7 +195,7 @@ msgstr "Python модулі табылмады: %(module)s"
 
 #: src/gpodder/model.py:603 src/gpodder/model.py:610 src/gpodder/youtube.py:758
 msgid "No description available"
-msgstr "Анықтамасы жоқ"
+msgstr "Сипаттамасы жоқ"
 
 #: src/gpodder/model.py:842
 msgid "unknown"
@@ -226,17 +224,17 @@ msgid ""
 "Warning: path to gPodder home (%(root)s) is very long and can result in "
 "failure to download files.\n"
 msgstr ""
-"Ескерту: gPodder үй бумасына баратын жол (%(root)s) өте ұзын және файлдарды "
-"жүктеп алудың сәтсіздігіне әкелуі мүмкін.\n"
+"Ескерту: gPodder үй бумасының жолы (%(root)s) тым ұзын болғандықтан, "
+"файлдарды жүктеп алу сәтсіз аяқталуы мүмкін.\n"
 
 #: src/gpodder/model.py:1576
 msgid "You're advised to set it to a shorter path."
-msgstr "Оны қысқарақ жолға орнату ұсынылады."
+msgstr "%s қосу"
 
 #: src/gpodder/my.py:200
 #, python-format
 msgid "Add %s"
-msgstr "Қосу %s"
+msgstr "%s алып тастау"
 
 #: src/gpodder/my.py:202
 #, python-format
@@ -245,15 +243,15 @@ msgstr "Өшіру %s"
 
 #: src/gpodder/sync.py:215
 msgid "Cancelled by user"
-msgstr "Пайдаланушы болдырмаған"
+msgstr "Пайдаланушы бас тартты"
 
 #: src/gpodder/sync.py:218
 msgid "Writing data to disk"
-msgstr "Мәліметті дискіге жазу"
+msgstr "Дискіге деректер жазылуда"
 
 #: src/gpodder/sync.py:324
 msgid "Opening iPod database"
-msgstr "iPod дерекқорын ашу"
+msgstr "iPod дерекқоры ашылуда"
 
 #: src/gpodder/sync.py:330
 msgid "iPod opened"
@@ -261,17 +259,17 @@ msgstr "iPod ашылды"
 
 #: src/gpodder/sync.py:339
 msgid "Saving iPod database"
-msgstr "iPod дерекқорын сақтау"
+msgstr "iPod дерекқоры сақталуда"
 
 #: src/gpodder/sync.py:372 src/gpodder/sync.py:650
 #, python-format
 msgid "Removing %s"
-msgstr "Өшіруде %s"
+msgstr "%s алып тасталуда"
 
 #: src/gpodder/sync.py:383 src/gpodder/sync.py:521
 #, python-format
 msgid "Adding %s"
-msgstr "Қосуда %s"
+msgstr "%s қосылуда"
 
 #: src/gpodder/sync.py:400
 #, python-format
@@ -280,7 +278,7 @@ msgstr "%(episode)s көшіру қатесі: %(mountpoint)s ішінде бо�
 
 #: src/gpodder/sync.py:461
 msgid "Opening MP3 player"
-msgstr "MP3 плеерін ашу"
+msgstr "MP3 плеері ашылуда"
 
 #: src/gpodder/sync.py:486
 msgid "MP3 player opened"
@@ -305,11 +303,11 @@ msgstr "Синхрондалуда"
 
 #: src/gpodder/syncui.py:89
 msgid "No device configured"
-msgstr "Құрылғылар бапталмады"
+msgstr "Құрылғы бапталмаған"
 
 #: src/gpodder/syncui.py:90
 msgid "Please set up your device in the preferences dialog."
-msgstr "Баптаулар терезесінде құрылғыңызды баптаңыз."
+msgstr "Құрылғыны баптаулар терезесінде баптаңыз."
 
 #: src/gpodder/syncui.py:95
 msgid "Cannot open device"
@@ -317,7 +315,7 @@ msgstr "Құрылғыны ашу мүмкін емес"
 
 #: src/gpodder/syncui.py:96
 msgid "Please check logs and the settings in the preferences dialog."
-msgstr "Логтарды және баптаулар сұхбат терезесіндегі параметрлерді тексеріңіз."
+msgstr "Журналдар мен баптаулар терезесіндегі параметрлерді тексеріңіз."
 
 #: src/gpodder/syncui.py:156
 msgid "Not enough space left on device"
@@ -330,7 +328,7 @@ msgid ""
 "Do you want to continue?"
 msgstr ""
 "Қосымша бос орын керек: %(required_space)s\n"
-"Жалғастыруды қалайсыз ба?"
+"Жалғастырғыңыз келе ме?"
 
 #: src/gpodder/syncui.py:221
 msgid "Update successful"
@@ -338,7 +336,7 @@ msgstr "Жаңарту сәтті аяқталды"
 
 #: src/gpodder/syncui.py:222
 msgid "The playlist on your MP3 player has been updated."
-msgstr "MP3 ойнатқышыңыздағы ойнату тізімі жаңартылды."
+msgstr "MP3 плееріңіздегі ойнату тізімі жаңартылды."
 
 #: src/gpodder/syncui.py:306 src/gpodder/gtkui/main.py:903
 #: src/gpodder/gtkui/main.py:1106 src/gpodder/gtkui/main.py:3015
@@ -426,17 +424,17 @@ msgstr "және"
 #: src/gpodder/util.py:1642
 #, python-format
 msgid "System default program '%(opener)s' not found"
-msgstr "Жүйелік әдепкі '%(opener)s' бағдарламасы табылмады"
+msgstr "Жүйенің әдепкі «%(opener)s» қолданбасы табылмады"
 
 #: src/gpodder/util.py:1652
 #, python-format
 msgid "Cannot open file/folder '%(filename)s' using default program"
-msgstr "'%(filename)s' файлын/бумасын әдепкі бағдарламамен ашу мүмкін емес"
+msgstr "«%(filename)s» файлын/бумасын әдепкі қолданбамен ашу мүмкін емес"
 
 #: src/gpodder/util.py:1654
 #, python-format
 msgid "Cannot open '%(filename)s' using '%(opener)s'"
-msgstr "'%(filename)s' файлын '%(opener)s' көмегімен ашу мүмкін емес"
+msgstr "«%(filename)s» файлын «%(opener)s» қолданбасымен ашу мүмкін емес"
 
 #: src/gpodder/util.py:1656
 msgid "Cannot open file/folder"
@@ -464,7 +462,7 @@ msgstr "Қателер трекері"
 
 #: src/gpodder/gtkui/app.py:372
 msgid "Path to gPodder home is too long"
-msgstr "gPodder үй бумасына жол тым ұзын"
+msgstr "gPodder үй бумасының жолы тым ұзын"
 
 #: src/gpodder/gtkui/config.py:54
 msgid "Integer"
@@ -472,15 +470,15 @@ msgstr "Бүтін сан"
 
 #: src/gpodder/gtkui/config.py:56
 msgid "Float"
-msgstr "Қалқымалы сан"
+msgstr "Жылжымалы үтірлі сан"
 
 #: src/gpodder/gtkui/config.py:58
 msgid "Boolean"
-msgstr "Boolean"
+msgstr "Логикалық мән"
 
 #: src/gpodder/gtkui/config.py:60
 msgid "String"
-msgstr "String"
+msgstr "Жол"
 
 #: src/gpodder/gtkui/desktopfile.py:74
 #, python-format
@@ -489,7 +487,7 @@ msgstr "Команда: %s"
 
 #: src/gpodder/gtkui/desktopfile.py:161
 msgid "Default application"
-msgstr "Негізгі қолданба"
+msgstr "Әдепкі қолданба"
 
 #: src/gpodder/gtkui/download.py:98
 #, python-format
@@ -508,21 +506,21 @@ msgstr "Кеңейтулер"
 
 #: src/gpodder/gtkui/main.py:454
 msgid "Loading incomplete downloads"
-msgstr "Толық емес жүктемелерді алу"
+msgstr "Аяқталмаған жүктемелер ашылуда"
 
 #: src/gpodder/gtkui/main.py:455
 msgid "Some episodes have not finished downloading in a previous session."
-msgstr "Алдындағы сессияда кейбір жүктемелер аяқталмаған."
+msgstr "Алдыңғы сеанста кейбір эпизодтар толық жүктеп алынбаған."
 
 #: src/gpodder/gtkui/main.py:458 bin/gpo:629
 #, python-format
 msgid "%(count)d partial file"
 msgid_plural "%(count)d partial files"
-msgstr[0] "%(count)d толық емес файл"
+msgstr[0] "%(count)d жартылай жүктелген файл"
 
 #: src/gpodder/gtkui/main.py:469
 msgid "Cleaning up..."
-msgstr "Тазарту..."
+msgstr "Тазартылуда..."
 
 #: src/gpodder/gtkui/main.py:505
 msgid "Action"
@@ -530,27 +528,27 @@ msgstr "Әрекет"
 
 #: src/gpodder/gtkui/main.py:553
 msgid "Confirm changes from gpodder.net"
-msgstr "gpodder.net-тен өзгерістерді растаңыз"
+msgstr "gpodder.net сайтынан келген өзгерістерді растау"
 
 #: src/gpodder/gtkui/main.py:554
 msgid "Select the actions you want to carry out."
-msgstr "Орындау үішн әрекетті таңдаңыз."
+msgstr "Орындағыңыз келетін әрекеттерді таңдаңыз."
 
 #: src/gpodder/gtkui/main.py:558
 msgid "A_pply"
-msgstr "Іске а_сыру"
+msgstr "Қ_олдану"
 
 #: src/gpodder/gtkui/main.py:594
 msgid "Uploading subscriptions"
-msgstr "Жазылуларды жүктеу"
+msgstr "Жазылымдар жүктеп салынуда"
 
 #: src/gpodder/gtkui/main.py:595
 msgid "Your subscriptions are being uploaded to the server."
-msgstr "Жазылуларыңыз серверге жүктелуде."
+msgstr "Жазылымдарыңыз серверге жүктеп салынуда."
 
 #: src/gpodder/gtkui/main.py:600
 msgid "List uploaded successfully."
-msgstr "Тізім сәтті жүктелді."
+msgstr "Тізім сәтті жүктеп салынды."
 
 #: src/gpodder/gtkui/main.py:608
 msgid ""
@@ -561,12 +559,12 @@ msgid ""
 msgstr ""
 "Құрылғыңыз табылмады.\n"
 "\n"
-"Кіру аты электрондық пошта емес, пайдаланушы аты екенін\n"
+"Кіру үшін электрондық пошта адресінің орнына пайдаланушы атын енгізгеніңізді\n"
 "және құрылғы атауы тіркелгіңіздегі атаумен сәйкес келетінін тексеріңіз."
 
 #: src/gpodder/gtkui/main.py:614
 msgid "Error while uploading"
-msgstr "Жүктеу кезінде қате кетті"
+msgstr "Жүктеп салу кезінде қате орын алды"
 
 #: src/gpodder/gtkui/main.py:922
 msgid "Size"
@@ -578,7 +576,7 @@ msgstr "Ұзақтығы"
 
 #: src/gpodder/gtkui/main.py:932
 msgid "Released"
-msgstr "Шыққан"
+msgstr "Шығарылған күні"
 
 #: src/gpodder/gtkui/main.py:940
 msgid "Size+"
@@ -599,7 +597,7 @@ msgstr "Ағымдағы көріністе эпизодтар жоқ"
 
 #: src/gpodder/gtkui/main.py:1183
 msgid "No episodes available"
-msgstr "Қолжетерлік эпизодтар жоқ"
+msgstr "Қолжетімді эпизодтар жоқ"
 
 #: src/gpodder/gtkui/main.py:1189
 msgid "No podcasts in this view"
@@ -607,7 +605,7 @@ msgstr "Бұл көріністе подкасттар жоқ"
 
 #: src/gpodder/gtkui/main.py:1191
 msgid "No subscriptions"
-msgstr "Жазылулар жоқ"
+msgstr "Жазылымдар жоқ"
 
 #: src/gpodder/gtkui/main.py:1193
 msgid "No active tasks"
@@ -659,7 +657,7 @@ msgstr[0] "%(count)d файл жүктелуде"
 #, python-format
 msgid "synchronizing %(count)d file"
 msgid_plural "synchronizing %(count)d files"
-msgstr[0] "%(count)d файлды синхрондау"
+msgstr[0] "%(count)d файл синхрондалуда"
 
 #: src/gpodder/gtkui/main.py:1365
 #, python-format
@@ -673,12 +671,12 @@ msgstr "Осы ақаулық жөнінде хабарлап, gPodder-ді қа
 
 #: src/gpodder/gtkui/main.py:1393
 msgid "Unhandled exception"
-msgstr "Басқарылмайтын төтеншелік"
+msgstr "Өңделмеген ерекшелік"
 
 #: src/gpodder/gtkui/main.py:1488
 #, python-format
 msgid "Feedparser error: %s"
-msgstr "Таспа өңдеуіш қатесі: %s"
+msgstr "Feedparser қатесі: %s"
 
 #: src/gpodder/gtkui/main.py:1504 src/gpodder/gtkui/model.py:444
 #: src/gpodder/gtkui/model.py:787 src/gpodder/gtkui/desktop/channel.py:98
@@ -688,27 +686,27 @@ msgstr "ҚАТЕ: %s"
 
 #: src/gpodder/gtkui/main.py:1618
 msgid "Could not download some episodes:"
-msgstr "Кейбір эпизодтарды жүктеп алу мүмкін емес:"
+msgstr "Кейбір эпизодтарды жүктеп алу мүмкін болмады:"
 
 #: src/gpodder/gtkui/main.py:1620 src/gpodder/gtkui/main.py:1623
 msgid "Downloads finished"
-msgstr "Жүктемелер аяқталған"
+msgstr "Жүктеп алу аяқталды"
 
 #: src/gpodder/gtkui/main.py:1626
 msgid "Downloads failed"
-msgstr "Жүктемелер сәтсіз"
+msgstr "Жүктеп алу сәтсіз аяқталды"
 
 #: src/gpodder/gtkui/main.py:1631
 msgid "Could not sync some episodes:"
-msgstr "Кейбір эпизодтарды синхрондау мүмкін емес:"
+msgstr "Кейбір эпизодтарды синхрондау мүмкін болмады:"
 
 #: src/gpodder/gtkui/main.py:1634 src/gpodder/gtkui/main.py:1638
 msgid "Device synchronization finished"
-msgstr "Құрылғы синхронизациясы аяқталды"
+msgstr "Құрылғыны синхрондау аяқталды"
 
 #: src/gpodder/gtkui/main.py:1642
 msgid "Device synchronization failed"
-msgstr "Құрылғы синхронизациясы сәтсіз аяқталды"
+msgstr "Құрылғыны синхрондау сәтсіз аяқталды"
 
 #: src/gpodder/gtkui/main.py:1684
 #, python-format
@@ -722,7 +720,7 @@ msgstr "Кезекке қойылуда"
 
 #: src/gpodder/gtkui/main.py:1702
 msgid "Removing"
-msgstr "Өшірілуде"
+msgstr "Алып тасталуда"
 
 #: src/gpodder/gtkui/main.py:1769 src/gpodder/gtkui/main.py:3192
 #: src/gpodder/gtkui/main.py:3273
@@ -742,7 +740,7 @@ msgstr "Файл әлдеқашан бар"
 #, python-format
 msgid ""
 "A file named \"%(filename)s\" already exists. Do you want to replace it?"
-msgstr "\"%(filename)s\" атты файл әлдеқашан бар. Оны ауыстырғыңыз келе ме?"
+msgstr "«%(filename)s» атты файл бар. Оны ауыстырғыңыз келе ме?"
 
 #: src/gpodder/gtkui/main.py:1969
 #, python-format
@@ -764,11 +762,11 @@ msgstr "Жергілікті бумаға сақтау қатесі: %(error)r"
 
 #: src/gpodder/gtkui/main.py:2000
 msgid "Error converting file."
-msgstr "Файлды түрлендіру қатемен аяқталды."
+msgstr "Файлды түрлендіру кезінде қате орын алды."
 
 #: src/gpodder/gtkui/main.py:2000
 msgid "Bluetooth file transfer"
-msgstr "Bluetooth файлдармен алмасу"
+msgstr "Bluetooth арқылы файл тасымалдау"
 
 #: src/gpodder/gtkui/main.py:2035 src/gpodder/gtkui/main.py:2094
 #: src/gpodder/gtkui/desktop/podcastdirectory.py:208
@@ -783,11 +781,11 @@ msgstr "Ойнату"
 
 #: src/gpodder/gtkui/main.py:2040 src/gpodder/gtkui/main.py:2104
 msgid "Preview"
-msgstr "Алдын-ала қарау"
+msgstr "Алдын ала қарау"
 
 #: src/gpodder/gtkui/main.py:2042 src/gpodder/gtkui/main.py:2106
 msgid "Stream"
-msgstr "Ағын"
+msgstr "Ағынмен ойнату"
 
 #: src/gpodder/gtkui/main.py:2048 share/gpodder/ui/gtk/gpodder.ui.h:4
 #: share/gpodder/ui/gtk/menus.ui.h:25
@@ -801,15 +799,15 @@ msgstr "Бас тарту"
 
 #: src/gpodder/gtkui/main.py:2071
 msgid "Send to"
-msgstr "Жіберу"
+msgstr "Келесіге жіберу"
 
 #: src/gpodder/gtkui/main.py:2236
 msgid "Please check your media player settings in the preferences dialog."
-msgstr "Баптаулар терезесіндегі медиа плеер баптауларын тексеріңіз."
+msgstr "Баптаулар терезесіндегі медиа плеер параметрлерін тексеріңіз."
 
 #: src/gpodder/gtkui/main.py:2237
 msgid "Error opening player"
-msgstr "Плеерді ашу сәтсіз"
+msgstr "Плеерді ашу кезінде қате орын алды"
 
 #: src/gpodder/gtkui/main.py:2502
 msgid "Adding podcasts"
@@ -817,19 +815,19 @@ msgstr "Подкасттар қосылуда"
 
 #: src/gpodder/gtkui/main.py:2503
 msgid "Please wait while episode information is downloaded."
-msgstr "Эпизод ақпараты жүктелгенше күте тұрыңыз."
+msgstr "Эпизод ақпараты жүктеп алынғанша күте тұрыңыз."
 
 #: src/gpodder/gtkui/main.py:2511
 msgid "Existing subscriptions skipped"
-msgstr "Бар болып тұрған жазылу ескерілмеді"
+msgstr "Бұрыннан бар жазылымдар өткізіп жіберілді"
 
 #: src/gpodder/gtkui/main.py:2512
 msgid "You are already subscribed to these podcasts:"
-msgstr "Сіз келесі подкасттарға жазулы тұрсыз:"
+msgstr "Келесі подкасттарға жазылып қойғансыз:"
 
 #: src/gpodder/gtkui/main.py:2520 bin/gpo:350
 msgid "Podcast requires authentication"
-msgstr "Подкаст аутентификацияны сұрап тұр"
+msgstr "Подкаст аутентификацияны қажет етеді"
 
 #: src/gpodder/gtkui/main.py:2521 bin/gpo:351
 #, python-format
@@ -838,28 +836,28 @@ msgstr "%s сайтына кіріңіз:"
 
 #: src/gpodder/gtkui/main.py:2529 src/gpodder/gtkui/main.py:2627
 msgid "Authentication failed"
-msgstr "Аутентификация сәтсіз"
+msgstr "Аутентификация сәтсіз аяқталды"
 
 #: src/gpodder/gtkui/main.py:2535
 msgid "Website redirection detected"
-msgstr "Веб сайт қайта бағдарлауы анықталды"
+msgstr "Веб-сайт басқа адреске бағыттайды"
 
 #: src/gpodder/gtkui/main.py:2536
 #, python-format
 msgid "The URL %(url)s redirects to %(target)s."
-msgstr "%(url)s URL-ы %(target)s бағдарлап тұр."
+msgstr "%(url)s адресі %(target)s адресіне бағыттайды."
 
 #: src/gpodder/gtkui/main.py:2537
 msgid "Do you want to visit the website now?"
-msgstr "Веб сайтқа өтуді қазір қалайсыз ба?"
+msgstr "Веб-сайтқа қазір өткіңіз келе ме?"
 
 #: src/gpodder/gtkui/main.py:2546
 msgid "Could not add some podcasts"
-msgstr "Кейбір подкасттарды қосу мүмкін емес"
+msgstr "Кейбір подкасттарды қосу мүмкін болмады"
 
 #: src/gpodder/gtkui/main.py:2547
 msgid "Some podcasts could not be added to your list:"
-msgstr "Кейбір подкасттарды тізіміңізге қосу мүмкін емес:"
+msgstr "Кейбір подкасттарды тізіміңізге қосу мүмкін болмады:"
 
 #: src/gpodder/gtkui/main.py:2549
 msgid "Unknown"
@@ -867,19 +865,19 @@ msgstr "Белгісіз"
 
 #: src/gpodder/gtkui/main.py:2636
 msgid "Redirection detected"
-msgstr "Қайта бағдарлау анықталды"
+msgstr "Басқа адреске бағыттау анықталды"
 
 #: src/gpodder/gtkui/main.py:2671
 msgid "Merging episode actions"
-msgstr "Эпизод әрекеттерін біріктіру"
+msgstr "Эпизод әрекеттері біріктірілуде"
 
 #: src/gpodder/gtkui/main.py:2672
 msgid "Episode actions from gpodder.net are merged."
-msgstr "gpodder.net-тен эпизод әрекеттері біріктірілді."
+msgstr "gpodder.net сайтындағы эпизод әрекеттері біріктірілді."
 
 #: src/gpodder/gtkui/main.py:2698
 msgid "Cancelling..."
-msgstr "Бас тарту..."
+msgstr "Бас тартылуда..."
 
 #: src/gpodder/gtkui/main.py:2707
 msgid "Please connect to a network, then try again."
@@ -893,7 +891,7 @@ msgstr "Желілік қосылым жоқ"
 #, python-format
 msgid "Updating %(count)d feed..."
 msgid_plural "Updating %(count)d feeds..."
-msgstr[0] "%(count)d таспа жаңартылуда..."
+msgstr[0] "%(count)d арна жаңартылуда..."
 
 #: src/gpodder/gtkui/main.py:2746
 #, python-format
@@ -922,7 +920,7 @@ msgstr "Жаңа эпизодтар жоқ"
 #, python-format
 msgid "Downloading %(count)d new episode."
 msgid_plural "Downloading %(count)d new episodes."
-msgstr[0] "%(count)d жаңа эпизод жүктелуде."
+msgstr[0] "%(count)d жаңа эпизод жүктеп алынуда."
 
 #: src/gpodder/gtkui/main.py:2845 src/gpodder/gtkui/main.py:2852
 #: src/gpodder/gtkui/main.py:3312
@@ -963,27 +961,27 @@ msgstr "_Шығу"
 
 #: src/gpodder/gtkui/main.py:2889
 msgid "Quit gPodder"
-msgstr "gPodder-дан шығу"
+msgstr "gPodder қолданбасынан шығу"
 
 #: src/gpodder/gtkui/main.py:2890
 msgid ""
 "You are downloading episodes. You can resume downloads the next time you "
 "start gPodder. Do you want to quit now?"
 msgstr ""
-"Қазір жүктеліп жатқан эпизодтар бар. Жүктемелерді gPodder келесі қосылғанда "
-"жалғастыра аласыз. Шығуды қалайсыз ба?"
+"Эпизодтар жүктеп алынуда. Жүктеп алуды gPodder қолданбасын келесі жолы іске "
+"қосқанда жалғастыра аласыз. Қазір шыққыңыз келе ме?"
 
 #: src/gpodder/gtkui/main.py:2944 bin/gpo:870
 msgid "Episodes are locked"
-msgstr "Эпизодтар блокталған"
+msgstr "Эпизодтар құлыпталған"
 
 #: src/gpodder/gtkui/main.py:2946 bin/gpo:872
 msgid ""
 "The selected episodes are locked. Please unlock the episodes that you want "
 "to delete before trying to delete them."
 msgstr ""
-"Таңдалған эпизодтар блокталған болып тұр. Өшіру үшін оларды блоктаудан "
-"босатыңыз."
+"Таңдалған эпизодтар құлыпталған. Өшірмес бұрын қажетті эпизодтардың құлпын "
+"ашыңыз."
 
 #: src/gpodder/gtkui/main.py:2953 bin/gpo:879
 #, python-format
@@ -993,11 +991,11 @@ msgstr[0] "%(count)d эпизодты өшіру керек пе?"
 
 #: src/gpodder/gtkui/main.py:2955 bin/gpo:881
 msgid "Deleting episodes removes downloaded files."
-msgstr "Эпизодтарды өшіру жүктелінген файлдарды да өшіреді."
+msgstr "Эпизодтарды өшіргенде жүктеп алынған файлдар да өшіріледі."
 
 #: src/gpodder/gtkui/main.py:2964
 msgid "Deleting episodes"
-msgstr "Эпизодтарды өшіру"
+msgstr "Эпизодтар өшірілуде"
 
 #: src/gpodder/gtkui/main.py:2965 bin/gpo:886
 msgid "Please wait while episodes are deleted"
@@ -1007,7 +1005,7 @@ msgstr "Эпизодтар өшірілгенше күте тұрыңыз"
 #, python-format
 msgid "Select older than %(count)d day"
 msgid_plural "Select older than %(count)d days"
-msgstr[0] "%(count)d күннен ескісін таңдау"
+msgstr[0] "%(count)d күннен бұрын шыққандарын таңдау"
 
 #: src/gpodder/gtkui/main.py:3020
 msgid "Select played"
@@ -1041,7 +1039,7 @@ msgstr "Жаңарту үшін тізімнен подкастты таңдаң
 #: src/gpodder/gtkui/main.py:3246
 #, python-format
 msgid "Download error while downloading %(episode)s: %(message)s"
-msgstr "Жүктеу қатесі %(episode)s: %(message)s"
+msgstr "«%(episode)s» эпизодын жүктеп алу қатесі: %(message)s"
 
 #: src/gpodder/gtkui/main.py:3247
 msgid "Download error"
@@ -1049,7 +1047,7 @@ msgstr "Жүктеп алу қатесі"
 
 #: src/gpodder/gtkui/main.py:3292
 msgid "Select the episodes you want to download:"
-msgstr "Жүктегіңіз келетін эпизодтарды таңдаңыз:"
+msgstr "Жүктеп алғыңыз келетін эпизодтарды таңдаңыз:"
 
 #: src/gpodder/gtkui/main.py:3320
 msgid "_Mark as old"
@@ -1070,15 +1068,15 @@ msgstr "%(server)s серверіндегі жазылымдар"
 
 #: src/gpodder/gtkui/main.py:3428
 msgid "Login to gpodder.net"
-msgstr "Gpodder.net сайтына кіру"
+msgstr "gpodder.net сайтына кіру"
 
 #: src/gpodder/gtkui/main.py:3429
 msgid "Please login to download your subscriptions."
-msgstr "Жазылуларыңызды жүктеп алу үшін сайтқа кіріңіз."
+msgstr "Жазылымдарыңызды жүктеп алу үшін сайтқа кіріңіз."
 
 #: src/gpodder/gtkui/main.py:3455
 msgid "Please select a podcast in the podcasts list to edit."
-msgstr "Подкасттар тізімінен түзету үшін біреуін таңдаңыз."
+msgstr "Өңдеу үшін тізімнен подкастты таңдаңыз."
 
 #: src/gpodder/gtkui/main.py:3469
 #: share/gpodder/extensions/subscription_stats.py:68
@@ -1106,8 +1104,8 @@ msgid ""
 "This podcast and all its episodes will be PERMANENTLY DELETED.\n"
 "Are you sure you want to continue?"
 msgstr ""
-"Бұл подкаст пен оның барлық эпизодтары ТҮПКІЛІКТІ ӨШІРІЛЕДІ.\n"
-"Жалғастырғыңыз келетініне сенімдісіз бе?"
+"Бұл подкаст пен оның барлық эпизодтары БІРЖОЛА ӨШІРІЛЕДІ.\n"
+"Жалғастырғыңыз келе ме?"
 
 #: src/gpodder/gtkui/main.py:3493
 msgid "Deleting podcasts"
@@ -1122,12 +1120,12 @@ msgid ""
 "These podcasts and all their episodes will be PERMANENTLY DELETED.\n"
 "Are you sure you want to continue?"
 msgstr ""
-"Бұл подкасттар мен олардың барлық эпизодтары ТҮПКІЛІКТІ ӨШІРІЛЕДІ.\n"
-"Жалғастырғыңыз келетініне сенімдісіз бе?"
+"Бұл подкасттар мен олардың барлық эпизодтары БІРЖОЛА ӨШІРІЛЕДІ.\n"
+"Жалғастырғыңыз келе ме?"
 
 #: src/gpodder/gtkui/main.py:3564
 msgid "Please select a podcast in the podcasts list to remove."
-msgstr "Подкасттар тізімінен өшіру үшін біреуін таңдаңыз."
+msgstr "Алып тастау үшін тізімнен подкастты таңдаңыз."
 
 #: src/gpodder/gtkui/main.py:3574
 msgid "OPML files"
@@ -1149,15 +1147,15 @@ msgstr "Подкасттарды OPML файлынан импорттау"
 
 #: src/gpodder/gtkui/main.py:3599
 msgid "Nothing to export"
-msgstr "Экспортталатын ешнәрсе жоқ"
+msgstr "Экспорттайтын ештеңе жоқ"
 
 #: src/gpodder/gtkui/main.py:3600
 msgid ""
 "Your list of podcast subscriptions is empty. Please subscribe to some "
 "podcasts first before trying to export your subscription list."
 msgstr ""
-"Сіздің подкасттар тізіміңіз бос. Экспорттау алдында бірнеше подкастқа "
-"жазылуыңыз керек."
+"Подкаст жазылымдарының тізімі бос. Тізімді экспорттау үшін алдымен бірнеше "
+"подкастқа жазылыңыз."
 
 #: src/gpodder/gtkui/main.py:3606
 msgid "Export to OPML"
@@ -1175,27 +1173,29 @@ msgstr "_Сақтау"
 #, python-format
 msgid "%(count)d subscription exported"
 msgid_plural "%(count)d subscriptions exported"
-msgstr[0] "%(count)d жазылу экспортталды"
+msgstr[0] "%(count)d жазылым экспортталды"
 
 #: src/gpodder/gtkui/main.py:3622
 msgid "Your podcast list has been successfully exported."
-msgstr "Сіздің подкасттар тізіміңіз сәтті экспортталды."
+msgstr "Подкасттар тізімі сәтті экспортталды."
 
 #: src/gpodder/gtkui/main.py:3626
 msgid "Could not export OPML to file. Please check your permissions."
-msgstr "OPML файлға экспорты сәтсіз. Рұқсаттарыңызды тексеріңіз."
+msgstr ""
+"OPML деректерін файлға экспорттау мүмкін болмады. Рұқсаттарыңызды "
+"тексеріңіз."
 
 #: src/gpodder/gtkui/main.py:3628
 msgid "OPML export failed"
-msgstr "OPML экспорты сәтсіз"
+msgstr "OPML деректерін экспорттау сәтсіз аяқталды"
 
 #: src/gpodder/gtkui/main.py:3641
 msgid "Managed by distribution"
-msgstr "Дистрибутивпен басқарылады"
+msgstr "Дистрибутив басқарады"
 
 #: src/gpodder/gtkui/main.py:3642
 msgid "Please check your distribution for gPodder updates."
-msgstr "gPodder жаңартуларын дистрибутивіңізден тексеріңіз."
+msgstr "gPodder жаңартуларын дистрибутивтен тексеріңіз."
 
 #: src/gpodder/gtkui/main.py:3657
 msgid "Could not check for updates"
@@ -1211,21 +1211,21 @@ msgstr "Жаңартулар жоқ"
 
 #: src/gpodder/gtkui/main.py:3664
 msgid "You have the latest version of gPodder."
-msgstr "Сізде gPodder-дің ең жаңа нұсқасы орнатылған."
+msgstr "gPodder қолданбасының соңғы нұсқасы орнатылған."
 
 #: src/gpodder/gtkui/main.py:3668
 msgid "New version available"
-msgstr "Жаңа нұсқасы қолжетерлік"
+msgstr "Жаңа нұсқа бар"
 
 #: src/gpodder/gtkui/main.py:3670
 #, python-format
 msgid "Installed version: %s"
-msgstr "Орнатылған нұсқасы: %s"
+msgstr "Орнатылған нұсқа: %s"
 
 #: src/gpodder/gtkui/main.py:3671
 #, python-format
 msgid "Newest version: %s"
-msgstr "Жаңалау нұсқасы : %s"
+msgstr "Соңғы нұсқа: %s"
 
 #: src/gpodder/gtkui/main.py:3672
 #, python-format
@@ -1239,14 +1239,14 @@ msgstr "gpodder.org сайтынан соңғы нұсқасын жүктеп а
 #: src/gpodder/gtkui/model.py:58
 #, python-format
 msgid "released %s"
-msgstr "%s шыққан"
+msgstr "%s шығарылған"
 
 #: src/gpodder/gtkui/model.py:59 src/gpodder/gtkui/model.py:77
 #: src/gpodder/gtkui/model.py:303 src/gpodder/gtkui/shownotes.py:211
 #: src/gpodder/gtkui/shownotes.py:354
 #, python-format
 msgid "from %s"
-msgstr "қайдан: %s"
+msgstr "«%s» подкастынан"
 
 #: src/gpodder/gtkui/model.py:70 src/gpodder/gtkui/model.py:432
 msgid "played"
@@ -1263,7 +1263,7 @@ msgstr "бүгін"
 #: src/gpodder/gtkui/model.py:76
 #, python-format
 msgid "downloaded %s"
-msgstr "жүктелген %s"
+msgstr "%s жүктеп алынған"
 
 #: src/gpodder/gtkui/model.py:399
 msgid "Deleted"
@@ -1271,19 +1271,19 @@ msgstr "Өшірілген"
 
 #: src/gpodder/gtkui/model.py:408
 msgid "Downloaded episode"
-msgstr "Жүктеліп алынған эпизод"
+msgstr "Жүктеп алынған эпизод"
 
 #: src/gpodder/gtkui/model.py:411
 msgid "Downloaded video episode"
-msgstr "Жүктеліп алынған видео эпизод"
+msgstr "Жүктеп алынған видео эпизод"
 
 #: src/gpodder/gtkui/model.py:414
 msgid "Downloaded image"
-msgstr "Жүктеліп алынған сурет"
+msgstr "Жүктеп алынған сурет"
 
 #: src/gpodder/gtkui/model.py:417
 msgid "Downloaded file"
-msgstr "Жүктеліп алынған файл"
+msgstr "Жүктеп алынған файл"
 
 #: src/gpodder/gtkui/model.py:421
 msgid "missing file"
@@ -1331,7 +1331,7 @@ msgstr "барлық подкасттардан"
 
 #: src/gpodder/gtkui/model.py:792
 msgid "Subscription paused"
-msgstr "Жазылу аялдатылды"
+msgstr "Жазылым аялдатылды"
 
 #: src/gpodder/gtkui/shownotes.py:68
 #, python-format
@@ -1344,11 +1344,11 @@ msgstr "Эпизодты таңдаңыз"
 
 #: src/gpodder/gtkui/shownotes.py:261
 msgid "Open Episode Title Link"
-msgstr "Эпизод тақырыбының сілтемесін ашу"
+msgstr "Эпизод атауындағы сілтемені ашу"
 
 #: src/gpodder/gtkui/shownotes.py:266
 msgid "Copy Episode Title Link Address"
-msgstr "Эпизод тақырыбы сілтемесінің адресін көшіру"
+msgstr "Эпизод атауындағы сілтеменің адресін көшіру"
 
 #: src/gpodder/gtkui/shownotes.py:361
 #, python-format
@@ -1365,7 +1365,7 @@ msgstr ""
 
 #: src/gpodder/gtkui/shownotes.py:401
 msgid "Open shownotes in web browser"
-msgstr "Жазбаларды веб-браузерде ашу"
+msgstr "Эпизод жазбаларын веб-браузерде ашу"
 
 #: src/gpodder/gtkui/shownotes.py:407
 msgid "Open link in web browser"
@@ -1373,17 +1373,15 @@ msgstr "Сілтемені веб-браузерде ашу"
 
 #: src/gpodder/gtkui/interface/addpodcast.py:82
 msgid "Nothing to paste."
-msgstr "Кірістіру үішн ешнәрсе жоқ."
+msgstr "Кірістіретін ештеңе жоқ."
 
 #: src/gpodder/gtkui/interface/addpodcast.py:82
 msgid "Clipboard is empty"
 msgstr "Алмасу буфері бос"
 
 #: src/gpodder/gtkui/interface/common.py:95
-#, fuzzy
-#| msgid "Password"
 msgid "Hide Password"
-msgstr "Пароль"
+msgstr "Парольді жасыру"
 
 #: src/gpodder/gtkui/interface/common.py:95
 #: src/gpodder/gtkui/interface/common.py:252
@@ -1410,11 +1408,11 @@ msgstr "Кіру"
 
 #: src/gpodder/gtkui/interface/common.py:213
 msgid "Authentication required"
-msgstr "Аутентификация керек"
+msgstr "Аутентификация қажет"
 
 #: src/gpodder/gtkui/interface/common.py:222
 msgid "hostname or root URL (e.g. https://gpodder.net)"
-msgstr "хост атауы немесе түбірлік URL (мыс. https://gpodder.net)"
+msgstr "хост атауы немесе түбірлік URL (мысалы, https://gpodder.net)"
 
 #: src/gpodder/gtkui/interface/common.py:243
 msgid "Server"
@@ -1427,7 +1425,7 @@ msgstr "Пароль"
 #: src/gpodder/gtkui/interface/common.py:289
 #: share/gpodder/ui/gtk/gpodderexporttolocalfolder.ui.h:1
 msgid "Select destination"
-msgstr "Орнын көрсетіңіз"
+msgstr "Мақсатты орынды таңдау"
 
 #: src/gpodder/gtkui/interface/configeditor.py:34
 msgid "Setting"
@@ -1435,18 +1433,18 @@ msgstr "Баптама"
 
 #: src/gpodder/gtkui/interface/configeditor.py:42
 msgid "Set to"
-msgstr "Мәнге орнату"
+msgstr "Орнатылатын мән"
 
 #: src/gpodder/gtkui/interface/configeditor.py:87
 #, python-format
 msgid "Cannot set %(field)s to %(value)s. Needed data type: %(datatype)s"
 msgstr ""
-"%(field)s қазір %(value)s мәніне орнату мүмкін емес. Керек ақпарат түрі: "
+"«%(field)s» өрісіне %(value)s мәнін орнату мүмкін емес. Қажетті дерек түрі: "
 "%(datatype)s"
 
 #: src/gpodder/gtkui/interface/configeditor.py:91
 msgid "Error setting option"
-msgstr "Опцияны орнату сәтсіз"
+msgstr "Параметрді орнату қатесі"
 
 #: src/gpodder/gtkui/desktop/channel.py:129
 msgid "Add section"
@@ -1463,24 +1461,26 @@ msgstr "Қо_су"
 
 #: src/gpodder/gtkui/desktop/channel.py:143
 msgid "Select new podcast cover artwork"
-msgstr "Подкаст үшін жаңа сыртын таңдаңыз"
+msgstr "Подкасттың жаңа мұқабасын таңдау"
 
 #: src/gpodder/gtkui/desktop/channel.py:175
 msgid "You can only drop a single image or URL here."
-msgstr "Осында тек бір сурет не URL әкеліп тастай аласыз,"
+msgstr "Мұнда бір ғана суретті немесе URL адресін сүйреп апаруға болады."
 
 #: src/gpodder/gtkui/desktop/channel.py:176
 #: src/gpodder/gtkui/desktop/channel.py:188
 msgid "Drag and drop"
-msgstr "Ұстап апару мен тастау"
+msgstr "Сүйреп апару"
 
 #: src/gpodder/gtkui/desktop/channel.py:187
 msgid "You can only drop local files and http:// URLs here."
-msgstr "Осында тек жергілікті файлдарды мен http:// URL әкеліп тастай аласыз."
+msgstr ""
+"Мұнда тек жергілікті файлдарды және http:// адрестерін сүйреп апаруға "
+"болады."
 
 #: src/gpodder/gtkui/desktop/episodeselector.py:103
 msgid "Remove"
-msgstr "Өшіру"
+msgstr "Алып тастау"
 
 #: src/gpodder/gtkui/desktop/episodeselector.py:139
 msgid "_Download"
@@ -1500,7 +1500,7 @@ msgstr "Ешқай_сысын таңдамау"
 
 #: src/gpodder/gtkui/desktop/episodeselector.py:319
 msgid "Nothing selected"
-msgstr "Ешнәрсе таңдалмады"
+msgstr "Ештеңе таңдалмады"
 
 #: src/gpodder/gtkui/desktop/episodeselector.py:320
 #, python-format
@@ -1531,7 +1531,7 @@ msgstr "Іздеу"
 #: src/gpodder/gtkui/desktop/podcastdirectory.py:204
 #: share/gpodder/ui/gtk/gpodderaddpodcast.ui.h:4
 msgid "URL:"
-msgstr "URL-ы:"
+msgstr "URL:"
 
 #: src/gpodder/gtkui/desktop/podcastdirectory.py:207
 msgid "Filename:"
@@ -1562,12 +1562,12 @@ msgstr "Нәтижелер жоқ"
 
 #: src/gpodder/gtkui/desktop/podcastdirectory.py:269
 msgid "Sorry, no podcasts were found"
-msgstr "Кешіріңіз, ешқандай подкаст табылмады"
+msgstr "Өкінішке қарай, подкаст табылмады"
 
 #: src/gpodder/gtkui/desktop/preferences.py:47
 #: src/gpodder/gtkui/desktop/preferences.py:90
 msgid "Do nothing"
-msgstr "Ешнәрсе жасамау"
+msgstr "Еш әрекет жасамау"
 
 #: src/gpodder/gtkui/desktop/preferences.py:48
 msgid "Show episode list"
@@ -1584,7 +1584,7 @@ msgstr "Қазір жүктеп алу"
 #: src/gpodder/gtkui/desktop/preferences.py:69
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:64
 msgid "None"
-msgstr "Ешнәрсе"
+msgstr "Ешқайсысы"
 
 #: src/gpodder/gtkui/desktop/preferences.py:70
 msgid "iPod"
@@ -1596,7 +1596,7 @@ msgstr "Файлдық жүйеге негізделген"
 
 #: src/gpodder/gtkui/desktop/preferences.py:91
 msgid "Mark as played"
-msgstr "Ойналған етіп белгілеу"
+msgstr "Ойналды деп белгілеу"
 
 #: src/gpodder/gtkui/desktop/preferences.py:92
 msgid "Delete from gPodder"
@@ -1604,25 +1604,25 @@ msgstr "gPodder-ден өшіру"
 
 #: src/gpodder/gtkui/desktop/preferences.py:116
 msgid "Same filename as local"
-msgstr "Жергілікті файлмен бірдей атау"
+msgstr "Жергілікті файл атауымен бірдей"
 
 #: src/gpodder/gtkui/desktop/preferences.py:117
 msgid "Use episode title as filename"
-msgstr "Эпизод тақырыбын файл атауы ретінде пайдалану"
+msgstr "Эпизод атауын файл атауы ретінде пайдалану"
 
 #: src/gpodder/gtkui/desktop/preferences.py:118
 msgid "Use custom filename format"
-msgstr "Таңдаулы файл атауы пішімін пайдалану"
+msgstr "Файл атауының өз пішімін пайдалану"
 
 #: src/gpodder/gtkui/desktop/preferences.py:141
 #: src/gpodder/gtkui/desktop/preferences.py:167
 #, python-format
 msgid "Custom (%(format_ids)s)"
-msgstr "Таңдаулы (%(format_ids)s)"
+msgstr "Өз пішімі (%(format_ids)s)"
 
 #: src/gpodder/gtkui/desktop/preferences.py:213
 msgid "SOCKS5h (Remote DNS)"
-msgstr "SOCKS5h (Қашықтағы DNS)"
+msgstr "SOCKS5h (қашықтағы DNS)"
 
 #: src/gpodder/gtkui/desktop/preferences.py:214
 msgid "SOCKS5"
@@ -1639,7 +1639,7 @@ msgstr "Кеңейту туралы ақпарат"
 
 #: src/gpodder/gtkui/desktop/preferences.py:527
 msgid "Name"
-msgstr "Аты"
+msgstr "Атауы"
 
 #: src/gpodder/gtkui/desktop/preferences.py:579
 msgid "Documentation"
@@ -1675,18 +1675,19 @@ msgstr[0] "%(count)d күннен кейін"
 
 #: src/gpodder/gtkui/desktop/preferences.py:777
 msgid "Replace subscription list on server"
-msgstr "Сервердегі тізімді алмастыру"
+msgstr "Сервердегі жазылымдар тізімін ауыстыру"
 
 #: src/gpodder/gtkui/desktop/preferences.py:778
 msgid ""
 "Remote podcasts that have not been added locally will be removed on the "
 "server. Continue?"
 msgstr ""
-"Жергілікті қосылмаған подкасттар серверден де өшіріледі. Жалғастырамыз ба?"
+"Жергілікті тізімге қосылмаған подкасттар серверден алынып тасталады. "
+"Жалғастыру керек пе?"
 
 #: src/gpodder/gtkui/desktop/preferences.py:896
 msgid "Select folder for mount point"
-msgstr "Тіркеу нүктесі үшін буманы таңдаңыз"
+msgstr "Тіркеу нүктесінің бумасын таңдау"
 
 #: src/gpodder/gtkui/desktop/preferences.py:914
 msgid "Select folder for playlists"
@@ -1703,22 +1704,22 @@ msgstr "Белгісіз трек"
 #: src/gpodder/plugins/soundcloud.py:201
 #, python-format
 msgid "%s on Soundcloud"
-msgstr "%s Soundcloud-та"
+msgstr "%s (SoundCloud)"
 
 #: src/gpodder/plugins/soundcloud.py:210
 #, python-format
 msgid "Tracks published by %s on Soundcloud."
-msgstr "Soundcloud-ғы %s жариялаған тректер."
+msgstr "%s пайдаланушысы SoundCloud сайтында жариялаған тректер."
 
 #: src/gpodder/plugins/soundcloud.py:244
 #, python-format
 msgid "%s's favorites on Soundcloud"
-msgstr "%s Soundcloud-тағы таңдамалылары"
+msgstr "%s пайдаланушысының SoundCloud сайтындағы таңдаулылары"
 
 #: src/gpodder/plugins/soundcloud.py:250
 #, python-format
 msgid "Tracks favorited by %s on Soundcloud."
-msgstr "%s Soundcloud-та таңдамалы етіп белгілеген тректер."
+msgstr "%s пайдаланушысы SoundCloud сайтында таңдаулы деп белгілеген тректер."
 
 #: share/gpodder/extensions/10_youtube-dl.py:39
 msgid ""
@@ -1734,20 +1735,20 @@ msgid ""
 "Your version of youtube-dl/yt-dlp %(have_version)s has known issues, please "
 "upgrade to %(want_version)s or newer."
 msgstr ""
-"Сіздегі youtube-dl/yt-dlp %(have_version)s нұсқасында белгілі мәселелер бар, "
-"%(want_version)s немесе жаңа нұсқасына жаңғыртыңыз."
+"youtube-dl/yt-dlp құралының %(have_version)s нұсқасында белгілі ақаулар бар."
+" %(want_version)s не одан кейінгі нұсқаға жаңартыңыз."
 
 #: share/gpodder/extensions/10_youtube-dl.py:538
 msgid "This channel does not have a videos tab"
-msgstr ""
+msgstr "Бұл арнада видеолар беті жоқ"
 
 #: share/gpodder/extensions/10_youtube-dl.py:587
 msgid "Not checked"
-msgstr "Тексерілмеген"
+msgstr "Тексерілмеді"
 
 #: share/gpodder/extensions/10_youtube-dl.py:620
 msgid "Old youtube-dl"
-msgstr "Ескі youtube-dl"
+msgstr "youtube-dl нұсқасы ескі"
 
 #: share/gpodder/extensions/10_youtube-dl.py:624
 msgid "Download with youtube-dl"
@@ -1760,7 +1761,7 @@ msgstr "Қолжетімді нұсқа: %(version)s"
 
 #: share/gpodder/extensions/10_youtube-dl.py:687
 msgid "No update available"
-msgstr "Жаңарту қолжетімді емес"
+msgstr "Жаңарту жоқ"
 
 #: share/gpodder/extensions/10_youtube-dl.py:690
 msgid "Error checking for update"
@@ -1770,8 +1771,8 @@ msgstr "Жаңартуды тексеру қатесі"
 msgid ""
 "Parse YouTube channel feeds with youtube-dl to access more than 15 episodes"
 msgstr ""
-"15-тен астам эпизодқа қол жеткізу үшін youtube-dl көмегімен YouTube "
-"арналарының таспаларын талдау"
+"15-тен астам эпизодқа қол жеткізу үшін YouTube арналарының деректерін "
+"youtube-dl көмегімен талдау"
 
 #: share/gpodder/extensions/10_youtube-dl.py:725
 msgid "Download all supported episodes with youtube-dl"
@@ -1787,21 +1788,22 @@ msgid ""
 "this option is disabled, and can be used to manually download from supported "
 "sites."
 msgstr ""
-"youtube-dl қосымша YouTube пішімдеріне және DRM мазмұнына қол жеткізуді "
-"қамтамасыз етеді. youtube-dl қолдауы бар YouTube-тен басқа арналардағы "
-"эпизодтар әр сайт үшін <a href=\"https://gpodder.github.io/docs/"
-"youtube.html#formats\">таңдаулы пішімдерді</a> қолмен қоспасаңыз, жүктелмей "
-"<b>қалады</b>. Бұл опция сөндірулі болғанда, эпизод мәзірінде <b>youtube-dl "
-"көмегімен жүктеп алу</b> пайда болады және оны қолдау көрсетілетін "
-"сайттардан қолмен жүктеп алу үшін пайдалануға болады."
+"youtube-dl арқылы YouTube-тің қосымша пішімдері мен DRM мазмұнына қол "
+"жеткізуге болады. YouTube-тен тыс, youtube-dl қолдайтын арналардағы "
+"эпизодтарды жүктеп алу әр сайтқа <a "
+"href=\"https://gpodder.github.io/docs/youtube.html#formats\">өз "
+"пішімдеріңізді</a> қолмен қоспасаңыз, <b>сәтсіз аяқталады</b>. Бұл параметр "
+"сөндірулі кезде эпизод мәзірінде <b>youtube-dl көмегімен жүктеп алу</b> "
+"тармағы пайда болады. Оны қолдау көрсетілетін сайттардан қолмен жүктеп алу "
+"үшін пайдаланыңыз."
 
 #: share/gpodder/extensions/10_youtube-dl.py:741
 msgid "Embed all available subtitles in downloaded video"
-msgstr "Қолжетімді барлық субтитрлерді жүктелген видеоға ендіру"
+msgstr "Қолжетімді барлық субтитрді жүктеп алынған видеоға ендіру"
 
 #: share/gpodder/extensions/10_youtube-dl.py:746
 msgid "Read youtube-dl/yt-dlp config file for additional options"
-msgstr ""
+msgstr "Қосымша параметрлерді youtube-dl/yt-dlp конфигурация файлынан оқу"
 
 #: share/gpodder/extensions/10_youtube-dl.py:751
 msgid ""
@@ -1809,18 +1811,22 @@ msgid ""
 "settings-from-youtube-dl-or-yt-dlp-config-file\">config file</a> must be "
 "<b>created</b> if you do not already have one."
 msgstr ""
+"Егер <a "
+"href=\"https://gpodder.github.io/docs/extensions/youtubedl.html#read-"
+"settings-from-youtube-dl-or-yt-dlp-config-file\">конфигурация файлы</a> әлі "
+"жоқ болса, оны <b>жасау</b> керек."
 
 #: share/gpodder/extensions/10_youtube-dl.py:759
 msgid ""
 "The \"ffmpeg\" command was not found. FFmpeg is required for embedding "
 "subtitles."
-msgstr "\"ffmpeg\" командасы табылмады. Субтитрлерді ендіру үшін FFmpeg қажет."
+msgstr "«ffmpeg» командасы табылмады. Субтитрлерді ендіру үшін FFmpeg қажет."
 
 #: share/gpodder/extensions/10_youtube-dl.py:767
 #, python-format
 msgid "Note: You need to restart gpodder after updating %s"
 msgstr ""
-"Ескерту: %s жаңартқаннан кейін gpodder бағдарламасын қайта іске қосу керек"
+"Ескерту: «%s» жаңартылғаннан кейін gPodder қолданбасын қайта іске қосу керек"
 
 #: share/gpodder/extensions/10_youtube-dl.py:770
 msgid "Check for update"
@@ -1844,7 +1850,7 @@ msgstr "Аудио файлдарды түрлендіру"
 
 #: share/gpodder/extensions/20_audio_converter.py:25
 msgid "Transcode audio files to mp3/ogg"
-msgstr "Аудио файлдарды mp3/ogg пішіміне транскодтау"
+msgstr "Аудио файлдарды mp3/ogg пішіміне қайта кодтау"
 
 #: share/gpodder/extensions/20_audio_converter.py:97
 #: share/gpodder/extensions/20_video_converter.py:83
@@ -1865,44 +1871,44 @@ msgstr "Түрлендіру сәтсіз аяқталды"
 
 #: share/gpodder/extensions/20_audio_converter.py:163
 msgid "Add Context Menu Option"
-msgstr ""
+msgstr "Контекстік мәзірге тармақ қосу"
 
 #: share/gpodder/extensions/20_audio_converter.py:175
 msgid "Output type:"
-msgstr ""
+msgstr "Шығыс пішімі:"
 
 #: share/gpodder/extensions/20_audio_converter.py:186
 msgid "AudioConverter"
-msgstr ""
+msgstr "Аудио түрлендіргіші"
 
 #: share/gpodder/extensions/20_video_converter.py:20
 msgid "Convert video files"
-msgstr "Видео файлдарларды түрлендіру"
+msgstr "Видео файлдарды түрлендіру"
 
 #: share/gpodder/extensions/20_video_converter.py:21
 msgid "Transcode video files to avi/mp4/m4v"
-msgstr "Видео файлдарды avi/mp4/m4v пішіміне транскодтау"
+msgstr "Видео файлдарды avi/mp4/m4v пішіміне қайта кодтау"
 
 #: share/gpodder/extensions/30_normalize_audio.py:21
 msgid "Normalize audio with re-encoding"
-msgstr "Аудионы қайта кодтау арқылы нормализациялау"
+msgstr "Аудионы қайта кодтап, дыбыс деңгейін қалыпқа келтіру"
 
 #: share/gpodder/extensions/30_normalize_audio.py:22
 msgid "Normalize the volume of audio files with normalize-audio"
 msgstr ""
-"normalize-audio көмегімен аудио файлдардың дыбыс деңгейін нормализациялау"
+"Аудио файлдардың дыбыс деңгейін normalize-audio көмегімен қалыпқа келтіру"
 
 #: share/gpodder/extensions/30_normalize_audio.py:105
 msgid "File normalized"
-msgstr "Файл нормализацияланды"
+msgstr "Файлдың дыбыс деңгейі қалыпқа келтірілді"
 
 #: share/gpodder/extensions/30_rockbox_convert2mp4.py:26
 msgid "Convert video files to MP4 for Rockbox"
-msgstr "Rockbox үшін видео файлдарды MP4-ке түрлендіру"
+msgstr "Rockbox үшін видео файлдарды MP4 пішіміне түрлендіру"
 
 #: share/gpodder/extensions/30_rockbox_convert2mp4.py:27
 msgid "Converts all videos to a Rockbox-compatible format"
-msgstr "Барлық файлдарды Rockbox-пен үйлесімді пішімге түрлендіру"
+msgstr "Барлық видеоны Rockbox-пен үйлесімді пішімге түрлендіреді"
 
 #: share/gpodder/extensions/40_rm_ogg_cover.py:37
 msgid "Remove cover art from OGG files"
@@ -1910,7 +1916,7 @@ msgstr "OGG файлдарынан альбом мұқабаларын алып 
 
 #: share/gpodder/extensions/40_rm_ogg_cover.py:38
 msgid "removes coverart from all downloaded ogg files"
-msgstr "барлық жүктеп алынған ogg файлдарынан мұқаба суретін өшіреді"
+msgstr "барлық жүктеп алынған OGG файлынан мұқаба суретін алып тастайды"
 
 #: share/gpodder/extensions/40_rm_ogg_cover.py:66
 msgid "Remove cover art"
@@ -1922,11 +1928,11 @@ msgstr "Mutagen көмегімен жүктеп алынған файлдарғ�
 
 #: share/gpodder/extensions/50_tagging.py:56
 msgid "Add episode and podcast titles to MP3/OGG tags"
-msgstr "Эпизод және подкаст тақырыптарын MP3/OGG тегтеріне қосу"
+msgstr "Эпизод пен подкаст атауларын MP3/OGG тегтеріне қосу"
 
 #: share/gpodder/extensions/50_tagging.py:539
 msgid "Only Remove Existing Tags"
-msgstr "Тек бар тегтерді өшіру"
+msgstr "Тек бар тегтерді алып тастау"
 
 #: share/gpodder/extensions/50_tagging.py:544
 msgid "Modify tags"
@@ -1934,11 +1940,11 @@ msgstr "Тегтерді өзгерту"
 
 #: share/gpodder/extensions/50_tagging.py:549
 msgid "Remove existing tags before writing"
-msgstr "Жазу алдында бар тегтерді өшіру"
+msgstr "Жаңа тегтерді жазбас бұрын бар тегтерді алып тастау"
 
 #: share/gpodder/extensions/50_tagging.py:556
 msgid "Write Title tag"
-msgstr "Тақырып тегін жазу"
+msgstr "Атау тегін жазу"
 
 #: share/gpodder/extensions/50_tagging.py:561
 msgid "Write Album tag"
@@ -1946,21 +1952,21 @@ msgstr "Альбом тегін жазу"
 
 #: share/gpodder/extensions/50_tagging.py:566
 msgid "Write Artist tag (to same as Album)"
-msgstr "Орындаушы тегін жазу (альбоммен бірдей етіп)"
+msgstr "Орындаушы тегіне альбом атауын жазу"
 
 #: share/gpodder/extensions/50_tagging.py:571
 msgid "Write Subtitle tag"
-msgstr "Субтитр тегін жазу"
+msgstr "Қосымша атау тегін жазу"
 
 #: share/gpodder/extensions/50_tagging.py:576
 msgid "Write Comments tag (to same as Subtitle)"
-msgstr "Пікірлер тегін жазу (Субтитрмен бірдей)"
+msgstr "Пікірлер тегіне қосымша атауды жазу"
 
 #: share/gpodder/extensions/50_tagging.py:581
 msgid "Note: Subtitle is often very long. Can cause parsing issues."
 msgstr ""
-"Ескерту: Субтитр көбінесе өте ұзын болады. Бұл өңдеу мәселелерін тудыруы "
-"мүмкін."
+"Ескерту: қосымша атау көбіне тым ұзын болады. Оны талдау кезінде қате "
+"туындауы мүмкін."
 
 #: share/gpodder/extensions/50_tagging.py:585
 msgid "Write Genre tag"
@@ -1972,7 +1978,7 @@ msgstr "Жарияланған күн тегін жазу"
 
 #: share/gpodder/extensions/50_tagging.py:597
 msgid "Remove Album from Title (if present)"
-msgstr "Тақырыптан Альбомды өшіру (бар болса)"
+msgstr "Альбом атауын эпизод атауынан алып тастау (бар болса)"
 
 #: share/gpodder/extensions/50_tagging.py:607
 msgid "Genre tag:"
@@ -1989,7 +1995,8 @@ msgstr "Арнаның мұқаба суретіне басымдық беру"
 #: share/gpodder/extensions/50_tagging.py:627
 #: share/gpodder/extensions/rockbox_coverart.py:173
 msgid "Process art: convert, resize, and make baseline"
-msgstr "Суретті өңдеу: түрлендіру, өлшемін өзгерту және базалық ету"
+msgstr ""
+"Суретті өңдеу: түрлендіру, өлшемін өзгерту және Baseline пішіміне келтіру"
 
 #: share/gpodder/extensions/50_tagging.py:633
 msgid ""
@@ -2000,13 +2007,11 @@ msgid ""
 " and if format is JPEG, write as Baseline (rather than Progressive) format.\n"
 " If disabled, embed art as-is."
 msgstr ""
-"Суретті түрлендіруді және өлшемін өзгертуді іске қосу.\n"
+"Суретті түрлендіру мен өлшемін өзгертуді қосу.\n"
 "\n"
-" Егер іске қосылса, суретті қажетті пішімге (әдепкі JPEG) және өлшемге "
-"(әдепкі 500px) түрлендіріңіз,\n"
-" ал егер пішім JPEG болса, оны Прогрессивті емес, Базалық (Baseline) "
-"пішімінде жазыңыз.\n"
-" Егер сөндірілсе, суретті сол күйінде ендіріңіз."
+" Параметр қосулы болса, сурет таңдалған пішімге (әдепкісі — JPEG) түрлендіріліп, өлшемі өзгертіледі (әдепкісі — 500 пиксель).\n"
+" JPEG таңдалса, сурет Progressive орнына Baseline пішімінде жазылады.\n"
+" Параметр сөндірулі болса, сурет сол күйінде ендіріледі."
 
 #: share/gpodder/extensions/50_tagging.py:650
 #: share/gpodder/extensions/rockbox_coverart.py:202
@@ -2023,87 +2028,79 @@ msgstr "Тегтеу"
 
 #: share/gpodder/extensions/80_rename_download.py:22
 msgid "Rename episodes after download"
-msgstr "Жүктеп алынғаннан кейін эпизодтар аттарын ауыстыру"
+msgstr "Жүктеп алғаннан кейін эпизодтардың атауын өзгерту"
 
 #: share/gpodder/extensions/80_rename_download.py:23
 msgid "Rename episodes to \"<Episode Title>.<ext>\" on download"
 msgstr ""
-"Жүктеп алу кезінде эпизодтарды \"<Эпизод атауы>.<кеңейтуі>\" етіп атын "
-"ауыстыру"
+"Жүктеп алу кезінде эпизодтардың атауын «<Эпизод атауы>.<кеңейтімі>» пішіміне"
+" келтіру"
 
 #: share/gpodder/extensions/80_rename_download.py:57
 #: share/gpodder/extensions/80_rename_download.py:64
 #: share/gpodder/extensions/80_rename_download.py:86
 msgid "Rename all downloaded episodes"
-msgstr "Барлық жүктеп алынған эпизодтардың атын өзгерту"
+msgstr "Жүктеп алынған барлық эпизодтың атауын өзгерту"
 
 #: share/gpodder/extensions/80_rename_download.py:63
 msgid "No downloaded episodes to rename"
-msgstr "Атын өзгерту үшін жүктеп алынған эпизодтар жоқ"
+msgstr "Атауын өзгертетін жүктеп алынған эпизодтар жоқ"
 
 #: share/gpodder/extensions/80_rename_download.py:69
 msgid "Renaming all downloaded episodes"
-msgstr "Барлық жүктеп алынған эпизодтардың аты өзгертілуде"
+msgstr "Жүктеп алынған барлық эпизодтың атауы өзгертілуде"
 
 #: share/gpodder/extensions/80_rename_download.py:83
 #, python-format
 msgid "Renamed %(count)d downloaded episode"
 msgid_plural "Renamed %(count)d downloaded episodes"
-msgstr[0] "Жүктеп алынған %(count)d эпизодтың аты өзгертілді"
+msgstr[0] "Жүктеп алынған %(count)d эпизодтың атауы өзгертілді"
 
 #: share/gpodder/extensions/80_rename_download.py:137
 msgid "Add Sort Date"
-msgstr ""
+msgstr "Сұрыптау күнін қосу"
 
 #: share/gpodder/extensions/80_rename_download.py:142
-#, fuzzy
-#| msgid "gPodder Podcast Client"
 msgid "Add Podcast Title"
-msgstr "gPodder подкасттар клиенті"
+msgstr "Подкаст атауын қосу"
 
 #: share/gpodder/extensions/80_rename_download.py:147
 msgid "Put Sortdate After Podcast Title"
-msgstr ""
+msgstr "Сұрыптау күнін подкаст атауынан кейін қою"
 
 #: share/gpodder/extensions/80_rename_download.py:156
-#, fuzzy
-#| msgid "Rename episodes after download"
 msgid "RenameAfterDownload"
-msgstr "Жүктеп алынғаннан кейін эпизодтар аттарын ауыстыру"
+msgstr "Жүктеп алғаннан кейін атауын өзгерту"
 
 #: share/gpodder/extensions/90_command_on_download.py:20
-#, fuzzy
-#| msgid "Run a Command on Download"
 msgid "Run a command after download"
-msgstr "Жүктеп алғанда команданы орындау"
+msgstr "Жүктеп алғаннан кейін команда орындау"
 
 #: share/gpodder/extensions/90_command_on_download.py:21
 msgid "Run a predefined external command upon download completion."
 msgstr ""
-"Жүктеп алу аяқталған соң алдын ала анықталған сыртқы команданы орындау."
+"Жүктеп алу аяқталған соң алдын ала белгіленген сыртқы команданы орындау."
 
 #: share/gpodder/extensions/90_command_on_download.py:84
 #: share/gpodder/extensions/command_on_sync.py:62
-#, fuzzy
-#| msgid "Command:"
 msgid "Command: "
-msgstr "Команда:"
+msgstr "Команда: "
 
 #: share/gpodder/extensions/90_command_on_download.py:94
 msgid "CmdOnDwnld"
-msgstr ""
+msgstr "Жүктеп алғаннан кейінгі команда"
 
 #: share/gpodder/extensions/91_enqueue_in_mediaplayer.py:22
 msgid "Enqueue/Resume in media players"
-msgstr "Медиа ойнатқыштарда кезекке қою/жалғастыру"
+msgstr "Медиа плеерде кезекке қою немесе жалғастыру"
 
 #: share/gpodder/extensions/91_enqueue_in_mediaplayer.py:23
 msgid ""
 "Add a context menu item for enqueueing/resuming playback of episodes in "
 "installed media players"
 msgstr ""
-"Орнатылған медиа ойнатқыштарда эпизодтарды ойнатуды кезекке қою немесе "
-"жалғастыру үшін контекстік мәзір элементін қосу"
+"Орнатылған медиа плеерлерде эпизодты кезекке қоюға немесе ойнатуды "
+"жалғастыруға арналған контекстік мәзір тармағын қосу"
 
 #: share/gpodder/extensions/91_enqueue_in_mediaplayer.py:40
 msgid "Enqueue in"
@@ -2114,18 +2111,17 @@ msgid "Resume in"
 msgstr "Мынада жалғастыру:"
 
 #: share/gpodder/extensions/command_on_sync.py:20
-#, fuzzy
-#| msgid "Run a Command on Sync"
 msgid "Run a command after sync"
-msgstr "Синхрондау кезінде команданы орындау"
+msgstr "Синхрондаудан кейін команда орындау"
 
 #: share/gpodder/extensions/command_on_sync.py:21
 msgid "Run a custom external command upon sync completion."
-msgstr "Синхрондау аяқталған соң таңдаулы сыртқы команданы орындау."
+msgstr ""
+"Синхрондау аяқталған соң пайдаланушы көрсеткен сыртқы команданы орындау."
 
 #: share/gpodder/extensions/command_on_sync.py:72
 msgid "CmdOnSync"
-msgstr ""
+msgstr "Синхрондаудан кейінгі команда"
 
 #: share/gpodder/extensions/concatenate_videos.py:19
 #: share/gpodder/extensions/concatenate_videos.py:103
@@ -2134,7 +2130,7 @@ msgstr "Видеоларды біріктіру"
 
 #: share/gpodder/extensions/concatenate_videos.py:20
 msgid "Add a context menu item for concatenating multiple videos"
-msgstr "Бірнеше видеоны біріктіру үшін контекстік мәзір элементін қосу"
+msgstr "Бірнеше видеоны біріктіруге арналған контекстік мәзір тармағын қосу"
 
 #: share/gpodder/extensions/concatenate_videos.py:37
 msgid "Save video"
@@ -2147,7 +2143,7 @@ msgstr "Видео файлдар біріктірілуде"
 #: share/gpodder/extensions/concatenate_videos.py:67
 #, python-format
 msgid "Writing %(filename)s"
-msgstr "%(filename)s жазылуда"
+msgstr "%(filename)s файлы жазылуда"
 
 #: share/gpodder/extensions/concatenate_videos.py:81
 msgid "Videos successfully converted"
@@ -2163,14 +2159,13 @@ msgstr "Біріктіру нәтижесі"
 
 #: share/gpodder/extensions/episode_website_context_menu.py:15
 msgid "\"Open website\" episode and podcast context menu"
-msgstr "\"Веб-сайтты ашу\" эпизод пен подкаст контекстік мәзірі"
+msgstr "Эпизод пен подкасттың контекстік мәзіріндегі «Веб-сайтты ашу» тармағы"
 
 #: share/gpodder/extensions/episode_website_context_menu.py:16
 msgid ""
 "Add a context menu item for opening the website of an episode or podcast"
 msgstr ""
-"Эпизодтың немесе подкасттың веб-сайтын ашу үшін контекстік мәзір элементін "
-"қосу"
+"Эпизодтың немесе подкасттың веб-сайтын ашатын контекстік мәзір тармағын қосу"
 
 #: share/gpodder/extensions/episode_website_context_menu.py:40
 #: share/gpodder/extensions/episode_website_context_menu.py:43
@@ -2179,11 +2174,11 @@ msgstr "Веб-сайтты ашу"
 
 #: share/gpodder/extensions/filter.py:15
 msgid "Filter Episodes"
-msgstr "Эпизодтарды сүзгілеу"
+msgstr "Эпизодтарды сүзу"
 
 #: share/gpodder/extensions/filter.py:16
 msgid "Disable automatic downloads based on episode title."
-msgstr "Эпизод тақырыбына негізделген автоматты жүктеп алуларды сөндіру."
+msgstr "Эпизод атауына қарай автоматты жүктеп алуды сөндіру."
 
 #: share/gpodder/extensions/filter.py:56
 msgid "Regular Expression"
@@ -2203,8 +2198,8 @@ msgid ""
 "the values they had before. The changes are saved immediately after they are "
 "made."
 msgstr ""
-"<b>Ескерту:</b> Бас тарту батырмасы сүзгі баптауларын бұрынғы мәндеріне "
-"қайтармайды. Өзгерістер олар жасалғаннан кейін бірден сақталады."
+"<b>Ескерту:</b> «Бас тарту» батырмасы сүзгі баптауларының бұрынғы мәндерін "
+"<b>қайтармайды</b>. Өзгерістер бірден сақталады."
 
 #: share/gpodder/extensions/filter.py:153
 msgid "Block"
@@ -2221,11 +2216,11 @@ msgid ""
 "episode title, and an empty pattern matches any title.  The except pattern "
 "unblocks blocked episodes (to block all then unblock some)."
 msgstr ""
-"Блоктау құсбелгісін шертіп, оны бос қалдыру осы арнадағы барлық эпизодтар "
-"үшін автоматты жүктеп алуды сөндіреді. Үлгілер эпизод тақырыбындағы мәтіннің "
-"бөлігіне сәйкес келеді, ал бос үлгі кез келген тақырыпқа сәйкес келеді. "
-"Ерекшелік үлгісі блокталған эпизодтардың блогын ашады (барлығын блоктап, "
-"сосын кейбіреуін ашу үшін)."
+"«Блоктау» құсбелгісін қойып, өрісті бос қалдырсаңыз, осы арнадағы барлық "
+"эпизодты автоматты жүктеп алу өшіріледі. Үлгі эпизод атауының бір бөлігіне "
+"сәйкес келсе де қолданылады. Бос үлгі кез келген атауға сәйкес келеді. "
+"Барлығын блоктап, кейбір эпизодтарды өткізу үшін ерекшелік үлгісін "
+"қолданыңыз."
 
 #: share/gpodder/extensions/filter.py:178
 msgid "Filter episodes now"
@@ -2233,23 +2228,23 @@ msgstr "Эпизодтарды қазір сүзу"
 
 #: share/gpodder/extensions/filter.py:182
 msgid "Undoes any episodes you marked as old."
-msgstr "Ескі деп белгілеген кез келген эпизодтарды болдырмайды."
+msgstr "«Ескі» деп қойылған белгіні алып тастайды."
 
 #: share/gpodder/extensions/gtk_statusicon.py:19
 msgid "Gtk Status Icon"
-msgstr "Gtk қалып-күй таңбашасы"
+msgstr "GTK күй таңбашасы"
 
 #: share/gpodder/extensions/gtk_statusicon.py:20
 msgid "Show a status icon for Gtk-based Desktops."
-msgstr "Gtk-негізіндегі жұмыс үстелдері үшін қалып-күй таңбашасын көрсету."
+msgstr "GTK негізіндегі жұмыс үстелдерінде күй таңбашасын көрсету."
 
 #: share/gpodder/extensions/minimize_on_start.py:11
 msgid "Minimize on start"
-msgstr "Іске қосылған кезде, трейге жинау"
+msgstr "Іске қосылғанда терезені жию"
 
 #: share/gpodder/extensions/minimize_on_start.py:12
 msgid "Minimizes the gPodder window on startup."
-msgstr "Іске қосылған кезде, gPodder терезесін трейге жасырады."
+msgstr "Іске қосылғанда gPodder терезесін жияды."
 
 #: share/gpodder/extensions/mpris-listener.py:40
 msgid "MPRIS Listener"
@@ -2269,7 +2264,7 @@ msgstr "Әртүрлі оқиғалар үшін хабарландыру көп
 
 #: share/gpodder/extensions/podverse.py:23
 msgid "Search Podverse"
-msgstr "Podverse іздеу"
+msgstr "Podverse каталогынан іздеу"
 
 #: share/gpodder/extensions/podverse.py:24
 msgid "Search podverse podcast index"
@@ -2277,7 +2272,7 @@ msgstr "Podverse подкаст индексінен іздеу"
 
 #: share/gpodder/extensions/podverse.py:31
 msgid "Podverse search"
-msgstr "Podverse іздеуі"
+msgstr "Podverse каталогынан іздеу"
 
 #: share/gpodder/extensions/podverse.py:37
 msgid "Please provide at least 3 characters"
@@ -2294,7 +2289,7 @@ msgstr "Rockbox мұқаба суретін синхрондау"
 
 #: share/gpodder/extensions/rockbox_coverart.py:26
 msgid "Copy Cover Art To Rockboxed Media Player"
-msgstr "Мұқаба суретін Rockbox орнатылған медиа ойнатқышқа көшіру"
+msgstr "Мұқаба суретін Rockbox орнатылған медиа плеерге көшіру"
 
 #: share/gpodder/extensions/rockbox_coverart.py:179
 msgid ""
@@ -2305,13 +2300,11 @@ msgid ""
 " and if format is JPEG, write as Baseline (rather than Progressive) format.\n"
 " If disabled, fall back to simple behavior."
 msgstr ""
-"Суретті түрлендіруді және өлшемін өзгертуді іске қосу.\n"
+"Суретті түрлендіру мен өлшемін өзгертуді қосу.\n"
 "\n"
-" Егер іске қосылса, суретті қажетті пішімге (әдепкі JPEG) және өлшемге "
-"(әдепкі 500px) түрлендіріңіз,\n"
-" ал егер пішім JPEG болса, оны Прогрессивті емес, Базалық (Baseline) "
-"пішімінде жазыңыз.\n"
-" Егер сөндірілсе, қарапайым жұмыс режиміне ауысыңыз."
+" Параметр қосулы болса, сурет таңдалған пішімге (әдепкісі — JPEG) түрлендіріліп, өлшемі өзгертіледі (әдепкісі — 500 пиксель).\n"
+" JPEG таңдалса, сурет Progressive орнына Baseline пішімінде жазылады.\n"
+" Параметр сөндірулі болса, әдеттегі өңдеу тәсілі қолданылады."
 
 #: share/gpodder/extensions/rockbox_coverart.py:186
 msgid "Allow upscaling of art"
@@ -2327,10 +2320,10 @@ msgid ""
 "format images, so PNG is not recommended if using a Rockbox player. "
 "Typically, devices look for art named either \"cover.jpg\" or \"folder.jpg\"."
 msgstr ""
-"Тек JPEG және PNG пішімдеріне рұқсат етіледі. Rockbox тек JPEG пішіміндегі "
-"суреттерді қолдайтынын ескеріңіз, сондықтан Rockbox ойнатқышын "
-"пайдалансаңыз, PNG ұсынылмайды. Әдетте құрылғылар \"cover.jpg\" немесе "
-"\"folder.jpg\" деп аталған суреттерді іздейді."
+"Тек JPEG және PNG пішімдеріне рұқсат етіледі. Rockbox тек JPEG суреттерін "
+"қолдайды, сондықтан Rockbox плеері үшін PNG қолданбаған жөн. Құрылғылар "
+"әдетте «cover.jpg» немесе «folder.jpg» атауымен сақталған суреттерді "
+"іздейді."
 
 #: share/gpodder/extensions/rockbox_coverart.py:232
 msgid "Rockbox Coverart"
@@ -2342,7 +2335,7 @@ msgstr "Sonos-қа ағынмен жіберу"
 
 #: share/gpodder/extensions/sonos.py:20
 msgid "Stream podcasts to Sonos speakers"
-msgstr "Подкасттарды Sonos колонкаларына ағынмен жіберу"
+msgstr "Подкасттарды Sonos динамиктеріне ағынмен жіберу"
 
 #: share/gpodder/extensions/subscription_stats.py:18
 #: share/gpodder/extensions/subscription_stats.py:36
@@ -2352,7 +2345,7 @@ msgstr "Жазылым статистикасы"
 
 #: share/gpodder/extensions/subscription_stats.py:19
 msgid "Show publishing statistics for subscriptions."
-msgstr "Жазылымдардың жариялану статистикасын көрсету."
+msgstr "Жазылымдар бойынша эпизодтардың жариялану статистикасын көрсету."
 
 #: share/gpodder/extensions/subscription_stats.py:53
 msgid "Updated"
@@ -2386,7 +2379,7 @@ msgstr "жыл сайын"
 #: share/gpodder/extensions/subscription_stats.py:170
 #, python-format
 msgid "Average days between the last %d episodes."
-msgstr "Соңғы %d эпизод арасындағы орташа күндер."
+msgstr "Соңғы %d эпизодтың шығу аралығы (күнмен)."
 
 #: share/gpodder/extensions/taskbar_progress.py:42
 msgid "Show download progress on the taskbar"
@@ -2394,11 +2387,11 @@ msgstr "Тапсырмалар панелінде жүктеп алу барыс
 
 #: share/gpodder/extensions/taskbar_progress.py:43
 msgid "Displays the progress on the Windows taskbar."
-msgstr "Барысты Windows тапсырмалар панелінде көрсетеді."
+msgstr "Жүктеп алу барысын Windows тапсырмалар панелінде көрсетеді."
 
 #: share/gpodder/extensions/ted_subtitles.py:17
 msgid "Subtitle Downloader for TED Talks"
-msgstr "TED Talks үшін субтитр жүктеп алушы"
+msgstr "TED Talks субтитрлерін жүктеп алу"
 
 #: share/gpodder/extensions/ted_subtitles.py:18
 msgid "Downloads .srt subtitles for TED Talks Videos"
@@ -2406,11 +2399,11 @@ msgstr "TED Talks видеолары үшін .srt субтитрлерін жү
 
 #: share/gpodder/extensions/ubuntu_appindicator.py:17
 msgid "Ubuntu App Indicator"
-msgstr "Ubuntu App индикаторы"
+msgstr "Ubuntu қолданба индикаторы"
 
 #: share/gpodder/extensions/ubuntu_appindicator.py:18
 msgid "Show a status indicator in the top bar."
-msgstr "Үстіңгі панелде қалып-күй индикаторын көрсету."
+msgstr "Жоғарғы панелде күй индикаторын көрсету."
 
 #: share/gpodder/extensions/ubuntu_appindicator.py:49
 msgid "Show main window"
@@ -2419,7 +2412,7 @@ msgstr "Басты терезені көрсету"
 #: share/gpodder/extensions/ubuntu_appindicator.py:60
 #: share/gpodder/ui/gtk/gpodder.ui.h:8 share/gpodder/ui/gtk/menus.ui.h:9
 msgid "Check for new episodes"
-msgstr "Жаңа эпизодтарға тексеру"
+msgstr "Жаңа эпизодтарды тексеру"
 
 #: share/gpodder/extensions/ubuntu_appindicator.py:66
 #: share/gpodder/ui/gtk/gpodder.ui.h:7 share/gpodder/ui/gtk/menus.ui.h:7
@@ -2432,7 +2425,7 @@ msgstr "Ubuntu Unity интеграциясы"
 
 #: share/gpodder/extensions/ubuntu_unity.py:19
 msgid "Show download progress in the Unity Launcher icon."
-msgstr "Unity Launcher таңбашасында жүктеп алу үрдісін көрсету."
+msgstr "Unity Launcher таңбашасында жүктеп алу барысын көрсету."
 
 #: share/gpodder/extensions/update_feeds_on_startup.py:15
 msgid "Search for new episodes on startup"
@@ -2456,7 +2449,7 @@ msgstr "Арна редакторы"
 
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:5
 msgid "<b>Feed URL</b>"
-msgstr "<b>Таспа URL адресі</b>"
+msgstr "<b>Арнаның URL адресі</b>"
 
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:6
 msgid "<b>Download location</b>"
@@ -2472,11 +2465,11 @@ msgstr "Жазылымды аялдату"
 
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:9
 msgid "Sync to player devices"
-msgstr "Ойнатқыш құрылғыларына синхрондау"
+msgstr "Плеерлермен синхрондау"
 
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:10
 msgid "Section:"
-msgstr "Секция:"
+msgstr "Санат:"
 
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:11
 msgid "Strategy:"
@@ -2484,7 +2477,7 @@ msgstr "Стратегия:"
 
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:12
 msgid "<b>HTTP/FTP Authentication</b>"
-msgstr "<b>HTTP/FTP аутентификация</b>"
+msgstr "<b>HTTP/FTP аутентификациясы</b>"
 
 #: share/gpodder/ui/gtk/gpodderchannel.ui.h:13
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:22
@@ -2502,7 +2495,7 @@ msgstr "Баптаулар"
 
 #: share/gpodder/ui/gtk/gpodderconfigeditor.ui.h:1
 msgid "gPodder Configuration Editor"
-msgstr "gPodder баптаулар түзетушісі"
+msgstr "gPodder баптаулар редакторы"
 
 #: share/gpodder/ui/gtk/gpodderconfigeditor.ui.h:3
 msgid "Search for:"
@@ -2518,7 +2511,7 @@ msgstr "Эпизодтарды таңдау"
 
 #: share/gpodder/ui/gtk/gpodderepisodeselector.ui.h:2
 msgid "_Remove"
-msgstr "Өші_ру"
+msgstr "_Алып тастау"
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:4
 msgid "Add"
@@ -2546,15 +2539,15 @@ msgstr "..."
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:10
 msgid "Download in progress..."
-msgstr "Жүктеп алу жүруде..."
+msgstr "Жүктеп алынуда..."
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:11
 msgid "Podcast Retrieve Progress"
-msgstr "Подкастты алу барысы"
+msgstr "Подкасттарды алу барысы"
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:12
 msgid "Podcast Results"
-msgstr "Подкаст нәтижелері"
+msgstr "Подкаст іздеу нәтижелері"
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:13
 msgid "Podcast Selection"
@@ -2567,7 +2560,7 @@ msgstr "Баптаулар"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:2
 msgid "_Edit config"
-msgstr "Конфигурацияны _түзету"
+msgstr "Конфигурацияны өң_деу"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:4
 msgid "Video player:"
@@ -2579,11 +2572,11 @@ msgstr "Аудио плеер:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:6
 msgid "Find as you type"
-msgstr "Теру кезінде іздеу"
+msgstr "Теру барысында іздеу"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:7
 msgid "Color scheme:"
-msgstr "Түс схемасы:"
+msgstr "Түстер схемасы:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:8
 msgid "System"
@@ -2595,13 +2588,11 @@ msgstr "Ашық"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:10
 msgid "Dark"
-msgstr "Күңгірт"
+msgstr "Қараңғы"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:11
-#, fuzzy
-#| msgid "Custom filename format:"
 msgid "Custom font:"
-msgstr "Таңдаулы файл атауының пішімі:"
+msgstr "Арнайы қаріп:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:12
 msgid "General"
@@ -2615,27 +2606,27 @@ msgstr "Эпизодтары жоқ подкасттарды жасыру"
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:14
 #: share/gpodder/ui/gtk/menus.ui.h:40
 msgid "\"All episodes\" in podcast list"
-msgstr "Подкасттар тізіміндегі \"Барлық эпизодтар\""
+msgstr "Подкасттар тізіміндегі «Барлық эпизодтар»"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:15
 #: share/gpodder/ui/gtk/menus.ui.h:41
 msgid "Use sections for podcast list"
-msgstr "Подкасттар тізімі үшін секцияларды қолдану"
+msgstr "Подкасттар тізімін санаттарға бөлу"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:16
 #: share/gpodder/ui/gtk/menus.ui.h:46
 msgid "Always show New Episodes"
-msgstr "Әрқашан жаңа эпизодтарды көрсету"
+msgstr "«Жаңа эпизодтар» тармағын әрқашан көрсету"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:17
 #: share/gpodder/ui/gtk/menus.ui.h:47
 msgid "Trim episode title prefix"
-msgstr "Эпизод тақырыбының префиксін қиып алу"
+msgstr "Эпизод атауының басындағы префиксті алып тастау"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:18
 #: share/gpodder/ui/gtk/menus.ui.h:48
 msgid "Episode descriptions"
-msgstr "Эпизодтар анықтамалары"
+msgstr "Эпизод сипаттамалары"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:19
 msgid "View"
@@ -2643,7 +2634,7 @@ msgstr "Көрініс"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:20
 msgid "Synchronize subscriptions and episode actions"
-msgstr "Жазылулар мен эпизод әрекеттерін синхрондау"
+msgstr "Жазылымдар мен эпизод әрекеттерін синхрондау"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:21
 msgid "Server:"
@@ -2667,11 +2658,11 @@ msgstr "gpodder.net"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:28
 msgid "Update interval:"
-msgstr "Жаңарту мерзімі:"
+msgstr "Жаңарту аралығы:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:29
 msgid "Maximum number of episodes per podcast:"
-msgstr "Подкаст үшін максималды эпизодтар саны:"
+msgstr "Бір подкасттағы эпизодтардың ең көп саны:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:30
 msgid "Consider only episodes added in the update as new"
@@ -2695,11 +2686,11 @@ msgstr "Ойналған эпизодтарды өшіру:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:35
 msgid "Remove played episodes even if unfinished"
-msgstr "Аяқталмаған болса да ойналған эпизодтарын өшіру"
+msgstr "Ойнату аяқталмаса да, ойналған эпизодтарды өшіру"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:36
 msgid "Also remove unplayed episodes"
-msgstr "Осығанқоса ойналмаған эпизодтарды өшіру"
+msgstr "Ойналмаған эпизодтарды да өшіру"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:37
 msgid "Clean-up"
@@ -2731,15 +2722,15 @@ msgstr "Ойнату тізімдері бумасы:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:44
 msgid "Episode filename method:"
-msgstr "Эпизод файлының атауын беру әдісі:"
+msgstr "Эпизод файлын атау тәсілі:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:45
 msgid "Custom filename format:"
-msgstr "Таңдаулы файл атауының пішімі:"
+msgstr "Файл атауының өз пішімі:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:46
 msgid "Maximum filename length:"
-msgstr "Файл атауының максималды ұзындығы:"
+msgstr "Файл атауының ең үлкен ұзындығы:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:47
 msgid "Only sync unplayed episodes"
@@ -2750,24 +2741,24 @@ msgid ""
 "Sync existing episodes on device when file size differs from gPodder "
 "(disable if device modifies files)"
 msgstr ""
-"Файл өлшемі gPodder-ден өзгеше болса, құрылғыдағы бар эпизодтарды синхрондау "
-"(егер құрылғы файлдарды өзгертсе, сөндіріңіз)"
+"Құрылғыдағы файл өлшемі gPodder қолданбасындағыдан өзгеше болса, бар "
+"эпизодтарды синхрондау (құрылғы файлдарды өзгертсе, өшіріңіз)"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:49
 msgid "Delete episodes from gPodder when deleted on Device"
-msgstr "Құрылғынан өшірілгенде gPodder-ден эпизодтарды өшіру"
+msgstr "Құрылғыдан өшірілген эпизодтарды gPodder қолданбасынан да өшіру"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:50
 msgid ""
 "Note: To detect episodes as deleted on the device, \"Create playlists on "
 "device\" must be enabled."
 msgstr ""
-"Ескерту: Эпизодтардың құрылғыдан өшірілгенін анықтау үшін \"Құрылғыда ойнату "
-"тізімдерін жасау\" опциясы қосулы болуы керек."
+"Ескерту: құрылғыдан өшірілген эпизодтарды анықтау үшін «Құрылғыда ойнату "
+"тізімдерін жасау» параметрі қосулы болуы керек."
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:51
 msgid "Delete episodes from Device when deleted in gPodder"
-msgstr "gPodder-ден өшірілгенде құрылғыдан эпизодтарды өшіру"
+msgstr "gPodder қолданбасынан өшірілген эпизодтарды құрылғыдан да өшіру"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:52
 msgid "After syncing an episode:"
@@ -2791,7 +2782,7 @@ msgstr "Таңдаулы Vimeo пішімі:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:58
 msgid "Use proxy (Overrides environment variables)"
-msgstr "Проксиді пайдалану (Орта айнымалыларын алмастырады)"
+msgstr "Проксиді пайдалану (орта айнымалыларындағы мәндерден басым)"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:59
 msgid "Proxy type:"
@@ -2814,8 +2805,8 @@ msgid ""
 "Proxies given in environment variables (will be used only if proxy above is "
 "disabled):"
 msgstr ""
-"Орта айнымалыларында берілген проксилер (тек жоғарыдағы прокси сөндірулі "
-"болса пайдаланылады):"
+"Орта айнымалыларындағы проксилер (жоғарыдағы прокси сөндірулі болса ғана "
+"пайдаланылады):"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:65
 msgid "Network"
@@ -2823,13 +2814,11 @@ msgstr "Желі"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:66
 msgid "_System Extensions Folder"
-msgstr ""
+msgstr "_Жүйелік кеңейтулер бумасы"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:67
-#, fuzzy
-#| msgid "Extensions"
 msgid "_User Extensions Folder"
-msgstr "Кеңейтулер"
+msgstr "_Пайдаланушы кеңейтулерінің бумасы"
 
 #: share/gpodder/ui/gtk/gpodder.ui.h:9
 msgid "Filter:"
@@ -2845,7 +2834,7 @@ msgstr "Барлығын жалғастыру"
 
 #: share/gpodder/ui/gtk/gpodder.ui.h:12
 msgid "Incomplete downloads from a previous session were found."
-msgstr "Алдындағы сессиядан қалған аяқталмаған жүктемелер бар."
+msgstr "Алдыңғы сеанстан қалған аяқталмаған жүктемелер табылды."
 
 #: share/gpodder/ui/gtk/gpodder.ui.h:13
 msgid "Limit rate to"
@@ -2853,43 +2842,43 @@ msgstr "Жылдамдық шегі"
 
 #: share/gpodder/ui/gtk/gpodder.ui.h:14
 msgid "KiB/s"
-msgstr "КБ/с"
+msgstr "КиБ/с"
 
 #: share/gpodder/ui/gtk/gpodder.ui.h:15
 msgid "Limit downloads to"
-msgstr "Жүктемелер сан шегі"
+msgstr "Жүктеп алу санының шегі"
 
 #: share/gpodder/ui/gtk/gpodderwelcome.ui.h:3
 msgid "<big>Welcome to gPodder</big>"
-msgstr "<big>gPodder-ге қош келдіңіз</big>"
+msgstr "<big>gPodder қолданбасына қош келдіңіз</big>"
 
 #: share/gpodder/ui/gtk/gpodderwelcome.ui.h:4
 msgid "Your podcast list is empty."
-msgstr "Сіздің подкасттар тізіміңіз бос."
+msgstr "Подкасттар тізіміңіз бос."
 
 #: share/gpodder/ui/gtk/gpodderwelcome.ui.h:5
 msgid "Choose from a list of example podcasts"
-msgstr "Үлгі подкасттар тізімінен таңдаңыз"
+msgstr "Үлгі подкасттар тізімінен таңдау"
 
 #: share/gpodder/ui/gtk/gpodderwelcome.ui.h:6
 msgid "Add a podcast by entering its URL"
-msgstr "Подкастты оның сілтемесін енгізу арқылы қосыңыз"
+msgstr "URL адресін енгізіп, подкаст қосу"
 
 #: share/gpodder/ui/gtk/gpodderwelcome.ui.h:7
 msgid "Restore my subscriptions from gpodder.net"
-msgstr "Менің жазылуларымды gpodder.net сайтынан қалпына келтіру"
+msgstr "Жазылымдарды gpodder.net сайтынан қалпына келтіру"
 
 #: share/gpodder/ui/gtk/menus.ui.h:2
 msgid "Go to gpodder.net"
-msgstr "Gpodder.net сайтына өту"
+msgstr "gpodder.net сайтына өту"
 
 #: share/gpodder/ui/gtk/menus.ui.h:3
 msgid "Software updates"
-msgstr "БҚ жаңартулары"
+msgstr "Бағдарлама жаңартулары"
 
 #: share/gpodder/ui/gtk/menus.ui.h:4
 msgid "Open Logs"
-msgstr "Логтарды ашу"
+msgstr "Журналдарды ашу"
 
 #: share/gpodder/ui/gtk/menus.ui.h:5
 msgid "Help"
@@ -2897,7 +2886,7 @@ msgstr "Көмек"
 
 #: share/gpodder/ui/gtk/menus.ui.h:6
 msgid "About"
-msgstr "Осы туралы"
+msgstr "Қолданба туралы"
 
 #: share/gpodder/ui/gtk/menus.ui.h:8
 msgid "_Podcasts"
@@ -2909,7 +2898,7 @@ msgstr "Жаңа эпизодтарды жүктеп алу"
 
 #: share/gpodder/ui/gtk/menus.ui.h:12
 msgid "Find Podcast"
-msgstr "Подкастты табу"
+msgstr "Подкастты іздеу"
 
 #: share/gpodder/ui/gtk/menus.ui.h:13
 msgid "_Subscriptions"
@@ -2917,11 +2906,11 @@ msgstr "_Жазылымдар"
 
 #: share/gpodder/ui/gtk/menus.ui.h:14
 msgid "Discover new podcasts"
-msgstr "Жаңа подкасттарды ашу"
+msgstr "Жаңа подкасттарды табу"
 
 #: share/gpodder/ui/gtk/menus.ui.h:15
 msgid "Add podcast via URL"
-msgstr "Подкастты URL-дан қосу"
+msgstr "Подкастты URL адресі арқылы қосу"
 
 #: share/gpodder/ui/gtk/menus.ui.h:17
 msgid "Update podcast"
@@ -2949,15 +2938,15 @@ msgstr "Өшіру"
 
 #: share/gpodder/ui/gtk/menus.ui.h:28
 msgid "Toggle new status"
-msgstr "Жаңа күйін ауыстыру"
+msgstr "«Жаңа» белгісін ауыстыру"
 
 #: share/gpodder/ui/gtk/menus.ui.h:29
 msgid "Change delete lock"
-msgstr "Блоктауды ауыстыру"
+msgstr "Өшіруден қорғау күйін ауыстыру"
 
 #: share/gpodder/ui/gtk/menus.ui.h:30
 msgid "Open download folder"
-msgstr "Жүктемелер бумасын ашу"
+msgstr "Жүктеп алу бумасын ашу"
 
 #: share/gpodder/ui/gtk/menus.ui.h:31
 msgid "Select channel"
@@ -2965,7 +2954,7 @@ msgstr "Арнаны таңдау"
 
 #: share/gpodder/ui/gtk/menus.ui.h:32
 msgid "Find Episode"
-msgstr "Эпизодты табу"
+msgstr "Эпизодты іздеу"
 
 #: share/gpodder/ui/gtk/menus.ui.h:33
 msgid "Episode details"
@@ -2985,11 +2974,11 @@ msgstr "_Көрініс"
 
 #: share/gpodder/ui/gtk/menus.ui.h:37
 msgid "Toolbar"
-msgstr "Панель"
+msgstr "Құралдар панелі"
 
 #: share/gpodder/ui/gtk/menus.ui.h:38
 msgid "Always show Find entries"
-msgstr "Табу өрістерін әрқашан көрсету"
+msgstr "Іздеу өрістерін әрқашан көрсету"
 
 #: share/gpodder/ui/gtk/menus.ui.h:43
 msgid "Hide deleted episodes"
@@ -2997,7 +2986,7 @@ msgstr "Өшірілген эпизодтарды жасыру"
 
 #: share/gpodder/ui/gtk/menus.ui.h:44
 msgid "Downloaded episodes"
-msgstr "Жүктелген эпизодтар"
+msgstr "Жүктеп алынған эпизодтар"
 
 #: share/gpodder/ui/gtk/menus.ui.h:45
 msgid "Unplayed episodes"
@@ -3013,7 +3002,7 @@ msgstr "Шыққан уақыт бағанын оң жаққа туралау"
 
 #: share/gpodder/ui/gtk/menus.ui.h:51
 msgid "Require control click to sort episodes"
-msgstr "Эпизодтарды сұрыптау үшін Control-мен шертуді талап ету"
+msgstr "Эпизодтарды сұрыптау үшін Ctrl пернесін басып тұрып шерту"
 
 #: share/gpodder/ui/gtk/menus.ui.h:52
 msgid "Visible columns"
@@ -3069,24 +3058,24 @@ msgstr "Төмен жылжыту"
 
 #: share/gpodder/ui/gtk/menus.ui.h:66
 msgid "Remove from list"
-msgstr "Тізімнен өшіру"
+msgstr "Тізімнен алып тастау"
 
 #: bin/gpo:273
 msgid "Podcast update requested by extensions."
-msgstr "Подкастты жаңарту кеңейтулермен сұралған."
+msgstr "Кеңейтулер подкастты жаңартуды сұрады."
 
 #: bin/gpo:277
 msgid "Episode download requested by extensions."
-msgstr "Эпизодты жүктеп алу кеңейтулермен сұралған."
+msgstr "Кеңейтулер эпизодты жүктеп алуды сұрады."
 
 #: bin/gpo:330
 #, python-format
 msgid "Invalid url: %s"
-msgstr "Жарамсыз url: %s"
+msgstr "Жарамсыз URL: %s"
 
 #: bin/gpo:347
 msgid "Wrong username/password"
-msgstr "Қате тіркелгі/пароль"
+msgstr "Пайдаланушы аты немесе пароль қате"
 
 #: bin/gpo:352
 msgid "User name:"
@@ -3096,17 +3085,17 @@ msgstr "Пайдаланушы аты:"
 #: bin/gpo:825
 #, python-format
 msgid "You are not subscribed to %s."
-msgstr "Сіз %s үшін жазылған жоқсыз."
+msgstr "«%s» подкастына жазылмағансыз."
 
 #: bin/gpo:375
 #, python-format
 msgid "Already subscribed to %s."
-msgstr "%s арнасына жазылғансыз."
+msgstr "«%s» подкастына жазылып қойғансыз."
 
 #: bin/gpo:381
 #, python-format
 msgid "Cannot subscribe to %s."
-msgstr "%s үшін жазылу мүмкін емес."
+msgstr "«%s» подкастына жазылу мүмкін емес."
 
 #: bin/gpo:397
 #, python-format
@@ -3115,21 +3104,22 @@ msgstr "%s сәтті қосылды."
 
 #: bin/gpo:415
 msgid "This configuration option does not exist."
-msgstr "Баптаулар опциясы жоқ."
+msgstr "Мұндай конфигурация параметрі жоқ."
 
 #: bin/gpo:419
 msgid "Can only set leaf configuration nodes."
-msgstr "Тек соңғы конфигурация түйіндерін орнатуға болады."
+msgstr ""
+"Тек ішкі түйіндері жоқ конфигурация түйіндерінің мәнін орнатуға болады."
 
 #: bin/gpo:433
 #, python-format
 msgid "Renamed %(old_title)s to %(new_title)s."
-msgstr "Ескі %(old_title)s аты жаңа %(new_title)s атына өзгертілді."
+msgstr "«%(old_title)s» атауы «%(new_title)s» болып өзгертілді."
 
 #: bin/gpo:452
 #, python-format
 msgid "Unsubscribed from %s."
-msgstr "%s үшін жазылу өшірілді."
+msgstr "«%s» подкастының жазылымынан бас тартылды."
 
 #: bin/gpo:530
 msgid "Invalid command."
@@ -3138,7 +3128,7 @@ msgstr "Жарамсыз команда."
 #: bin/gpo:535
 #, python-format
 msgid "Invalid option: %s."
-msgstr "Жарамсыз опция: %s."
+msgstr "Жарамсыз параметр: %s."
 
 #: bin/gpo:560
 msgid "Updates disabled"
@@ -3152,12 +3142,12 @@ msgstr[0] "%(count)d жаңа эпизод"
 
 #: bin/gpo:577
 msgid "Checking for new episodes"
-msgstr "Жаңа эпизодтарға тексеру"
+msgstr "Жаңа эпизодтар тексерілуде"
 
 #: bin/gpo:586
 #, python-format
 msgid "Skipping %(podcast)s"
-msgstr "%(podcast)s аттап кету"
+msgstr "«%(podcast)s» подкасты өткізіп жіберілуде"
 
 #: bin/gpo:715
 msgid "No episode with the specified GUID found."
@@ -3166,7 +3156,7 @@ msgstr "Көрсетілген GUID коды бар эпизод табылма�
 #: bin/gpo:719
 #, python-format
 msgid "Deleted episode \"%s\"."
-msgstr "\"%s\" эпизоды өшірілді."
+msgstr "«%s» эпизоды өшірілді."
 
 #: bin/gpo:721
 msgid "Episode has already been deleted."
@@ -3175,12 +3165,12 @@ msgstr "Эпизод әлдеқашан өшірілген."
 #: bin/gpo:736
 #, python-format
 msgid "Disabling feed update from %s."
-msgstr "%s үшін таспа жаңартуын сөндіру."
+msgstr "%s арнасын жаңарту сөндірілуде."
 
 #: bin/gpo:751
 #, python-format
 msgid "Enabling feed update from %s."
-msgstr "%s үшін таспа жаңартуын іске қосу."
+msgstr "%s арнасын жаңарту қосылуда."
 
 #: bin/gpo:780
 msgid "No podcasts found."
@@ -3188,7 +3178,7 @@ msgstr "Подкасттар табылмады."
 
 #: bin/gpo:794
 msgid "Enter index to subscribe, ? for list"
-msgstr "Жазылу үшін нөмірді енгізіңіз, ? - тізім үшін"
+msgstr "Жазылу үшін нөмірді, тізімді көру үшін ? таңбасын енгізіңіз"
 
 #: bin/gpo:808 bin/gpo:812 bin/gpo:953 bin/gpo:957
 msgid "Invalid value."
@@ -3197,17 +3187,17 @@ msgstr "Мәні қате."
 #: bin/gpo:816
 #, python-format
 msgid "Adding %s..."
-msgstr "Қосылуда %s..."
+msgstr "%s қосылуда..."
 
 #: bin/gpo:829
 #, python-format
 msgid "Invalid URL: %s"
-msgstr "Қате URL: %s"
+msgstr "Жарамсыз URL: %s"
 
 #: bin/gpo:832
 #, python-format
 msgid "Changed URL from %(old_url)s to %(new_url)s."
-msgstr "URL ескі %(old_url)s мәнінен жаңа %(new_url)s мәніне өзгертілді."
+msgstr "URL адресі «%(old_url)s» мәнінен «%(new_url)s» мәніне өзгертілді."
 
 #: bin/gpo:857
 #, python-format
@@ -3228,8 +3218,9 @@ msgid ""
 "Enter episode index to toggle, ? for list, X to select all, space to select "
 "none, empty when ready"
 msgstr ""
-"Ауыстыру үшін эпизод индексін, тізім үшін ?, барлығын таңдау үшін X, "
-"ешқайсысын таңдамау үшін бос орын енгізіңіз, дайын болғанда бос қалдырыңыз"
+"Эпизодтың таңдалуын өзгерту үшін нөмірін, тізімді көру үшін ? таңбасын, "
+"бәрін таңдау үшін X таңбасын, таңдауды тазарту үшін бос орын енгізіңіз. "
+"Дайын болғанда ештеңе енгізбеңіз"
 
 #: bin/gpo:963
 #, python-format
@@ -3244,7 +3235,7 @@ msgstr "%(episode)s өшірілмейді"
 #: bin/gpo:973
 #, python-format
 msgid "mounting volume for file %(file)s failed with: %(error)s"
-msgstr "%(file)s файлы үшін томды тіркеу қатемен аяқталды: %(error)s"
+msgstr "%(file)s файлы үшін томды тіркеу сәтсіз аяқталды: %(error)s"
 
 #: bin/gpo:985
 #, python-format
@@ -3253,11 +3244,11 @@ msgstr "%s синхрондалуда"
 
 #: bin/gpo:1032
 msgid "(enabled)"
-msgstr "(іске қосулы)"
+msgstr "(қосулы)"
 
 #: bin/gpo:1043
 msgid "Title:"
-msgstr "Тақырыбы:"
+msgstr "Атауы:"
 
 #: bin/gpo:1044
 msgid "Category:"
@@ -3277,7 +3268,7 @@ msgstr "Құжаттама:"
 
 #: bin/gpo:1049
 msgid "Enabled:"
-msgstr "Іске қосулы:"
+msgstr "Қосулы:"
 
 #: bin/gpo:1049
 msgid "no"
@@ -3285,7 +3276,7 @@ msgstr "жоқ"
 
 #: bin/gpo:1074
 msgid "enabled"
-msgstr "іске қосулы"
+msgstr "қосулы"
 
 #: bin/gpo:1074
 msgid "disabled"
@@ -3303,19 +3294,19 @@ msgstr "Синтаксис қатесі: %(error)s"
 
 #: bin/gpo:1275
 msgid "Ambiguous command. Did you mean.."
-msgstr "Түсініксіз команда. Мынаны меңзедіңіз бе.."
+msgstr "Команданың бірнеше нұсқасы бар. Мынаны меңзедіңіз бе.."
 
 #: bin/gpo:1279
 msgid "The requested function is not available."
-msgstr "Сұралған функция қолжетерсіз."
+msgstr "Сұралған функция қолжетімсіз."
 
 #: bin/gpodder:96
 msgid "subscribe to the feed at URL"
-msgstr "URL бойынша таспаға жазылу"
+msgstr "URL адресіндегі арнаға жазылу"
 
 #: bin/gpodder:103
 msgid "print logging output on the console"
-msgstr "консольге лог мәліметтерін шығару"
+msgstr "журнал жазбаларын консольге шығару"
 
 #: bin/gpodder:107
 msgid "reduce warnings on the console"
@@ -3327,20 +3318,20 @@ msgstr "іске қосылғаннан кейін шығу (профильде�
 
 #: bin/gpodder:118
 msgid "Mac OS X application process number"
-msgstr "Mac OS X қолданбасы үрдісінің номері"
+msgstr "Mac OS X қолданбасы процесінің нөмірі"
 
 #: share/applications/gpodder.desktop.in.h:2
 msgid "gPodder Podcast Client"
-msgstr "gPodder подкасттар клиенті"
+msgstr "gPodder подкаст клиенті"
 
 #: share/applications/gpodder.desktop.in.h:3
 msgid "Podcast Client"
-msgstr "Подкасттар клиенті"
+msgstr "Подкаст клиенті"
 
 #: share/applications/gpodder.desktop.in.h:4
 msgid "Subscribe to audio and video content from the web"
-msgstr "Вебтен аудио мен видео құрамасына жазылу"
+msgstr "Вебтегі аудио және видео мазмұнға жазылу"
 
 #: share/applications/gpodder-url-handler.desktop.in.h:1
 msgid "gPodder (subscribe to feed)"
-msgstr "gPodder (таспаға жазылу)"
+msgstr "gPodder (арнаға жазылу)"
