@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gPodder\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-27 17:32+0100\n"
-"PO-Revision-Date: 2024-12-08 14:00+0100\n"
+"PO-Revision-Date: 2026-12-27 18:06+0100\n"
 "Last-Translator: Irénée Thirion <irenee.thirion@e.email>\n"
 "Language-Team: French (http://www.transifex.com/projects/p/gpodder/language/"
 "fr/)\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: src/gpodder/config.py:53
 #, python-format
@@ -152,10 +152,8 @@ msgid "Desktop Integration"
 msgstr "Intégration avec le bureau"
 
 #: src/gpodder/extensions.py:49
-#, fuzzy
-#| msgid "Device name:"
 msgid "Device Sync"
-msgstr "Nom du périphérique :"
+msgstr "Périphériques"
 
 #: src/gpodder/extensions.py:50 src/gpodder/gtkui/main.py:1805
 #: src/gpodder/gtkui/main.py:2050
@@ -1428,10 +1426,8 @@ msgid "Clipboard is empty"
 msgstr "Presse-papiers vide"
 
 #: src/gpodder/gtkui/interface/common.py:95
-#, fuzzy
-#| msgid "Password"
 msgid "Hide Password"
-msgstr "Mot de passe"
+msgstr "Cacher le mot de passe"
 
 #: src/gpodder/gtkui/interface/common.py:95
 #: src/gpodder/gtkui/interface/common.py:252
@@ -1657,17 +1653,15 @@ msgstr "Supprimer de gPodder"
 
 #: src/gpodder/gtkui/desktop/preferences.py:116
 msgid "Same filename as local"
-msgstr ""
+msgstr "Même nom de fichier que celui téléchargé"
 
 #: src/gpodder/gtkui/desktop/preferences.py:117
-#, fuzzy
-#| msgid "Trim episode title prefix"
 msgid "Use episode title as filename"
-msgstr "Raccourcir les titres d'épisodes"
+msgstr "Utiliser le titre d'épisode comme nom de fichier"
 
 #: src/gpodder/gtkui/desktop/preferences.py:118
 msgid "Use custom filename format"
-msgstr ""
+msgstr "Utiliser un format spécifique"
 
 #: src/gpodder/gtkui/desktop/preferences.py:141
 #: src/gpodder/gtkui/desktop/preferences.py:167
@@ -1796,11 +1790,11 @@ msgstr ""
 
 #: share/gpodder/extensions/10_youtube-dl.py:538
 msgid "This channel does not have a videos tab"
-msgstr ""
+msgstr "Ce channel n'a pas d'onglet \"vidéos\""
 
 #: share/gpodder/extensions/10_youtube-dl.py:587
 msgid "Not checked"
-msgstr ""
+msgstr "Inconnue"
 
 #: share/gpodder/extensions/10_youtube-dl.py:620
 msgid "Old youtube-dl"
@@ -1811,22 +1805,17 @@ msgid "Download with youtube-dl"
 msgstr "Télécharger avec youtube-dl"
 
 #: share/gpodder/extensions/10_youtube-dl.py:684
-#, fuzzy, python-format
-#| msgid "Installed version: %s"
+#, python-format
 msgid "Available version: %(version)s"
-msgstr "Version installée : %s"
+msgstr "Version disponible :  %(version)s"
 
 #: share/gpodder/extensions/10_youtube-dl.py:687
-#, fuzzy
-#| msgid "No updates available"
 msgid "No update available"
 msgstr "Aucune mise à jour disponible"
 
 #: share/gpodder/extensions/10_youtube-dl.py:690
-#, fuzzy
-#| msgid "Could not check for updates"
 msgid "Error checking for update"
-msgstr "Impossible de rechercher des mises à jour"
+msgstr "Erreur à la recherche de mises à jour"
 
 #: share/gpodder/extensions/10_youtube-dl.py:718
 msgid ""
@@ -1865,6 +1854,8 @@ msgstr "Intégrer tous les sous-titres disponibles dans la vidéo"
 #: share/gpodder/extensions/10_youtube-dl.py:746
 msgid "Read youtube-dl/yt-dlp config file for additional options"
 msgstr ""
+"Utiliser le fichier de configuration de youtube-dl/yt-dlp pour d'avantage de "
+"réglages"
 
 #: share/gpodder/extensions/10_youtube-dl.py:751
 msgid ""
@@ -1872,6 +1863,9 @@ msgid ""
 "settings-from-youtube-dl-or-yt-dlp-config-file\">config file</a> must be "
 "<b>created</b> if you do not already have one."
 msgstr ""
+"Le <a href=\"https://gpodder.github.io/docs/extensions/youtubedl.html#read-"
+"settings-from-youtube-dl-or-yt-dlp-config-file\">fichier de configuration</"
+"a> doit être <b>créé manuellement</b> s'il n'est pas déjà présent."
 
 #: share/gpodder/extensions/10_youtube-dl.py:759
 msgid ""
@@ -1879,30 +1873,24 @@ msgid ""
 "subtitles."
 msgstr ""
 "Le programme \"ffmpeg\" n'est pas disponible. FFmpeg est nécessaire pour "
-"intégrer les sous-titres à la vidéo"
+"intégrer les sous-titres à la vidéo."
 
 #: share/gpodder/extensions/10_youtube-dl.py:767
 #, python-format
 msgid "Note: You need to restart gpodder after updating %s"
-msgstr ""
+msgstr "Note : vous devez redémarrer gPodder après avoir mis %s à jour"
 
 #: share/gpodder/extensions/10_youtube-dl.py:770
-#, fuzzy
-#| msgid "Could not check for updates"
 msgid "Check for update"
-msgstr "Impossible de rechercher des mises à jour"
+msgstr "Vérifier la présence de mises à jour"
 
 #: share/gpodder/extensions/10_youtube-dl.py:772
-#, fuzzy
-#| msgid "Installed version: %s"
 msgid "Available version:"
-msgstr "Version installée : %s"
+msgstr "Version disponible :"
 
 #: share/gpodder/extensions/10_youtube-dl.py:773
-#, fuzzy
-#| msgid "Updated"
 msgid "Update"
-msgstr "Mis à jour"
+msgstr "Mettre à jour"
 
 #: share/gpodder/extensions/10_youtube-dl.py:787
 msgid "youtube-dl"
@@ -1935,15 +1923,15 @@ msgstr "Erreur pendant la conversion du fichier"
 
 #: share/gpodder/extensions/20_audio_converter.py:163
 msgid "Add Context Menu Option"
-msgstr ""
+msgstr "Ajouter au menu contextuel"
 
 #: share/gpodder/extensions/20_audio_converter.py:175
 msgid "Output type:"
-msgstr ""
+msgstr "Format de sortie :"
 
 #: share/gpodder/extensions/20_audio_converter.py:186
 msgid "AudioConverter"
-msgstr ""
+msgstr "ConvAudio"
 
 #: share/gpodder/extensions/20_video_converter.py:20
 msgid "Convert video files"
@@ -1996,72 +1984,70 @@ msgstr "Ajoute le nom de l'épisode et du podcast dans les tags MP3/OGG"
 
 #: share/gpodder/extensions/50_tagging.py:539
 msgid "Only Remove Existing Tags"
-msgstr ""
+msgstr "Uniquement supprimer les métadonnées existantes"
 
 #: share/gpodder/extensions/50_tagging.py:544
 msgid "Modify tags"
-msgstr ""
+msgstr "Modifier les métadonnées"
 
 #: share/gpodder/extensions/50_tagging.py:549
 msgid "Remove existing tags before writing"
-msgstr ""
+msgstr "Supprimer les métadonnées existantes avant d'ajouter les nôtres"
 
 #: share/gpodder/extensions/50_tagging.py:556
 msgid "Write Title tag"
-msgstr ""
+msgstr "Renseigner le titre"
 
 #: share/gpodder/extensions/50_tagging.py:561
 msgid "Write Album tag"
-msgstr ""
+msgstr "Intégrer l'image au fichier"
 
 #: share/gpodder/extensions/50_tagging.py:566
 msgid "Write Artist tag (to same as Album)"
-msgstr ""
+msgstr "Renseigner l'artiste (sera identique à l'album)"
 
 #: share/gpodder/extensions/50_tagging.py:571
 msgid "Write Subtitle tag"
-msgstr ""
+msgstr "Renseigner le sous-titre"
 
 #: share/gpodder/extensions/50_tagging.py:576
 msgid "Write Comments tag (to same as Subtitle)"
-msgstr ""
+msgstr "Renseigner le commentaire (sera identique au sous-titre)"
 
 #: share/gpodder/extensions/50_tagging.py:581
 msgid "Note: Subtitle is often very long. Can cause parsing issues."
 msgstr ""
+"Note : le sous-titre est souvent très long, ce qui peut causer des erreurs "
+"de lecture."
 
 #: share/gpodder/extensions/50_tagging.py:585
 msgid "Write Genre tag"
-msgstr ""
+msgstr "Renseigner le genre musical"
 
 #: share/gpodder/extensions/50_tagging.py:590
 msgid "Write Publish Date tag"
-msgstr ""
+msgstr "Renseigner la date de publication"
 
 #: share/gpodder/extensions/50_tagging.py:597
-#, fuzzy
-#| msgid "Remove from list"
 msgid "Remove Album from Title (if present)"
-msgstr "Retirer de la liste"
+msgstr "Retirer l'album du titre"
 
 #: share/gpodder/extensions/50_tagging.py:607
 msgid "Genre tag:"
-msgstr ""
+msgstr "Balise pour le genre musical:"
 
 #: share/gpodder/extensions/50_tagging.py:617
-#, fuzzy
-#| msgid "Remove cover art"
 msgid "Embed Coverart"
-msgstr "Supprimer l'illustration embarquée"
+msgstr "Intégrer l'image"
 
 #: share/gpodder/extensions/50_tagging.py:622
 msgid "Prefer channel coverart"
-msgstr ""
+msgstr "Utiliser l'image du podcast plutôt que celle de l'épisode"
 
 #: share/gpodder/extensions/50_tagging.py:627
 #: share/gpodder/extensions/rockbox_coverart.py:173
 msgid "Process art: convert, resize, and make baseline"
-msgstr ""
+msgstr "Modifier les images: convertir, redimensionner et simplifier"
 
 #: share/gpodder/extensions/50_tagging.py:633
 msgid ""
@@ -2072,21 +2058,24 @@ msgid ""
 " and if format is JPEG, write as Baseline (rather than Progressive) format.\n"
 " If disabled, embed art as-is."
 msgstr ""
+"Activer la conversion et le redimensionnement des images.\n"
+"\n"
+"Si activé, convertit par défaut en JPEG (non progressif) et en 500 pixels de "
+"coté.\n"
+"Si désactivé, l'image est intégrée tel quel."
 
 #: share/gpodder/extensions/50_tagging.py:650
 #: share/gpodder/extensions/rockbox_coverart.py:202
 msgid "Image size (px):"
-msgstr ""
+msgstr "Taille d'image (px):"
 
 #: share/gpodder/extensions/50_tagging.py:663
-#, fuzzy
-#| msgid "Device type:"
 msgid "Image type:"
-msgstr "Type de périphérique :"
+msgstr "Format d'image :"
 
 #: share/gpodder/extensions/50_tagging.py:677
 msgid "Tagging"
-msgstr ""
+msgstr "Métadonnées"
 
 #: share/gpodder/extensions/80_rename_download.py:22
 msgid "Rename episodes after download"
@@ -2121,29 +2110,23 @@ msgstr[1] "%(count)d épisodes ont été renommés"
 
 #: share/gpodder/extensions/80_rename_download.py:137
 msgid "Add Sort Date"
-msgstr ""
+msgstr "Ajouter la date"
 
 #: share/gpodder/extensions/80_rename_download.py:142
-#, fuzzy
-#| msgid "gPodder Podcast Client"
 msgid "Add Podcast Title"
-msgstr "client de podcasts gPodder"
+msgstr "Ajouter le titre du podcast"
 
 #: share/gpodder/extensions/80_rename_download.py:147
 msgid "Put Sortdate After Podcast Title"
-msgstr ""
+msgstr "Ajouter la date après le titre du podcast"
 
 #: share/gpodder/extensions/80_rename_download.py:156
-#, fuzzy
-#| msgid "Rename episodes after download"
 msgid "RenameAfterDownload"
-msgstr "Renommer les épisodes suite au téléchargement"
+msgstr "Renommer"
 
 #: share/gpodder/extensions/90_command_on_download.py:20
-#, fuzzy
-#| msgid "Run a Command on Download"
 msgid "Run a command after download"
-msgstr "Exécuter une commande lors du téléchargement"
+msgstr "Exécuter une commande suite au téléchargement"
 
 #: share/gpodder/extensions/90_command_on_download.py:21
 msgid "Run a predefined external command upon download completion."
@@ -2153,14 +2136,12 @@ msgstr ""
 
 #: share/gpodder/extensions/90_command_on_download.py:84
 #: share/gpodder/extensions/command_on_sync.py:62
-#, fuzzy
-#| msgid "Command:"
 msgid "Command: "
-msgstr "Commande :"
+msgstr "Commande : "
 
 #: share/gpodder/extensions/90_command_on_download.py:94
 msgid "CmdOnDwnld"
-msgstr ""
+msgstr "Commande (DL)"
 
 #: share/gpodder/extensions/91_enqueue_in_mediaplayer.py:22
 msgid "Enqueue/Resume in media players"
@@ -2183,14 +2164,10 @@ msgid "Resume in"
 msgstr "Reprendre la lecture dans"
 
 #: share/gpodder/extensions/command_on_sync.py:20
-#, fuzzy
-#| msgid "Run a Command on Download"
 msgid "Run a command after sync"
-msgstr "Exécuter une commande lors du téléchargement"
+msgstr "Exécuter une commande suite à la synchronisation"
 
 #: share/gpodder/extensions/command_on_sync.py:21
-#, fuzzy
-#| msgid "Run a predefined external command upon download completion."
 msgid "Run a custom external command upon sync completion."
 msgstr ""
 "Exécuter une commande externe prédéfinie lorsque le téléchargement est "
@@ -2198,7 +2175,7 @@ msgstr ""
 
 #: share/gpodder/extensions/command_on_sync.py:72
 msgid "CmdOnSync"
-msgstr ""
+msgstr "Commande (Sync)"
 
 #: share/gpodder/extensions/concatenate_videos.py:19
 #: share/gpodder/extensions/concatenate_videos.py:103
@@ -2386,16 +2363,19 @@ msgid ""
 " and if format is JPEG, write as Baseline (rather than Progressive) format.\n"
 " If disabled, fall back to simple behavior."
 msgstr ""
+"Activer la conversion et le redimensionnement des images.\r\n"
+"\r\n"
+"Si activé, convertit par défaut en JPEG (non progressif) et en 500 pixels de "
+"coté.\r\n"
+"Si désactivé, l'image est intégrée tel quel."
 
 #: share/gpodder/extensions/rockbox_coverart.py:186
 msgid "Allow upscaling of art"
-msgstr ""
+msgstr "Agrandir l'image si nécessaire"
 
 #: share/gpodder/extensions/rockbox_coverart.py:213
-#, fuzzy
-#| msgid "Create playlists on device"
 msgid "Art name on device:"
-msgstr "Créer les listes de lecture sur le périphérique"
+msgstr "Nom du fichier image sur le périphérique:"
 
 #: share/gpodder/extensions/rockbox_coverart.py:220
 msgid ""
@@ -2403,12 +2383,14 @@ msgid ""
 "format images, so PNG is not recommended if using a Rockbox player. "
 "Typically, devices look for art named either \"cover.jpg\" or \"folder.jpg\"."
 msgstr ""
+"Seuls les formats JPEG et PNG sont autorisés. Rockbox supporte uniquement le "
+"JPEG, donc PNG est éviter si on utilise un lecteur Rockbox. En général, les "
+"périphériques reconnaissent les images nommées \"cover.jpg\" ou "
+"\"folder.jpg\"."
 
 #: share/gpodder/extensions/rockbox_coverart.py:232
-#, fuzzy
-#| msgid "Rockbox Cover Art Sync"
 msgid "Rockbox Coverart"
-msgstr "Illustrations de jaquettes sur Rockbox"
+msgstr "Images Rockbox"
 
 #: share/gpodder/extensions/sonos.py:19 share/gpodder/extensions/sonos.py:79
 msgid "Stream to Sonos"
@@ -2673,7 +2655,7 @@ msgstr "Foncé"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:11
 msgid "Custom font:"
-msgstr ""
+msgstr "Police:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:12
 msgid "General"
@@ -2790,7 +2772,7 @@ msgstr "Point de montage :"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:40
 msgid "Create separate folders for each podcast"
-msgstr ""
+msgstr "Créer un répertoire par podcast"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:41
 msgid "Create playlists on device"
@@ -2798,25 +2780,23 @@ msgstr "Créer les listes de lecture sur le périphérique"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:42
 msgid "Use absolute paths in playlists"
-msgstr ""
+msgstr "Utiliser un chemin absolu dans les listes de lecture"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:43
 msgid "Playlists Folder:"
 msgstr "Répertoire contenant les listes de lecture :"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:44
-#, fuzzy
-#| msgid "Episodes are locked"
 msgid "Episode filename method:"
-msgstr "Des épisodes sont verrouillés"
+msgstr "Gestion du nom de fichier:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:45
 msgid "Custom filename format:"
-msgstr ""
+msgstr "Format de nom de fichier:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:46
 msgid "Maximum filename length:"
-msgstr ""
+msgstr "Longueur maximale de nom de fichier:"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:47
 msgid "Only sync unplayed episodes"
@@ -2831,20 +2811,18 @@ msgstr ""
 "désactiver si l'appareil modifie les fichiers)"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:49
-#, fuzzy
-#| msgid "Episodes have been deleted on device"
 msgid "Delete episodes from gPodder when deleted on Device"
-msgstr "Les épisodes ont bien été supprimés du lecteur"
+msgstr "Retirer de gPodder les épisodes supprimés sur le périphérique"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:50
 msgid ""
 "Note: To detect episodes as deleted on the device, \"Create playlists on "
 "device\" must be enabled."
 msgstr ""
+"Note : pour détecter que des épisodes ont été supprimés sur le périphérique, "
+"\"Créer les listes de lecture sur le périphérique\" doit être activé."
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:51
-#, fuzzy
-#| msgid "Remove episodes deleted in gPodder from device"
 msgid "Delete episodes from Device when deleted in gPodder"
 msgstr "Retirer du périphérique les épisodes supprimés dans gPodder"
 
@@ -2902,13 +2880,11 @@ msgstr "Réseau"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:66
 msgid "_System Extensions Folder"
-msgstr ""
+msgstr "Répertoire des extensions _Système"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:67
-#, fuzzy
-#| msgid "Extensions"
 msgid "_User Extensions Folder"
-msgstr "Extensions"
+msgstr "Extensions _Utilisateur"
 
 #: share/gpodder/ui/gtk/gpodder.ui.h:9
 msgid "Filter:"
