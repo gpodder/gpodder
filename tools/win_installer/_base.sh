@@ -97,6 +97,7 @@ PIP_REQUIREMENTS="\
 mygpoclient==1.10
 podcastparser==0.6.11
 yt-dlp
+yt-dlp-ejs
 "
 
 SEVENZINST='7z2301.exe' # http://www.7-zip.org/
