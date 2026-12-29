@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gPodder\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-27 17:32+0100\n"
-"PO-Revision-Date: 2024-02-13 10:01+0800\n"
+"PO-Revision-Date: 2026-12-29 12:58+0800\n"
 "Last-Translator: Thomas Perl <m@thp.io>\n"
 "Language-Team: Chinese (China) (http://www.transifex.com/projects/p/gpodder/"
 "language/zh_CN/)\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: src/gpodder/config.py:53
 #, python-format
@@ -65,17 +65,17 @@ msgstr "搜索 Soundcloud"
 
 #: src/gpodder/directory.py:195
 msgid "Sorry, soundcloud search doesn't work anymore."
-msgstr ""
+msgstr "抱歉，Soundcloud 搜索不再工作。"
 
 #: src/gpodder/directory.py:198
 #, python-format
 msgid "Error querying soundcloud: %(code)s %(msg)s"
-msgstr ""
+msgstr "查询 soundcloud 出错：%(code)s %(msg)s"
 
 #: src/gpodder/directory.py:199
 #, python-format
 msgid "Unexpected response from soundcloud: %r"
-msgstr ""
+msgstr "来自 soundcloud 意外响应：%r"
 
 #: src/gpodder/directory.py:204
 msgid "Imported OPML file"
@@ -152,10 +152,8 @@ msgid "Desktop Integration"
 msgstr "桌面集成"
 
 #: src/gpodder/extensions.py:49
-#, fuzzy
-#| msgid "Device name:"
 msgid "Device Sync"
-msgstr "设备名称："
+msgstr "设备同步"
 
 #: src/gpodder/extensions.py:50 src/gpodder/gtkui/main.py:1805
 #: src/gpodder/gtkui/main.py:2050
@@ -739,7 +737,7 @@ msgstr "文件已存在"
 #, python-format
 msgid ""
 "A file named \"%(filename)s\" already exists. Do you want to replace it?"
-msgstr "\"%(filename)s\" 文件已存在。你要替换它码？"
+msgstr "\"%(filename)s\" 文件已存在。要替换它吗？"
 
 #: src/gpodder/gtkui/main.py:1969
 #, python-format
@@ -1099,7 +1097,7 @@ msgid ""
 "This podcast and all its episodes will be PERMANENTLY DELETED.\n"
 "Are you sure you want to continue?"
 msgstr ""
-"此播客及其所有单集节目将被永久删除。\n"
+"此播客及其所有单集单集将被永久删除。\n"
 "你确定要继续码？"
 
 #: src/gpodder/gtkui/main.py:3493
@@ -1371,10 +1369,8 @@ msgid "Clipboard is empty"
 msgstr "剪贴板为空"
 
 #: src/gpodder/gtkui/interface/common.py:95
-#, fuzzy
-#| msgid "Password"
 msgid "Hide Password"
-msgstr "密码"
+msgstr "隐藏密码"
 
 #: src/gpodder/gtkui/interface/common.py:95
 #: src/gpodder/gtkui/interface/common.py:252
@@ -1418,7 +1414,7 @@ msgstr "密码"
 #: src/gpodder/gtkui/interface/common.py:289
 #: share/gpodder/ui/gtk/gpodderexporttolocalfolder.ui.h:1
 msgid "Select destination"
-msgstr "选择目的地"
+msgstr "选择目标"
 
 #: src/gpodder/gtkui/interface/configeditor.py:34
 msgid "Setting"
@@ -1531,29 +1527,27 @@ msgid "Please wait while the podcast list is downloaded"
 msgstr "下载播客列表时请等待"
 
 #: src/gpodder/gtkui/desktop/podcastdirectory.py:261
-#, fuzzy
-#| msgid "Error: %s"
 msgid "Error"
-msgstr "错误 %s"
+msgstr "错误"
 
 #: src/gpodder/gtkui/desktop/podcastdirectory.py:265
-#, fuzzy, python-format
-#| msgid "Error: %s"
+#, python-format
 msgid ""
 "Error: %s\n"
 "\n"
 "%s"
-msgstr "错误 %s"
+msgstr ""
+"错误：%s\n"
+"\n"
+"%s"
 
 #: src/gpodder/gtkui/desktop/podcastdirectory.py:268
 msgid "No results"
-msgstr ""
+msgstr "无结果"
 
 #: src/gpodder/gtkui/desktop/podcastdirectory.py:269
-#, fuzzy
-#| msgid "No podcasts found."
 msgid "Sorry, no podcasts were found"
-msgstr "没有找到播客。"
+msgstr "抱歉，没有找到播客"
 
 #: src/gpodder/gtkui/desktop/preferences.py:47
 #: src/gpodder/gtkui/desktop/preferences.py:90
@@ -1595,17 +1589,15 @@ msgstr "从 gPodder 删除"
 
 #: src/gpodder/gtkui/desktop/preferences.py:116
 msgid "Same filename as local"
-msgstr ""
+msgstr "和本地一样的文件名"
 
 #: src/gpodder/gtkui/desktop/preferences.py:117
-#, fuzzy
-#| msgid "Trim episode title prefix"
 msgid "Use episode title as filename"
-msgstr "切掉单集标题前缀"
+msgstr "将单集标题用作文件名"
 
 #: src/gpodder/gtkui/desktop/preferences.py:118
 msgid "Use custom filename format"
-msgstr ""
+msgstr "使用自定义文件名格式"
 
 #: src/gpodder/gtkui/desktop/preferences.py:141
 #: src/gpodder/gtkui/desktop/preferences.py:167
@@ -1615,15 +1607,15 @@ msgstr "自定义 (%(format_ids)s)"
 
 #: src/gpodder/gtkui/desktop/preferences.py:213
 msgid "SOCKS5h (Remote DNS)"
-msgstr ""
+msgstr "SOCKS5h （远程 DNS）"
 
 #: src/gpodder/gtkui/desktop/preferences.py:214
 msgid "SOCKS5"
-msgstr ""
+msgstr "SOCKS5"
 
 #: src/gpodder/gtkui/desktop/preferences.py:215
 msgid "HTTP"
-msgstr ""
+msgstr "HTTP"
 
 #: src/gpodder/gtkui/desktop/preferences.py:482
 #: src/gpodder/gtkui/desktop/preferences.py:584
@@ -1731,11 +1723,11 @@ msgstr ""
 
 #: share/gpodder/extensions/10_youtube-dl.py:538
 msgid "This channel does not have a videos tab"
-msgstr ""
+msgstr "此频道没有视频标签页"
 
 #: share/gpodder/extensions/10_youtube-dl.py:587
 msgid "Not checked"
-msgstr ""
+msgstr "未检查"
 
 #: share/gpodder/extensions/10_youtube-dl.py:620
 msgid "Old youtube-dl"
@@ -1746,22 +1738,17 @@ msgid "Download with youtube-dl"
 msgstr "用 youtube-dl 下载"
 
 #: share/gpodder/extensions/10_youtube-dl.py:684
-#, fuzzy, python-format
-#| msgid "Installed version: %s"
+#, python-format
 msgid "Available version: %(version)s"
-msgstr "安装版本：%s"
+msgstr "可用版本：%(version)s"
 
 #: share/gpodder/extensions/10_youtube-dl.py:687
-#, fuzzy
-#| msgid "No updates available"
 msgid "No update available"
 msgstr "没有可用的更新"
 
 #: share/gpodder/extensions/10_youtube-dl.py:690
-#, fuzzy
-#| msgid "Could not check for updates"
 msgid "Error checking for update"
-msgstr "无法检查更新"
+msgstr "检查更新出错"
 
 #: share/gpodder/extensions/10_youtube-dl.py:718
 msgid ""
@@ -1794,7 +1781,7 @@ msgstr "在下载视频中嵌入所有可用的字幕"
 
 #: share/gpodder/extensions/10_youtube-dl.py:746
 msgid "Read youtube-dl/yt-dlp config file for additional options"
-msgstr ""
+msgstr "阅读 youtube-dl/yt-dlp 配置文件获取额外选项"
 
 #: share/gpodder/extensions/10_youtube-dl.py:751
 msgid ""
@@ -1802,6 +1789,9 @@ msgid ""
 "settings-from-youtube-dl-or-yt-dlp-config-file\">config file</a> must be "
 "<b>created</b> if you do not already have one."
 msgstr ""
+"如没有现有的配置文件，<a href=\"https://gpodder.github.io/docs/extensions/"
+"youtubedl.html#read-settings-from-youtube-dl-or-yt-dlp-config-file\">配置文件"
+"</a> 必须被 <b>创建</b>。"
 
 #: share/gpodder/extensions/10_youtube-dl.py:759
 msgid ""
@@ -1812,25 +1802,19 @@ msgstr "没找到 \"ffmpeg\"命令。FFmpeg 对嵌入字幕是必需的。"
 #: share/gpodder/extensions/10_youtube-dl.py:767
 #, python-format
 msgid "Note: You need to restart gpodder after updating %s"
-msgstr ""
+msgstr "注意：更新 %s 后你需要重启 gpodder"
 
 #: share/gpodder/extensions/10_youtube-dl.py:770
-#, fuzzy
-#| msgid "Could not check for updates"
 msgid "Check for update"
-msgstr "无法检查更新"
+msgstr "检查更新"
 
 #: share/gpodder/extensions/10_youtube-dl.py:772
-#, fuzzy
-#| msgid "Installed version: %s"
 msgid "Available version:"
-msgstr "安装版本：%s"
+msgstr "可用版本："
 
 #: share/gpodder/extensions/10_youtube-dl.py:773
-#, fuzzy
-#| msgid "Update podcast"
 msgid "Update"
-msgstr "更新播客"
+msgstr "更新"
 
 #: share/gpodder/extensions/10_youtube-dl.py:787
 msgid "youtube-dl"
@@ -1863,15 +1847,15 @@ msgstr "转换错误"
 
 #: share/gpodder/extensions/20_audio_converter.py:163
 msgid "Add Context Menu Option"
-msgstr ""
+msgstr "添加右键菜单选项"
 
 #: share/gpodder/extensions/20_audio_converter.py:175
 msgid "Output type:"
-msgstr ""
+msgstr "输出类型："
 
 #: share/gpodder/extensions/20_audio_converter.py:186
 msgid "AudioConverter"
-msgstr ""
+msgstr "音频转换器"
 
 #: share/gpodder/extensions/20_video_converter.py:20
 msgid "Convert video files"
@@ -1923,72 +1907,68 @@ msgstr "添加单集和播客标题到 MP3/OGG 标签"
 
 #: share/gpodder/extensions/50_tagging.py:539
 msgid "Only Remove Existing Tags"
-msgstr ""
+msgstr "仅删除现有标签"
 
 #: share/gpodder/extensions/50_tagging.py:544
 msgid "Modify tags"
-msgstr ""
+msgstr "修改标签"
 
 #: share/gpodder/extensions/50_tagging.py:549
 msgid "Remove existing tags before writing"
-msgstr ""
+msgstr "写入前删除现有标签"
 
 #: share/gpodder/extensions/50_tagging.py:556
 msgid "Write Title tag"
-msgstr ""
+msgstr "写入标题标签"
 
 #: share/gpodder/extensions/50_tagging.py:561
 msgid "Write Album tag"
-msgstr ""
+msgstr "写入专辑标签"
 
 #: share/gpodder/extensions/50_tagging.py:566
 msgid "Write Artist tag (to same as Album)"
-msgstr ""
+msgstr "写入艺术家标签（和专辑标签内容一样）"
 
 #: share/gpodder/extensions/50_tagging.py:571
 msgid "Write Subtitle tag"
-msgstr ""
+msgstr "写入副标题标签"
 
 #: share/gpodder/extensions/50_tagging.py:576
 msgid "Write Comments tag (to same as Subtitle)"
-msgstr ""
+msgstr "写入注释标签（和副标题标签内容一样）"
 
 #: share/gpodder/extensions/50_tagging.py:581
 msgid "Note: Subtitle is often very long. Can cause parsing issues."
-msgstr ""
+msgstr "注意：副标题常常很长。可能导致解析问题。"
 
 #: share/gpodder/extensions/50_tagging.py:585
 msgid "Write Genre tag"
-msgstr ""
+msgstr "写入流派标签"
 
 #: share/gpodder/extensions/50_tagging.py:590
 msgid "Write Publish Date tag"
-msgstr ""
+msgstr "写入发布日期标签"
 
 #: share/gpodder/extensions/50_tagging.py:597
-#, fuzzy
-#| msgid "Remove from list"
 msgid "Remove Album from Title (if present)"
-msgstr "从列表中移除"
+msgstr "从列表中移除专辑（如果有）"
 
 #: share/gpodder/extensions/50_tagging.py:607
 msgid "Genre tag:"
-msgstr ""
+msgstr "流派标签："
 
 #: share/gpodder/extensions/50_tagging.py:617
-#, fuzzy
-#| msgid "Remove cover art"
 msgid "Embed Coverart"
-msgstr "移除封面"
+msgstr "嵌入封面"
 
 #: share/gpodder/extensions/50_tagging.py:622
 msgid "Prefer channel coverart"
-msgstr ""
+msgstr "首选频道艺术图"
 
 #: share/gpodder/extensions/50_tagging.py:627
 #: share/gpodder/extensions/rockbox_coverart.py:173
 msgid "Process art: convert, resize, and make baseline"
-msgstr ""
+msgstr "处理艺术图：转换、调整大小，使之成为 baseline"
 
 #: share/gpodder/extensions/50_tagging.py:633
 msgid ""
@@ -1999,21 +1979,24 @@ msgid ""
 " and if format is JPEG, write as Baseline (rather than Progressive) format.\n"
 " If disabled, embed art as-is."
 msgstr ""
+"启用艺术图转换和尺寸调整。\n"
+"\n"
+"启用后，可将艺术图转换为想要的格式（默认 JEG) 和大小（默认 500px）\n"
+"如原先格式就是 JPEG，则作为 Baseline 格式写入 （而不是 Progressive 格式）\n"
+"如禁用，则按原样嵌入艺术图。"
 
 #: share/gpodder/extensions/50_tagging.py:650
 #: share/gpodder/extensions/rockbox_coverart.py:202
 msgid "Image size (px):"
-msgstr ""
+msgstr "图像类型（像素）："
 
 #: share/gpodder/extensions/50_tagging.py:663
-#, fuzzy
-#| msgid "Device type:"
 msgid "Image type:"
-msgstr "设备类型："
+msgstr "图像类型："
 
 #: share/gpodder/extensions/50_tagging.py:677
 msgid "Tagging"
-msgstr ""
+msgstr "打标签"
 
 #: share/gpodder/extensions/80_rename_download.py:22
 msgid "Rename episodes after download"
@@ -2045,29 +2028,23 @@ msgstr[0] "重命名了 %(count)d 个已下载的单集"
 
 #: share/gpodder/extensions/80_rename_download.py:137
 msgid "Add Sort Date"
-msgstr ""
+msgstr "添加排序日期"
 
 #: share/gpodder/extensions/80_rename_download.py:142
-#, fuzzy
-#| msgid "gPodder Podcast Client"
 msgid "Add Podcast Title"
-msgstr "gPodder播客客户端"
+msgstr "添加博客标题"
 
 #: share/gpodder/extensions/80_rename_download.py:147
 msgid "Put Sortdate After Podcast Title"
-msgstr ""
+msgstr "将排序日期放在博客标题后面"
 
 #: share/gpodder/extensions/80_rename_download.py:156
-#, fuzzy
-#| msgid "Rename episodes after download"
 msgid "RenameAfterDownload"
-msgstr "下载单集后重命名"
+msgstr "下载后重命名"
 
 #: share/gpodder/extensions/90_command_on_download.py:20
-#, fuzzy
-#| msgid "Run a Command on Download"
 msgid "Run a command after download"
-msgstr "执行命令"
+msgstr "下载后执行命令"
 
 #: share/gpodder/extensions/90_command_on_download.py:21
 msgid "Run a predefined external command upon download completion."
@@ -2075,14 +2052,12 @@ msgstr "下载完成时执行预定义的外部命令。"
 
 #: share/gpodder/extensions/90_command_on_download.py:84
 #: share/gpodder/extensions/command_on_sync.py:62
-#, fuzzy
-#| msgid "Command:"
 msgid "Command: "
-msgstr "命令："
+msgstr "命令： "
 
 #: share/gpodder/extensions/90_command_on_download.py:94
 msgid "CmdOnDwnld"
-msgstr ""
+msgstr "CmdOnDwnld"
 
 #: share/gpodder/extensions/91_enqueue_in_mediaplayer.py:22
 msgid "Enqueue/Resume in media players"
@@ -2105,20 +2080,16 @@ msgid "Resume in"
 msgstr "继续"
 
 #: share/gpodder/extensions/command_on_sync.py:20
-#, fuzzy
-#| msgid "Run a Command on Download"
 msgid "Run a command after sync"
-msgstr "执行命令"
+msgstr "同步后执行命令"
 
 #: share/gpodder/extensions/command_on_sync.py:21
-#, fuzzy
-#| msgid "Run a predefined external command upon download completion."
 msgid "Run a custom external command upon sync completion."
-msgstr "下载完成时执行预定义的外部命令。"
+msgstr "完成同步后执行自定义的外部命令。"
 
 #: share/gpodder/extensions/command_on_sync.py:72
 msgid "CmdOnSync"
-msgstr ""
+msgstr "CmdOnSync"
 
 #: share/gpodder/extensions/concatenate_videos.py:19
 #: share/gpodder/extensions/concatenate_videos.py:103
@@ -2218,7 +2189,7 @@ msgstr ""
 
 #: share/gpodder/extensions/filter.py:178
 msgid "Filter episodes now"
-msgstr "立即过滤节目"
+msgstr "立即过滤单集"
 
 #: share/gpodder/extensions/filter.py:182
 msgid "Undoes any episodes you marked as old."
@@ -2257,30 +2228,25 @@ msgid "Display notification bubbles for different events."
 msgstr "不同事件展示不同的通知气泡。"
 
 #: share/gpodder/extensions/podverse.py:23
-#, fuzzy
-#| msgid "Search for:"
 msgid "Search Podverse"
-msgstr "搜索："
+msgstr "搜索 Podverse"
 
 #: share/gpodder/extensions/podverse.py:24
 msgid "Search podverse podcast index"
-msgstr ""
+msgstr "搜索 podverse 播客索引"
 
 #: share/gpodder/extensions/podverse.py:31
-#, fuzzy
-#| msgid "gpodder.net search"
 msgid "Podverse search"
-msgstr "搜索 gpodder.net"
+msgstr "Podverse 搜索"
 
 #: share/gpodder/extensions/podverse.py:37
 msgid "Please provide at least 3 characters"
-msgstr ""
+msgstr "请提供至少三个字符"
 
 #: share/gpodder/extensions/podverse.py:43
-#, fuzzy, python-format
-#| msgid "Error: %s"
+#, python-format
 msgid "Error searching: %s"
-msgstr "错误 %s"
+msgstr "搜索出错：%s"
 
 #: share/gpodder/extensions/rockbox_coverart.py:25
 msgid "Rockbox Cover Art Sync"
@@ -2299,16 +2265,19 @@ msgid ""
 " and if format is JPEG, write as Baseline (rather than Progressive) format.\n"
 " If disabled, fall back to simple behavior."
 msgstr ""
+"启用艺术图转换和尺寸调整。\n"
+"\n"
+"启用后，可将艺术图转换为想要的格式（默认 JEG) 和大小（默认 500px）\n"
+"如原先格式就是 JPEG，则作为 Baseline 格式写入 （而不是 Progressive 格式）\n"
+"如禁用，退回简单行为。"
 
 #: share/gpodder/extensions/rockbox_coverart.py:186
 msgid "Allow upscaling of art"
-msgstr ""
+msgstr "允许提升艺术图分辨率"
 
 #: share/gpodder/extensions/rockbox_coverart.py:213
-#, fuzzy
-#| msgid "Create playlists on device"
 msgid "Art name on device:"
-msgstr "在设备上创建播放列表"
+msgstr "设备上的艺术图名："
 
 #: share/gpodder/extensions/rockbox_coverart.py:220
 msgid ""
@@ -2316,12 +2285,13 @@ msgid ""
 "format images, so PNG is not recommended if using a Rockbox player. "
 "Typically, devices look for art named either \"cover.jpg\" or \"folder.jpg\"."
 msgstr ""
+"只允许 JPEG 和 PNG 格式。请注意 Rockbox 只支持 JPEG 格式图片，因此如果使用 "
+"Rockbox 播放器不推荐 PNG 格式。通常而言，设备查找名为 \"cover.jpg\" 或 "
+"\"folder.jpg\" 的艺术图。"
 
 #: share/gpodder/extensions/rockbox_coverart.py:232
-#, fuzzy
-#| msgid "Rockbox Cover Art Sync"
 msgid "Rockbox Coverart"
-msgstr "Rockbos 封面艺术同步"
+msgstr "Rockbos 封面图"
 
 #: share/gpodder/extensions/sonos.py:19 share/gpodder/extensions/sonos.py:79
 msgid "Stream to Sonos"
@@ -2334,51 +2304,46 @@ msgstr "将播客声音传输到 Sonos 音响"
 #: share/gpodder/extensions/subscription_stats.py:18
 #: share/gpodder/extensions/subscription_stats.py:36
 #: share/gpodder/extensions/subscription_stats.py:146
-#, fuzzy
-#| msgid "Subscription paused"
 msgid "Subscription Statistics"
-msgstr "订阅已暂停"
+msgstr "订阅统计数"
 
 #: share/gpodder/extensions/subscription_stats.py:19
 msgid "Show publishing statistics for subscriptions."
-msgstr ""
+msgstr "显示订阅的发布统计数。"
 
 #: share/gpodder/extensions/subscription_stats.py:53
-#, fuzzy
-#| msgid "Update podcast"
 msgid "Updated"
-msgstr "更新播客"
+msgstr "已更新"
 
 #: share/gpodder/extensions/subscription_stats.py:61
 msgid "Days"
-msgstr ""
+msgstr "天"
 
 #: share/gpodder/extensions/subscription_stats.py:154
-#, fuzzy, python-format
-#| msgid "Subscription paused"
+#, python-format
 msgid "%d subscriptions (%d paused)"
-msgstr "订阅已暂停"
+msgstr "%d 个订阅 (%d 个已暂停)"
 
 #: share/gpodder/extensions/subscription_stats.py:163
 msgid "daily"
-msgstr ""
+msgstr "每天"
 
 #: share/gpodder/extensions/subscription_stats.py:164
 msgid "weekly"
-msgstr ""
+msgstr "每周"
 
 #: share/gpodder/extensions/subscription_stats.py:165
 msgid "monthly"
-msgstr ""
+msgstr "每月"
 
 #: share/gpodder/extensions/subscription_stats.py:166
 msgid "yearly"
-msgstr ""
+msgstr "每年"
 
 #: share/gpodder/extensions/subscription_stats.py:170
 #, python-format
 msgid "Average days between the last %d episodes."
-msgstr ""
+msgstr "过去 %d 个单集之间相隔的平均天数。"
 
 #: share/gpodder/extensions/taskbar_progress.py:42
 msgid "Show download progress on the taskbar"
@@ -2394,7 +2359,7 @@ msgstr "下载 TED Talks 字幕"
 
 #: share/gpodder/extensions/ted_subtitles.py:18
 msgid "Downloads .srt subtitles for TED Talks Videos"
-msgstr "为 TED Talks 视频下载字幕"
+msgstr "下载 TED Talks 视频 .srt 字幕"
 
 #: share/gpodder/extensions/ubuntu_appindicator.py:17
 msgid "Ubuntu App Indicator"
@@ -2517,22 +2482,16 @@ msgid "Add"
 msgstr "添加"
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:5
-#, fuzzy
-#| msgid "<big>Welcome to gPodder</big>"
 msgid "<big>Choose</big>"
-msgstr "<big>欢迎使用 gPodder</big>"
+msgstr "<big>选择</big>"
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:6
-#, fuzzy
-#| msgid "Select folder for playlists"
 msgid "Select a source for new podcasts"
-msgstr "选择播放列表文件夹"
+msgstr "选择新播客的源"
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:7
-#, fuzzy
-#| msgid "Podcast Client"
 msgid "Podcast Providers"
-msgstr "播客客户端"
+msgstr "播客提供方"
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:8
 msgid "label"
@@ -2543,28 +2502,20 @@ msgid "..."
 msgstr "..."
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:10
-#, fuzzy
-#| msgid "Download new episodes"
 msgid "Download in progress..."
-msgstr "下载新单集"
+msgstr "下载中..."
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:11
-#, fuzzy
-#| msgid "Podcast settings"
 msgid "Podcast Retrieve Progress"
-msgstr "播客设置"
+msgstr "播客获取进度"
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:12
-#, fuzzy
-#| msgid "Podcast settings"
 msgid "Podcast Results"
-msgstr "播客设置"
+msgstr "播客结果"
 
 #: share/gpodder/ui/gtk/gpodderpodcastdirectory.ui.h:13
-#, fuzzy
-#| msgid "Podcast settings"
 msgid "Podcast Selection"
-msgstr "播客设置"
+msgstr "播客选择"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:1
 #: share/gpodder/ui/gtk/gpodder.ui.h:6 share/gpodder/ui/gtk/menus.ui.h:1
@@ -2589,23 +2540,23 @@ msgstr "边输入边搜索"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:7
 msgid "Color scheme:"
-msgstr ""
+msgstr "颜色方案："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:8
 msgid "System"
-msgstr ""
+msgstr "系统"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:9
 msgid "Light"
-msgstr ""
+msgstr "浅色"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:10
 msgid "Dark"
-msgstr ""
+msgstr "深色"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:11
 msgid "Custom font:"
-msgstr ""
+msgstr "自定义字体："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:12
 msgid "General"
@@ -2642,10 +2593,8 @@ msgid "Episode descriptions"
 msgstr "显示单集摘要"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:19
-#, fuzzy
-#| msgid "_View"
 msgid "View"
-msgstr "视图(_V)"
+msgstr "视图"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:20
 msgid "Synchronize subscriptions and episode actions"
@@ -2721,7 +2670,7 @@ msgstr "挂载点："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:40
 msgid "Create separate folders for each podcast"
-msgstr ""
+msgstr "每个播客创建单独的文件夹"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:41
 msgid "Create playlists on device"
@@ -2729,25 +2678,23 @@ msgstr "在设备上创建播放列表"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:42
 msgid "Use absolute paths in playlists"
-msgstr ""
+msgstr "播放列表中使用绝对路径"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:43
 msgid "Playlists Folder:"
 msgstr "播放列表文件夹："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:44
-#, fuzzy
-#| msgid "Episodes are locked"
 msgid "Episode filename method:"
-msgstr "单集已锁定"
+msgstr "单集命名方法："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:45
 msgid "Custom filename format:"
-msgstr ""
+msgstr "自定义文件名格式："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:46
 msgid "Maximum filename length:"
-msgstr ""
+msgstr "文件名最大长度："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:47
 msgid "Only sync unplayed episodes"
@@ -2761,22 +2708,19 @@ msgstr ""
 "当设备上现有的单集大小和 gPodder 上的不一样时进行同步（如设备修改文件则停用）"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:49
-#, fuzzy
-#| msgid "Episodes have been deleted on device"
 msgid "Delete episodes from gPodder when deleted on Device"
-msgstr "单集已删除"
+msgstr "已在设备上删除单集时也从 gPodder 中删除单集"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:50
 msgid ""
 "Note: To detect episodes as deleted on the device, \"Create playlists on "
 "device\" must be enabled."
 msgstr ""
+"注意：要检测单集状态为已在设备上删除，必须启用“在设备上创建播放列表”。"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:51
-#, fuzzy
-#| msgid "Remove episodes deleted in gPodder from device"
 msgid "Delete episodes from Device when deleted in gPodder"
-msgstr "从设备上删除在 gPodder 上删除的单集"
+msgstr "已在 gPodder 中删除单集时也从设备上删除单集"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:52
 msgid "After syncing an episode:"
@@ -2800,47 +2744,41 @@ msgstr "首选 Vimeo 格式："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:58
 msgid "Use proxy (Overrides environment variables)"
-msgstr ""
+msgstr "使用代理（覆盖环境变量）"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:59
 msgid "Proxy type:"
-msgstr ""
+msgstr "代理类型："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:60
-#, fuzzy
-#| msgid "Username:"
 msgid "Hostname:"
-msgstr "用户名："
+msgstr "主机名："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:61
 msgid "Port:"
-msgstr ""
+msgstr "端口："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:62
-#, fuzzy
-#| msgid "Wrong username/password"
 msgid "Use username and password"
-msgstr "错误的用户名/密码"
+msgstr "使用用户名/密码"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:63
 msgid ""
 "Proxies given in environment variables (will be used only if proxy above is "
 "disabled):"
-msgstr ""
+msgstr "环境变量中给定的代理（仅在上面的代理被禁用时才使用）："
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:65
 msgid "Network"
-msgstr ""
+msgstr "网络"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:66
 msgid "_System Extensions Folder"
-msgstr ""
+msgstr "系统扩展名文件夹(_S)"
 
 #: share/gpodder/ui/gtk/gpodderpreferences.ui.h:67
-#, fuzzy
-#| msgid "Extensions"
 msgid "_User Extensions Folder"
-msgstr "扩展"
+msgstr "用户扩展文件夹(_U)"
 
 #: share/gpodder/ui/gtk/gpodder.ui.h:9
 msgid "Filter:"
@@ -3031,32 +2969,24 @@ msgid "Visible columns"
 msgstr "可见列"
 
 #: share/gpodder/ui/gtk/menus.ui.h:53
-#, fuzzy
-#| msgid "Update interval:"
 msgid "Update channel"
-msgstr "更新间隔："
+msgstr "更新频道"
 
 #: share/gpodder/ui/gtk/menus.ui.h:54
-#, fuzzy
-#| msgid "Podcast settings"
 msgid "Channel settings"
-msgstr "播客设置"
+msgstr "频道设置"
 
 #: share/gpodder/ui/gtk/menus.ui.h:55
-#, fuzzy
-#| msgid "Select channel"
 msgid "Delete channel"
-msgstr "选择频道"
+msgstr "删除频道"
 
 #: share/gpodder/ui/gtk/menus.ui.h:56
 msgid "Mark episodes as old"
 msgstr "标为已播"
 
 #: share/gpodder/ui/gtk/menus.ui.h:57
-#, fuzzy
-#| msgid "All episodes"
 msgid "Archive all episodes"
-msgstr "全部单集"
+msgstr "归档所有单集"
 
 #: share/gpodder/ui/gtk/menus.ui.h:58
 msgid "Refresh image"
@@ -3247,6 +3177,8 @@ msgid ""
 "Enter episode index to toggle, ? for list, X to select all, space to select "
 "none, empty when ready"
 msgstr ""
+"输入要切换的单集索引，? 表示列表，X 表示全选，space 键一个也不选，一切就绪时"
+"清空"
 
 #: bin/gpo:963
 #, python-format
@@ -3320,7 +3252,7 @@ msgstr "语法错误：%(error)s"
 
 #: bin/gpo:1275
 msgid "Ambiguous command. Did you mean.."
-msgstr "命令意义模糊。你的意思是不是.."
+msgstr "命令意义模糊。你是不是要.."
 
 #: bin/gpo:1279
 msgid "The requested function is not available."
@@ -3344,7 +3276,7 @@ msgstr "启动后就退出（for profiling）"
 
 #: bin/gpodder:118
 msgid "Mac OS X application process number"
-msgstr "Mac OS X 程序进程码"
+msgstr "Mac OS X 程序进程号"
 
 #: share/applications/gpodder.desktop.in.h:2
 msgid "gPodder Podcast Client"
@@ -3360,4 +3292,4 @@ msgstr "订阅网络音频、视频内容"
 
 #: share/applications/gpodder-url-handler.desktop.in.h:1
 msgid "gPodder (subscribe to feed)"
-msgstr "gPodder (订阅给定的URL)"
+msgstr "gPodder (订阅 feed)"
