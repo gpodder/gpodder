@@ -74,7 +74,7 @@ $run_pip install -v brotli || exit 1
 $run_pip install -v pycryptodomex || exit 1
 # install extension dependencies; no explicit version for yt-dlp
 $run_pip install mutagen==1.47.0 yt-dlp yt-dlp-ejs || exit 1
-$run_pip install pillow==11.0.0 filelock==3.16.1 || exit 1
+$run_pip install pillow==13.0.0 filelock==3.16.1 || exit 1
 
 cd "$checkout"
 touch share/applications/gpodder{,-url-handler}.desktop
