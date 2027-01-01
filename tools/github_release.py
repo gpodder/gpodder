@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Prepare release and upload Windows and macOS artifacts."""
 import argparse
+import glob
 import hashlib
 import os
 import sys
@@ -47,7 +48,7 @@ def download_items(urls, prefix):
                     f.write(chunk)
 
 
-def download_mac_github(github_workflow, prefix, version):
+def download_mac_github(github_workflow, prefix):
     """Download mac workflow artifacts from github and exit."""
     headers = {'Accept': 'application/vnd.github+json', 'Authorization': 'token %s' % github_token}
 
@@ -56,26 +57,29 @@ def download_mac_github(github_workflow, prefix, version):
     if not r.ok:
         error_exit('ERROR: API fetch failed %d %s' % (r.status_code, r.reason))
     artifacts = r.json()
-    artifact = [(a['id'], a['archive_download_url']) for a in artifacts['artifacts'] if a['workflow_run']['id'] == github_workflow]
-    if len(artifact) != 1:
-        error_exit("Nothing found to download")
-    artifact_id, url = artifact[0]
-    print("I: found artifact %d" % artifact_id)
+    artifact = [(a['id'], a['name'], a['archive_download_url']) for a in artifacts['artifacts'] if a['workflow_run']['id'] == github_workflow]
+    if len(artifact) != 2:
+        error_exit("Didn't find 2 macos artifacts to download (%r)", artifact)
+    for artifact_id, name, url in artifact:
+        print(f"I: found artifact {artifact_id} {name}")
 
-    print("I: downloading %s" % url)
-    output = os.path.join("_build", "{}-artifact.zip".format(prefix))
-    with requests.get(url, stream=True, headers=headers) as r:
-        if not r.ok:
-            error_exit('ERROR: artifact fetch failed %d %s' % (r.status_code, r.reason))
-        with open(output, "wb") as f:
-            for chunk in r.iter_content(chunk_size=1000000):
-                f.write(chunk)
-    print("I: unzipping %s" % output)
-    with zipfile.ZipFile(output, 'r') as z:
-        z.extractall('_build')
-    os.remove(output)
-    os.remove(os.path.join("_build", "{}-gPodder-{}.zip.md5".format(prefix, version)))
-    os.remove(os.path.join("_build", "{}-gPodder-{}.zip.sha256".format(prefix, version)))
+        print("I: downloading %s" % url)
+        output = os.path.join("_build", "{}-artifact.zip".format(prefix))
+        with requests.get(url, stream=True, headers=headers) as r:
+            if not r.ok:
+                error_exit('ERROR: artifact fetch failed %d %s' % (r.status_code, r.reason))
+            with open(output, "wb") as f:
+                for chunk in r.iter_content(chunk_size=1000000):
+                    f.write(chunk)
+        print("I: unzipping %s" % output)
+        with zipfile.ZipFile(output, 'r') as z:
+            z.extractall('_build')
+        os.remove(output)
+        to_delete = (
+            glob.glob(f"{prefix}-gPodder-*" ".zip.md5", root_dir="_build")
+            + glob.glob(f"{prefix}-gPodder-*" ".zip.sha256", root_dir="_build"))
+        for fn in to_delete:
+            os.remove(os.path.join("_build", fn))
     checksums()
 
 
@@ -230,7 +234,7 @@ if __name__ == "__main__":
         if os.path.isdir("_build"):
             error_exit("E: _build directory exists", -1)
         os.mkdir("_build")
-        download_mac_github(args.mac_github_workflow, "macOS", args.tag)
+        download_mac_github(args.mac_github_workflow, "macOS")
         download_appveyor(args.appveyor, "windows")
         print("I: download success.")
     else:
