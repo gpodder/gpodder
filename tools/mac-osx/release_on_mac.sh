@@ -76,8 +76,8 @@ cp -a "$checkout"/tools/mac-osx/launcher.py "$resources"/
 cp -a "$checkout"/tools/mac-osx/make_cert_pem.py "$resources"/bin
 
 # install gPodder hard dependencies
-$run_pip install setuptools==70.0.0 wheel || exit 1
-$run_pip install mygpoclient==1.10 podcastparser==0.6.10 requests[socks]==2.32.3 || exit 1
+$run_pip install setuptools==84.2.1 wheel || exit 1
+$run_pip install mygpoclient==1.10 podcastparser==0.6.11 requests[socks]==2.34.2 || exit 1
 # install brotli and pycryptodomex (build from source)
 $run_pip debug -v
 $run_pip install -v brotli || exit 1
