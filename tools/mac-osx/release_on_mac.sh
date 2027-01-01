@@ -1,6 +1,6 @@
 #!/bin/bash
 
-usage="Usage: $0 /path/to/pythonbase-x.y.z_w.zip"
+usage="Usage: $0 /path/to/pythonbase-x.y.z_w.zip ARCHITECTURE"
 
 if [ -z "$1" ] ; then
 	echo "$usage"
@@ -16,6 +16,16 @@ else
 	shift
 fi
 
+if [ -z "$1" ] ; then
+	echo "$usage"
+	exit -1
+elif [ "$1" = "arm64" ] || [ "$1" = "x86_64" ]; then
+	architecture="$1"
+	shift
+else
+	echo "Invalid architecture: '$1'"
+	exit -1
+fi
 set -e
 set -x
 
@@ -110,4 +120,4 @@ sed "s/__VERSION__/$version/g" "$checkout/tools/mac-osx/Info.plist" | sed "s/__C
 cp "$checkout"/tools/mac-osx/icon.icns "$resources"/gPodder.icns
 
 # release the thing
-"$mydir"/release.sh "$app" "$version"
+"$mydir"/release.sh "$app" "$version" "$architecture"

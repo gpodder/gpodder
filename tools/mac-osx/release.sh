@@ -2,7 +2,7 @@
 
 set -e
 
-usage="Usage: $0 /path/to/gPodder.app version_buildnumber"
+usage="Usage: $0 /path/to/gPodder.app version_buildnumber architecture"
 
 if [ -z "$1" ] ; then
 	echo "$usage"
@@ -23,9 +23,17 @@ else
 	shift
 fi
 
+if [ -z "$1" ] ; then
+	echo "$usage"
+	exit -1
+else
+	architecture="$1"
+	shift
+fi
+
 d=$(dirname "$app")
 appname=$(basename "$app")
-zip="macOS-${appname%.app}-$version.zip"
+zip="macOS-${appname%.app}-$version-$architecture.zip"
 contents="${appname%.app}.contents"
 
 if command -v md5 2>/dev/null; then
