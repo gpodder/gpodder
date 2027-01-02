@@ -70,6 +70,7 @@ def download_mac_github(github_workflow, prefix):
     ]
     if len(artifact) != 2:
         error_exit(f"Didn't find 2 macos artifacts to download ({artifact!r})")
+    input_checksums = {}
     for artifact_id, name, url in artifact:
         print(f"I: found artifact {artifact_id} {name}")
 
@@ -84,12 +85,23 @@ def download_mac_github(github_workflow, prefix):
         with zipfile.ZipFile(output, "r") as z:
             z.extractall("_build")
         os.remove(output)
-        to_delete = glob.glob(
+        checksum_files = glob.glob(
             f"{prefix}-gPodder-*" ".zip.md5", root_dir="_build"
         ) + glob.glob(f"{prefix}-gPodder-*" ".zip.sha256", root_dir="_build")
-        for fn in to_delete:
-            os.remove(os.path.join("_build", fn))
-    checksums()
+        for cf in checksum_files:
+            p = os.path.join("_build", cf)
+            if cf.endswith("sha256"):
+                try:
+                    with open(p, "r", encoding="utf-8") as f:
+                        csum, fname = f.read().strip().split()
+                        input_checksums[fname] = csum
+                except Exception:
+                    error_exit(f"Unable to read checksum from {p}")
+            os.remove(p)
+    compute_checksums = checksums()
+    for fn, csums in compute_checksums.items():
+        if fn in input_checksums and csums["sha256"] != input_checksums[fn]:
+            error_exit(f"Bad checksum for {fn}: computed {csums['sha256']} expected {input_checksums[fn]}")
 
 
 def download_appveyor(appveyor_build, prefix):
