@@ -1,6 +1,6 @@
 #!/bin/bash
 
-usage="Usage: $0 /path/to/pythonbase-x.y.z_w.zip"
+usage="Usage: $0 /path/to/pythonbase-x.y.z_w.zip ARCHITECTURE"
 
 if [ -z "$1" ] ; then
 	echo "$usage"
@@ -16,6 +16,16 @@ else
 	shift
 fi
 
+if [ -z "$1" ] ; then
+	echo "$usage"
+	exit -1
+elif [ "$1" = "arm64" ] || [ "$1" = "x86_64" ]; then
+	architecture="$1"
+	shift
+else
+	echo "Invalid architecture: '$1'"
+	exit -1
+fi
 set -e
 set -x
 
@@ -66,15 +76,15 @@ cp -a "$checkout"/tools/mac-osx/launcher.py "$resources"/
 cp -a "$checkout"/tools/mac-osx/make_cert_pem.py "$resources"/bin
 
 # install gPodder hard dependencies
-$run_pip install setuptools==70.0.0 wheel || exit 1
-$run_pip install mygpoclient==1.10 podcastparser==0.6.10 requests[socks]==2.32.3 || exit 1
+$run_pip install setuptools==84.2.1 wheel || exit 1
+$run_pip install mygpoclient==1.10 podcastparser==0.6.11 requests[socks]==2.34.2 || exit 1
 # install brotli and pycryptodomex (build from source)
 $run_pip debug -v
 $run_pip install -v brotli || exit 1
 $run_pip install -v pycryptodomex || exit 1
 # install extension dependencies; no explicit version for yt-dlp
 $run_pip install mutagen==1.47.0 yt-dlp yt-dlp-ejs || exit 1
-$run_pip install pillow==11.0.0 filelock==3.16.1 || exit 1
+$run_pip install pillow==13.0.0 filelock==3.16.1 || exit 1
 
 cd "$checkout"
 touch share/applications/gpodder{,-url-handler}.desktop
@@ -110,4 +120,4 @@ sed "s/__VERSION__/$version/g" "$checkout/tools/mac-osx/Info.plist" | sed "s/__C
 cp "$checkout"/tools/mac-osx/icon.icns "$resources"/gPodder.icns
 
 # release the thing
-"$mydir"/release.sh "$app" "$version"
+"$mydir"/release.sh "$app" "$version" "$architecture"
